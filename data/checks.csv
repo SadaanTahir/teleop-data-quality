@@ -1,0 +1,7 @@
+check_key,check,column,rule,threshold,why_it_matters,what_to_do,fix_type
+1,Clip too short,Clip Seconds,below,1.0,An accidental recording with no task in it,Record again,Record again
+2,Still or out of view,Idle Share,above,0.10,The camera sees no robot motion for a part of the task,Check the camera angle and record again,Record again
+3,Slow start,Idle Start Seconds,above,0.5,The model would learn to wait before it acts,Trim the start,Edit
+4,Long pause,Longest Pause Seconds,above,0.5,The robot stops in the middle of the task,Record again,Record again
+5,Too dark,Light Level,below,128,Even the brightest part of the picture is dim,Add light and record again,Record again
+6,Unclear instruction,Vague Instruction,above,0,The text does not say what to do or with which object,Rewrite the instruction,Edit

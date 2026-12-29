@@ -1,0 +1,45 @@
+/// The ten labs. DROID publishes only a code, so they are called Lab A to Lab J (largest first).
+table Lab
+	lineageTag: 639dc86f-a255-58ce-aa10-535c6ef0fd29
+
+	column 'Lab Key'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 51560ab9-e4a8-54bb-9ae3-71894c9f7984
+		summarizeBy: none
+		sourceColumn: Lab Key
+
+		annotation SummarizationSetBy = User
+
+	column Lab
+		dataType: string
+		lineageTag: ceeadaf9-d29e-5033-99bb-c8c84630137a
+		summarizeBy: none
+		sourceColumn: Lab
+
+		annotation SummarizationSetBy = User
+
+	column 'Lab Code'
+		dataType: string
+		lineageTag: e29bcfba-9646-5179-bbdb-dec34065fcce
+		summarizeBy: none
+		sourceColumn: Lab Code
+
+		annotation SummarizationSetBy = User
+
+	partition Lab = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_lab.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"Lab Key", Int64.Type}, {"Lab", type text}, {"Lab Code", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

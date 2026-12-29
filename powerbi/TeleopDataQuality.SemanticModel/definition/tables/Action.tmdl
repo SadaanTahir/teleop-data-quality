@@ -1,0 +1,38 @@
+/// What the robot did.
+table Action
+	lineageTag: 31978e57-150a-5e10-b7bc-0080b7db65b3
+
+	column 'Action Key'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 15f09374-e8b7-5434-a0e2-bc4cb628a1ad
+		summarizeBy: none
+		sourceColumn: Action Key
+
+		annotation SummarizationSetBy = User
+
+	column Action
+		dataType: string
+		lineageTag: 8085ee31-8c29-5152-b98b-f418abe4dfea
+		summarizeBy: none
+		sourceColumn: Action
+		sortByColumn: 'Action Key'
+
+		annotation SummarizationSetBy = User
+
+	partition Action = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_action.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"Action Key", Int64.Type}, {"Action", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

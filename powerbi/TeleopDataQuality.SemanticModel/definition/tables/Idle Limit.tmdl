@@ -1,0 +1,24 @@
+/// What-if parameter: how much idle time during the task do we accept (in percent)?
+table 'Idle Limit'
+	lineageTag: 38c64a40-3163-50b1-85b9-45d8cda3c21e
+
+	column 'Idle Limit %'
+		dataType: int64
+		formatString: 0
+		lineageTag: 5d209c4b-f5ed-59fb-9874-14783cdbb002
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Idle Limit' = calculated
+		mode: import
+		source = GENERATESERIES(0, 30, 2)
+
+	annotation PBI_Id = 3dc7e48202ce5621b53a4a9da11ccb88
+

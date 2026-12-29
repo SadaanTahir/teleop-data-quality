@@ -1,0 +1,86 @@
+/// The six quality checks and their limits.
+table Check
+	lineageTag: b467de53-1457-581a-b968-37e752804dbe
+
+	column 'Check Key'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: 31137b27-b8a4-5b5a-9092-7d92bde433c1
+		summarizeBy: none
+		sourceColumn: Check Key
+
+		annotation SummarizationSetBy = User
+
+	column Check
+		dataType: string
+		lineageTag: 2a95dc69-b98e-5ecf-90a8-1e2fe1334648
+		summarizeBy: none
+		sourceColumn: Check
+
+		annotation SummarizationSetBy = User
+
+	column Metric
+		dataType: string
+		lineageTag: 4f6117de-08aa-5221-8d5e-00c86f79ae50
+		summarizeBy: none
+		sourceColumn: Metric
+
+		annotation SummarizationSetBy = User
+
+	column Rule
+		dataType: string
+		lineageTag: 34f69390-bdb7-5b48-a7c7-e3cd7df2b310
+		summarizeBy: none
+		sourceColumn: Rule
+
+		annotation SummarizationSetBy = User
+
+	column Threshold
+		dataType: double
+		formatString: 0.0#
+		lineageTag: 83a609b4-3b64-55d1-b714-c2cdafc6527f
+		summarizeBy: none
+		sourceColumn: Threshold
+
+		annotation SummarizationSetBy = User
+
+	column 'Why It Matters'
+		dataType: string
+		lineageTag: 3b051ed3-9844-5c17-9871-2759737aba11
+		summarizeBy: none
+		sourceColumn: Why It Matters
+
+		annotation SummarizationSetBy = User
+
+	column 'What To Do'
+		dataType: string
+		lineageTag: f33c467b-883b-521b-9790-ede5e51d06c7
+		summarizeBy: none
+		sourceColumn: What To Do
+
+		annotation SummarizationSetBy = User
+
+	column 'Fix Type'
+		dataType: string
+		lineageTag: 74c6a025-67ef-586b-8ea5-398332a8ab5b
+		summarizeBy: none
+		sourceColumn: Fix Type
+
+		annotation SummarizationSetBy = User
+
+	partition Check = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_check.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"Check Key", Int64.Type}, {"Check", type text}, {"Metric", type text}, {"Rule", type text}, {"Threshold", type number}, {"Why It Matters", type text}, {"What To Do", type text}, {"Fix Type", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

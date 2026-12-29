@@ -1,0 +1,221 @@
+/// All DAX measures, grouped in folders.
+table 'Key Measures'
+	lineageTag: ac8f63c8-1816-50ef-9464-253a70421be4
+
+	/// Number of robot episodes.
+	measure 'Episode Count' = COUNTROWS ( Episodes )
+		formatString: #,##0
+		displayFolder: 1 Volume
+		lineageTag: a9548359-6ec3-58ec-968f-29140df20874
+
+	/// Total length of the clips in minutes, as played on the DROID page.
+	measure 'Clip Minutes' = DIVIDE ( SUM ( Episodes[Clip Seconds] ), 60 )
+		formatString: #,##0.0
+		displayFolder: 1 Volume
+		lineageTag: c6571ce6-040c-5670-ab72-f709e06dafab
+
+	/// Typical clip length. The median ignores a few very long clips.
+	measure 'Median Clip Seconds' = MEDIAN ( Episodes[Clip Seconds] )
+		formatString: 0.0
+		displayFolder: 1 Volume
+		lineageTag: 136107d8-34a8-5199-a9bb-0eb443cdd1eb
+
+	/// Episodes one month earlier.
+	measure 'Episodes Previous Month' = CALCULATE ( [Episode Count], DATEADD ( 'Date'[Date], -1, MONTH ) )
+		formatString: #,##0
+		displayFolder: 1 Volume
+		lineageTag: a347ff9c-6df2-5c5e-9130-4212d9638a11
+
+	/// Growth compared with the previous month.
+	measure 'Episodes MoM %' =
+			VAR Previous = [Episodes Previous Month]
+			RETURN
+			    DIVIDE ( [Episode Count] - Previous, Previous )
+		formatString: +0%;-0%;0%
+		displayFolder: 1 Volume
+		lineageTag: f39aaa16-acde-54ab-8862-a523e403a018
+
+	/// All episodes up to the current date.
+	measure 'Episodes Running Total' =
+			VAR LastDay = MAX ( 'Date'[Date] )
+			RETURN
+			    CALCULATE (
+			        [Episode Count],
+			        FILTER ( ALLSELECTED ( 'Date'[Date] ), 'Date'[Date] <= LastDay )
+			    )
+		formatString: #,##0
+		displayFolder: 1 Volume
+		lineageTag: 287fb71c-fd81-56e0-afb6-044f01bccd3f
+
+	/// Episodes that pass all six checks.
+	measure 'Usable Episodes' = CALCULATE ( [Episode Count], Episodes[Usable] = 1, REMOVEFILTERS ( 'Check' ) )
+		formatString: #,##0
+		displayFolder: 2 Quality
+		lineageTag: ac555e73-5824-54fb-b274-1038f69e4e93
+
+	/// Share of episodes that pass all six checks.
+	measure 'Usable %' =
+			DIVIDE (
+			    [Usable Episodes],
+			    CALCULATE ( [Episode Count], REMOVEFILTERS ( 'Check' ) )
+			)
+		formatString: 0.0%
+		displayFolder: 2 Quality
+		lineageTag: 2e4a3c47-fec4-57e8-8241-80e3912c39ea
+
+	/// Episodes that fail at least one check.
+	measure 'Rework Episodes' = CALCULATE ( [Episode Count], Episodes[Usable] = 0 )
+		formatString: #,##0
+		displayFolder: 2 Quality
+		lineageTag: 7260e42d-e936-546b-af00-23aba2286f95
+
+	/// Number of failed checks. One episode can fail more than one.
+	measure 'Issue Total' = COUNTROWS ( Issues )
+		formatString: #,##0
+		displayFolder: 2 Quality
+		lineageTag: 951cc508-02dd-5d31-9454-f230e29b3664
+
+	/// Share of episodes that fail the selected check. Shows 0% if there is no problem.
+	measure 'Issue Rate' =
+			DIVIDE (
+			    COALESCE ( DISTINCTCOUNT ( Issues[Episode Key] ), 0 ),
+			    CALCULATE ( [Episode Count], REMOVEFILTERS ( 'Check' ) )
+			)
+		formatString: 0.0%
+		displayFolder: 2 Quality
+		lineageTag: b6aa8dd8-4e1f-5262-8d2e-22d973c9b0f5
+
+	/// Average share of the task time in which nothing in the picture moves.
+	measure 'Average Idle Share' = AVERAGE ( Episodes[Idle Share] )
+		formatString: 0.0%
+		displayFolder: 2 Quality
+		lineageTag: 350adfdc-fa96-5587-aff6-4f287fc4fecc
+
+	/// Average time in seconds until something in the picture moves.
+	measure 'Average Start Delay' = AVERAGE ( Episodes[Idle Start Seconds] )
+		formatString: 0.00
+		displayFolder: 2 Quality
+		lineageTag: d8afb15f-84a3-5a25-8667-3145b6d962a6
+
+	/// Brightness of the brightest tenth of the picture, from 0 (black) to 255 (white).
+	measure 'Average Light Level' = AVERAGE ( Episodes[Light Level] )
+		formatString: 0
+		displayFolder: 2 Quality
+		lineageTag: a4cafafd-26e1-5079-86b0-8fd70a2b3787
+
+	/// Failed episodes that only need a trim or a better text, no new recording.
+	measure 'Quick Fix Episodes' =
+			VAR RecordAgain =
+			    CALCULATETABLE ( VALUES ( Issues[Episode Key] ), 'Check'[Fix Type] = "Record again" )
+			RETURN
+			    CALCULATE ( [Rework Episodes], NOT Episodes[Episode Key] IN RecordAgain )
+		formatString: #,##0
+		displayFolder: 2 Quality
+		lineageTag: 2e6f6d5b-e432-51b9-8729-a7e9c1e43231
+
+	/// Usable share after all quick fixes are done.
+	measure 'Usable % After Quick Fix' =
+			DIVIDE (
+			    [Usable Episodes] + [Quick Fix Episodes],
+			    CALCULATE ( [Episode Count], REMOVEFILTERS ( 'Check' ) )
+			)
+		formatString: 0.0%
+		displayFolder: 2 Quality
+		lineageTag: 46c70ed9-d857-59d1-bdc4-4f2fed2708df
+
+	/// The benchmark: usable share over all labs.
+	measure 'Usable % All Labs' = CALCULATE ( [Usable %], REMOVEFILTERS ( 'Lab' ) )
+		formatString: 0.0%
+		displayFolder: 3 Compare
+		lineageTag: 370243e9-2eee-5d36-b73f-e017809d6667
+
+	/// Difference to the benchmark.
+	measure 'Usable vs All Labs' = [Usable %] - [Usable % All Labs]
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3 Compare
+		lineageTag: a5efca19-7353-5af4-b731-33fab6ee4d9f
+
+	/// 1 = best lab.
+	measure 'Lab Rank' =
+			IF (
+			    ISINSCOPE ( 'Lab'[Lab] ),
+			    RANKX ( ALLSELECTED ( 'Lab'[Lab] ), [Usable %], , DESC, DENSE )
+			)
+		formatString: 0
+		displayFolder: 3 Compare
+		lineageTag: d49f05ea-201d-52bb-8191-e7bde1818f6d
+
+	/// Number of action and object pairs that appear in the data.
+	measure 'Task Combinations' = COUNTROWS ( SUMMARIZE ( Episodes, Episodes[Action Key], Episodes[Object Key] ) )
+		formatString: 0
+		displayFolder: 4 Coverage
+		lineageTag: 4c8d9df9-4c95-5ea3-997b-603af27f36d3
+
+	/// Share of all possible action and object pairs that we have at least once.
+	measure 'Coverage %' =
+			DIVIDE (
+			    [Task Combinations],
+			    COUNTROWS ( ALL ( 'Action' ) ) * COUNTROWS ( ALL ( 'Object' ) )
+			)
+		formatString: 0%
+		displayFolder: 4 Coverage
+		lineageTag: f08ffd36-4c66-5e7e-9186-a33eeff2b9ec
+
+	/// The idle limit chosen in the slicer. 10% if nothing is chosen.
+	measure 'Selected Idle Limit' = DIVIDE ( SELECTEDVALUE ( 'Idle Limit'[Idle Limit %], 10 ), 100 )
+		formatString: 0%
+		displayFolder: 5 What if
+		lineageTag: a51ad2ae-4b8a-5762-9416-29e23fcbc63e
+
+	/// Share of episodes we would keep with this idle limit.
+	measure 'Kept % at Limit' =
+			VAR IdleLimit = [Selected Idle Limit]
+			RETURN
+			    DIVIDE (
+			        CALCULATE ( [Episode Count], Episodes[Idle Share] <= IdleLimit ),
+			        [Episode Count]
+			    )
+		formatString: 0.0%
+		displayFolder: 5 What if
+		lineageTag: c41a5ecf-11d5-55f3-9c54-96fc80d49559
+
+	/// One sentence that changes with the filters.
+	measure Headline =
+			VAR TopCheck =
+			    TOPN ( 1, VALUES ( 'Check'[Check] ), [Issue Total] )
+			RETURN
+			    FORMAT ( [Usable %], "0%" ) & " of the episodes pass all checks. Most common problem: "
+			        & CONCATENATEX ( TopCheck, 'Check'[Check], " and ", 'Check'[Check], ASC ) & "."
+		displayFolder: 6 Report
+		lineageTag: 48df068b-bcb7-5083-b0cc-c8e2f0d62120
+
+	/// Bar color: 90% or more, 80% to 90%, below 80%.
+	measure 'Usable Color' =
+			SWITCH (
+			    TRUE (),
+			    [Usable %] >= 0.9, "#1F7A8C",
+			    [Usable %] >= 0.8, "#8FB8C1",
+			    "#D9692B"
+			)
+		displayFolder: 6 Report
+		lineageTag: 77b01e73-ea49-5566-b687-8b7ba04ec476
+
+	column Empty
+		dataType: string
+		isHidden
+		lineageTag: 2460b58f-27e5-5198-b56f-873110c005f8
+		summarizeBy: none
+		sourceColumn: Empty
+
+		annotation SummarizationSetBy = User
+
+	partition 'Key Measures' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Empty = text], {})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

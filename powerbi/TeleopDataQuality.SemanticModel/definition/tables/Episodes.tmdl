@@ -1,0 +1,188 @@
+/// One row per robot episode (fact table).
+table Episodes
+	lineageTag: 8a813f7b-1b9e-5302-bb79-9df49525c192
+
+	column 'Episode Key'
+		dataType: int64
+		isKey
+		formatString: 0
+		lineageTag: f9bdcd26-c0c6-5a9b-a7c7-2d0b3d0b18be
+		summarizeBy: none
+		sourceColumn: Episode Key
+
+		annotation SummarizationSetBy = User
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Short Date
+		lineageTag: 942807ee-7a51-5988-aeda-4b93caecf171
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Lab Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 01e1ec4e-714f-5ff1-b653-a8a3c3addd16
+		summarizeBy: none
+		sourceColumn: Lab Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Scene Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c4617f17-9c36-53e3-9469-859dc0d97823
+		summarizeBy: none
+		sourceColumn: Scene Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Action Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 49e4991e-b0eb-5c28-9b7f-2ba44d0027b9
+		summarizeBy: none
+		sourceColumn: Action Key
+
+		annotation SummarizationSetBy = User
+
+	column 'Object Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: af432d30-3dfc-5bba-840b-d38268e35c37
+		summarizeBy: none
+		sourceColumn: Object Key
+
+		annotation SummarizationSetBy = User
+
+	column Camera
+		dataType: string
+		lineageTag: 1502ff69-3ea9-512d-bdc3-31f048b303c1
+		summarizeBy: none
+		sourceColumn: Camera
+
+		annotation SummarizationSetBy = User
+
+	column Instruction
+		dataType: string
+		lineageTag: 0eec95a8-4b1a-5f1d-a21b-3e599099c9e6
+		summarizeBy: none
+		sourceColumn: Instruction
+
+		annotation SummarizationSetBy = User
+
+	column 'Vague Instruction'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 968ae694-ac4f-5618-a05d-046ca1b22107
+		summarizeBy: none
+		sourceColumn: Vague Instruction
+
+		annotation SummarizationSetBy = User
+
+	column 'Clip Seconds'
+		dataType: double
+		formatString: 0.0
+		lineageTag: 4eaa2c7e-f9f5-5f6b-91bd-9de962330931
+		summarizeBy: none
+		sourceColumn: Clip Seconds
+
+		annotation SummarizationSetBy = User
+
+	column 'Idle Share'
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 697301b9-02b4-5f24-9991-6f690eaa60d6
+		summarizeBy: none
+		sourceColumn: Idle Share
+
+		annotation SummarizationSetBy = User
+
+	column 'Idle Start Seconds'
+		dataType: double
+		formatString: 0.00
+		lineageTag: ff492cdf-1bb9-58a7-87f5-b187a6801135
+		summarizeBy: none
+		sourceColumn: Idle Start Seconds
+
+		annotation SummarizationSetBy = User
+
+	column 'Longest Pause Seconds'
+		dataType: double
+		formatString: 0.00
+		lineageTag: ff34ea55-f461-52e4-b27e-c35c635bfe34
+		summarizeBy: none
+		sourceColumn: Longest Pause Seconds
+
+		annotation SummarizationSetBy = User
+
+	column 'Light Level'
+		dataType: double
+		formatString: 0
+		lineageTag: 2dd4ed7e-52bf-55bf-b3ae-464ef0c0bb34
+		summarizeBy: none
+		sourceColumn: Light Level
+
+		annotation SummarizationSetBy = User
+
+	column 'Video URL'
+		dataType: string
+		lineageTag: 6df69dae-2870-5cb2-90eb-f5217640b174
+		dataCategory: WebUrl
+		summarizeBy: none
+		sourceColumn: Video URL
+
+		annotation SummarizationSetBy = User
+
+	column 'Issue Count'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5e22e0c3-67af-5366-aea5-725423ed3f42
+		summarizeBy: none
+		sourceColumn: Issue Count
+
+		annotation SummarizationSetBy = User
+
+	column Usable
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a90fdb2f-e876-5f5d-8f8a-0b84672c250b
+		summarizeBy: none
+		sourceColumn: Usable
+
+		annotation SummarizationSetBy = User
+
+	column 'Issue List'
+		dataType: string
+		lineageTag: a4220593-29cc-5e7c-800e-ffd4f09fd970
+		summarizeBy: none
+		sourceColumn: Issue List
+
+		annotation SummarizationSetBy = User
+
+	partition Episodes = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_episode.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"Episode Key", Int64.Type}, {"Date", type date}, {"Lab Key", Int64.Type}, {"Scene Key", Int64.Type}, {"Action Key", Int64.Type}, {"Object Key", Int64.Type}, {"Camera", type text}, {"Instruction", type text}, {"Vague Instruction", Int64.Type}, {"Clip Seconds", type number}, {"Idle Share", type number}, {"Idle Start Seconds", type number}, {"Longest Pause Seconds", type number}, {"Light Level", type number}, {"Video URL", type text}, {"Issue Count", Int64.Type}, {"Usable", Int64.Type}, {"Issue List", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

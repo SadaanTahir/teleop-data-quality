@@ -1,0 +1,6 @@
+{
+  "name": "teleop-data-quality-tests",
+  "private": true,
+  "type": "module",
+  "dependencies": { "dax-sql": "0.5.0" }
+}

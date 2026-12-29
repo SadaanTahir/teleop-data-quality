@@ -1,0 +1,38 @@
+/// What the robot handled.
+table Object
+	lineageTag: c2bf3c53-f84b-5929-97c7-07673d7bc05e
+
+	column 'Object Key'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: cf8cbe5d-d2b0-5cd0-9786-d70aeaf23545
+		summarizeBy: none
+		sourceColumn: Object Key
+
+		annotation SummarizationSetBy = User
+
+	column Object
+		dataType: string
+		lineageTag: 9a656501-efbe-52f4-9194-4d2c2f80164f
+		summarizeBy: none
+		sourceColumn: Object
+		sortByColumn: 'Object Key'
+
+		annotation SummarizationSetBy = User
+
+	partition Object = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_object.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"Object Key", Int64.Type}, {"Object", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,29 @@
+relationship 907b46b4-f009-585e-8a81-19233ec38ce2
+	fromColumn: Episodes.Date
+	toColumn: Date.Date
+
+relationship 3845e37d-1e33-5b88-8aff-e11da0644925
+	fromColumn: Episodes.'Lab Key'
+	toColumn: Lab.'Lab Key'
+
+relationship 7fec39f8-1956-58b8-853f-e6c5bdd22896
+	fromColumn: Episodes.'Scene Key'
+	toColumn: Scene.'Scene Key'
+
+relationship ba6dd306-9eb3-5e61-80e7-7882da20dccf
+	fromColumn: Episodes.'Action Key'
+	toColumn: Action.'Action Key'
+
+relationship 7bafe6a5-7245-500f-bef3-569cb3fb90b8
+	fromColumn: Episodes.'Object Key'
+	toColumn: Object.'Object Key'
+
+relationship 32606fe5-3d66-501c-abcb-2c7796f9edea
+	fromColumn: Issues.'Check Key'
+	toColumn: Check.'Check Key'
+
+relationship 605911e5-085e-5d2a-a58e-13957cbbc77b
+	crossFilteringBehavior: bothDirections
+	fromColumn: Issues.'Episode Key'
+	toColumn: Episodes.'Episode Key'
+

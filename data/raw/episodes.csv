@@ -1,0 +1,1001 @@
+episode_key,lab_code,recorded_at,camera,scene,object,action,instruction,video_path
+1,36906660,2023-06-16 18:36:02,27085680,Industrial office,Other,Put,Put the pot upright,videos/36906660/2023-06-16/Fri_Jun_16_18:36:02_2023/27085680.mp4
+2,5030472d,2023-06-04 17:03:31,27904255,Industrial office,Other,Other,Wipe the plate on the table,videos/5030472d/2023-06-04/Sun_Jun__4_17:03:31_2023/27904255.mp4
+3,20d7e5d4,2023-05-15 01:38:32,20655732,Industrial office,Mug,Put,Put the mug on the plastic,videos/20d7e5d4/2023-05-15/Mon_May_15_01:38:32_2023/20655732.mp4
+4,20d7e5d4,2023-05-09 02:22:47,20655732,Industrial office,Mug,Move,Move the white mug to the middle of the table,videos/20d7e5d4/2023-05-09/Tue_May__9_02:22:47_2023/20655732.mp4
+5,36906660,2023-10-01 17:40:14,27085680,Industrial office,Cloth,Other,Unfold the cloth,videos/36906660/2023-10-01/Sun_Oct__1_17:40:14_2023/27085680.mp4
+6,36906660,2023-08-23 21:15:52,27085680,Industrial office,Other,Move,Move the balls from the plate to the bowl,videos/36906660/2023-08-23/Wed_Aug_23_21:15:52_2023/27085680.mp4
+7,e872bbe4,2023-10-14 21:54:23,28221883,Kitchen,Other,Other,Arrange the bottles on the counter in a straight line,videos/e872bbe4/2023-10-14/Sat_Oct_14_21:54:23_2023/28221883.mp4
+8,5030472d,2023-06-01 18:53:17,27904255,Industrial office,Other,Move,Move the blue three piece Lego forward,videos/5030472d/2023-06-01/Thu_Jun__1_18:53:17_2023/27904255.mp4
+9,e872bbe4,2023-11-01 22:38:41,27432424,Kitchen,Other,Put,Put the bowl on the table.,videos/e872bbe4/2023-11-01/Wed_Nov__1_22:38:41_2023/27432424.mp4
+10,beccf0c9,2023-12-02 11:41:23,23404442,Industrial office,Other,Pick,Pick up some candy from the red bowl and place it inside the blue cup on the left,videos/beccf0c9/2023-12-02/Sat_Dec__2_11:41:23_2023/23404442.mp4
+11,5030472d,2023-05-31 18:14:33,27904255,Industrial office,Other,Open,Open the door of the red microwave,videos/5030472d/2023-05-31/Wed_May_31_18:14:33_2023/27904255.mp4
+12,5030472d,2023-11-17 17:05:33,23897859,Industrial office,Other,Pick,Pick up the black sachet and slightly move it to the left.,videos/5030472d/2023-11-17/Fri_Nov_17_17:05:33_2023/23897859.mp4
+13,5030472d,2023-07-18 15:55:17,23897859,Kitchen,Other,Close,Close the faucet then open it again,videos/5030472d/2023-07-18/Tue_Jul_18_15:55:17_2023/23897859.mp4
+14,20d7e5d4,2023-06-25 18:43:09,20655732,Industrial office,Cloth,Other,Hang the cloth on the transparent screen,videos/20d7e5d4/2023-06-25/Sun_Jun_25_18:43:09_2023/20655732.mp4
+15,20d7e5d4,2023-06-03 21:58:31,20103212,Industrial office,Other,Other,Switch off the extension cord,videos/20d7e5d4/2023-06-03/Sat_Jun__3_21:58:31_2023/20103212.mp4
+16,beccf0c9,2023-04-28 11:49:35,29838012,Living room,Marker,Pick,Pick up the marker and put it in the cup,videos/beccf0c9/2023-04-28/Fri_Apr_28_11:49:35_2023/29838012.mp4
+17,5030472d,2023-06-04 17:19:43,23897859,Industrial office,Other,Pick,Pick up the small silver lid from the table and put it in the silver object on top the the plastic bottle.,videos/5030472d/2023-06-04/Sun_Jun__4_17:19:43_2023/23897859.mp4
+18,e872bbe4,2023-05-05 16:28:09,21582473,Industrial office,Drawer,Open,Open the bottom white drawer on the left,videos/e872bbe4/2023-05-05/Fri_May__5_16:28:09_2023/21582473.mp4
+19,bc15b34b,2023-04-26 16:03:44,24259877,Kitchen,Other,Move,Move the green spoon forward,videos/bc15b34b/2023-04-26/Wed_Apr_26_16:03:44_2023/24259877.mp4
+20,e872bbe4,2023-10-26 23:24:37,28221883,Kitchen,Other,Open,Open the microwave door,videos/e872bbe4/2023-10-26/Thu_Oct_26_23:24:37_2023/28221883.mp4
+21,beccf0c9,2023-06-16 22:22:49,23404442,Hallway,Other,Move,Move the lamp to the left,videos/beccf0c9/2023-06-16/Fri_Jun_16_22:22:49_2023/23404442.mp4
+22,20d7e5d4,2023-06-25 18:48:40,20655732,Industrial office,Cloth,Other,Hang the towel on the transparent stand on table,videos/20d7e5d4/2023-06-25/Sun_Jun_25_18:48:40_2023/20655732.mp4
+23,beccf0c9,2023-04-18 10:47:59,29838012,Industrial office,Marker,Remove,Remove the marker from the glass.,videos/beccf0c9/2023-04-18/Tue_Apr_18_10:47:59_2023/29838012.mp4
+24,e872bbe4,2023-08-21 17:50:32,27432424,Dining room,Bottle,Move,Move the smaller bottle to the left and shift the bigger bottle to the right near the smaller one,videos/e872bbe4/2023-08-21/Mon_Aug_21_17:50:32_2023/27432424.mp4
+25,f147f077,2023-06-07 12:07:37,20540549,Kitchen,Other,Put,Put the grey shaker inside the red bowl,videos/f147f077/2023-06-07/Wed_Jun__7_12:07:37_2023/20540549.mp4
+26,5030472d,2023-08-30 16:39:16,27904255,Kitchen,Other,Other,Flip the switch on the top left corner of the stove,videos/5030472d/2023-08-30/Wed_Aug_30_16:39:16_2023/27904255.mp4
+27,bc15b34b,2023-09-21 09:56:15,24259877,Kitchen,Other,Move,Move the green grapes forwards,videos/bc15b34b/2023-09-21/Thu_Sep_21_09:56:15_2023/24259877.mp4
+28,beccf0c9,2023-12-02 10:47:09,29838012,Industrial office,Block,Place,Place the orange block in the middle orange bowl,videos/beccf0c9/2023-12-02/Sat_Dec__2_10:47:09_2023/29838012.mp4
+29,5ed85189,2023-08-12 12:58:03,22008760,Industrial office,Other,Put,Put all the blocks one at a time in the bowl except the right yellow block farthest away from you,videos/5ed85189/2023-08-12/Sat_Aug_12_12:58:03_2023/22008760.mp4
+30,f147f077,2023-05-21 09:09:19,20540549,Kitchen,Other,Other,Empty the contents in the clear jar,videos/f147f077/2023-05-21/Sun_May_21_09:09:19_2023/20540549.mp4
+31,bc15b34b,2023-10-16 11:09:21,20521388,Industrial office,Other,Pick,Pick up the green plush toy on the plate and place it on the table,videos/bc15b34b/2023-10-16/Mon_Oct_16_11:09:21_2023/20521388.mp4
+32,20d7e5d4,2023-06-13 02:44:36,20655732,Industrial office,Other,Open,Open the slider on the top of the lid,videos/20d7e5d4/2023-06-13/Tue_Jun_13_02:44:36_2023/20655732.mp4
+33,5ed85189,2023-08-18 12:33:19,22008760,Industrial office,Block,Put,Put the yellow block in the blue cup,videos/5ed85189/2023-08-18/Fri_Aug_18_12:33:19_2023/22008760.mp4
+34,36906660,2023-08-23 21:50:45,27085680,Industrial office,Other,Other,Fold the blue shirt,videos/36906660/2023-08-23/Wed_Aug_23_21:50:45_2023/27085680.mp4
+35,5030472d,2023-07-18 14:04:48,27904255,Kitchen,Other,Move,Move the dish soap closer to the sink,videos/5030472d/2023-07-18/Tue_Jul_18_14:04:48_2023/27904255.mp4
+36,5ed85189,2023-10-15 19:55:06,22008760,Industrial office,Other,Put,Put the yellow cable on the storage box,videos/5ed85189/2023-10-15/Sun_Oct_15_19:55:06_2023/22008760.mp4
+37,5030472d,2023-04-27 15:25:29,27904255,Industrial office,Marker,Remove,Remove the black marker from the black cup,videos/5030472d/2023-04-27/Thu_Apr_27_15:25:29_2023/27904255.mp4
+38,5ed85189,2023-11-03 16:33:42,22008760,Industrial office,Other,Remove,Remove the wrench from the tool box and put it inside the black bowl,videos/5ed85189/2023-11-03/Fri_Nov__3_16:33:42_2023/22008760.mp4
+39,5ed85189,2023-07-21 12:33:38,22008760,Industrial office,Cup,Put,Put the blue cup in the orange cup,videos/5ed85189/2023-07-21/Fri_Jul_21_12:33:38_2023/22008760.mp4
+40,20d7e5d4,2023-05-16 22:16:25,20103212,Industrial office,Marker,Pick,Pick the pen and put it in the cup,videos/20d7e5d4/2023-05-16/Tue_May_16_22:16:25_2023/20103212.mp4
+41,5030472d,2023-07-19 20:31:36,23897859,Kitchen,Other,Close,Close the tap,videos/5030472d/2023-07-19/Wed_Jul_19_20:31:36_2023/23897859.mp4
+42,beccf0c9,2023-03-02 18:27:43,23404442,Office,Mug,Move,Move the white mug forwards,videos/beccf0c9/2023-03-02/Thu_Mar__2_18_27_43_2023/23404442.mp4
+43,e872bbe4,2023-09-23 03:00:36,28221883,Kitchen,Other,Pick,Pick up the small blue packet from the countertop and put it in the black wire basket.,videos/e872bbe4/2023-09-23/Sat_Sep_23_03:00:36_2023/28221883.mp4
+44,36906660,2023-06-23 20:34:30,25455306,Kitchen,Other,Other,Uncover the black pot and put the lid on the counter,videos/36906660/2023-06-23/Fri_Jun_23_20:34:30_2023/25455306.mp4
+45,5ed85189,2023-10-15 19:58:00,22008760,Industrial office,Other,Pick,Pick up the white object on the top shelf and put it in the tray behind it,videos/5ed85189/2023-10-15/Sun_Oct_15_19:58:00_2023/22008760.mp4
+46,5030472d,2023-07-27 23:30:10,27904255,Office,Other,Move,Move the black mouse to the back of the desk,videos/5030472d/2023-07-27/Thu_Jul_27_23:30:10_2023/27904255.mp4
+47,e872bbe4,2023-09-22 19:41:17,28221883,Kitchen,Other,Open,Open the trash bin,videos/e872bbe4/2023-09-22/Fri_Sep_22_19:41:17_2023/28221883.mp4
+48,f147f077,2023-05-12 14:28:48,20540549,Industrial office,Object,Pick,Pick the white object and put it in the cup,videos/f147f077/2023-05-12/Fri_May_12_14:28:48_2023/20540549.mp4
+49,5ed85189,2023-09-02 12:48:08,24400334,Industrial office,Other,Place,Place the white rope on the table,videos/5ed85189/2023-09-02/Sat_Sep__2_12:48:08_2023/24400334.mp4
+50,e872bbe4,2023-06-18 16:16:44,28221883,Office,Other,Put,Put two sets of keys on top of the blue and white object.,videos/e872bbe4/2023-06-18/Sun_Jun_18_16:16:44_2023/28221883.mp4
+51,bc15b34b,2023-05-19 15:44:29,20521388,Industrial office,Object,Pick,Pick up the yellow object and put it in the bowl,videos/bc15b34b/2023-05-19/Fri_May_19_15:44:29_2023/20521388.mp4
+52,5030472d,2023-09-03 21:35:33,27904255,Kitchen,Other,Remove,Remove the straw from the can and put it on the table,videos/5030472d/2023-09-03/Sun_Sep__3_21:35:33_2023/27904255.mp4
+53,5030472d,2023-05-19 12:46:59,23897859,Industrial office,Other,Move,Move the green basin to the right,videos/5030472d/2023-05-19/Fri_May_19_12:46:59_2023/23897859.mp4
+54,20d7e5d4,2023-06-04 18:14:34,20655732,Industrial office,Other,Turn,Turn off the extension cord,videos/20d7e5d4/2023-06-04/Sun_Jun__4_18:14:34_2023/20655732.mp4
+55,f147f077,2023-08-24 14:39:54,23960472,Kitchen,Drawer,Close,Close the top drawer,videos/f147f077/2023-08-24/Thu_Aug_24_14:39:54_2023/23960472.mp4
+56,5030472d,2023-07-20 15:35:11,23897859,Office,Bottle,Remove,Remove the blue bottle from the black tray,videos/5030472d/2023-07-20/Thu_Jul_20_15:35:11_2023/23897859.mp4
+57,20d7e5d4,2023-06-03 22:49:44,20655732,Industrial office,Other,Other,Hang the blue coat hanger on the rod,videos/20d7e5d4/2023-06-03/Sat_Jun__3_22:49:44_2023/20655732.mp4
+58,36906660,2023-08-23 21:53:58,27085680,Industrial office,Other,Other,Unfold the blue shirt,videos/36906660/2023-08-23/Wed_Aug_23_21:53:58_2023/27085680.mp4
+59,5ed85189,2023-10-15 20:17:46,22008760,Industrial office,Object,Put,Put the white object into the cream box,videos/5ed85189/2023-10-15/Sun_Oct_15_20:17:46_2023/22008760.mp4
+60,f147f077,2023-06-07 11:35:28,23960472,Kitchen,Lid,Take,Take the lid off the silver pot,videos/f147f077/2023-06-07/Wed_Jun__7_11:35:28_2023/23960472.mp4
+61,beccf0c9,2023-03-08 13:54:21,23404442,Office,Marker,Put,Put the pen in the bowl,videos/beccf0c9/2023-03-08/Wed_Mar__8_13_54_21_2023/23404442.mp4
+62,5ed85189,2023-07-31 19:28:03,22008760,Industrial office,Block,Put,Put the green block into the black bowl,videos/5ed85189/2023-07-31/Mon_Jul_31_19:28:03_2023/22008760.mp4
+63,5ed85189,2023-11-20 10:14:48,22008760,Industrial office,Cloth,Pick,Pick the cloth and shove it in the box,videos/5ed85189/2023-11-20/Mon_Nov_20_10:14:48_2023/22008760.mp4
+64,20d7e5d4,2023-05-21 19:49:41,20655732,Industrial office,Mug,Move,Move the yellow mug forwards,videos/20d7e5d4/2023-05-21/Sun_May_21_19:49:41_2023/20655732.mp4
+65,5030472d,2023-06-11 17:23:53,23897859,Kitchen,Other,Put,Put the thermos cup lid on the thermos cup in the sink,videos/5030472d/2023-06-11/Sun_Jun_11_17:23:53_2023/23897859.mp4
+66,bc15b34b,2023-05-20 14:56:07,20521388,Industrial office,Cloth,Other,Use the towel to wipe the desk,videos/bc15b34b/2023-05-20/Sat_May_20_14:56:07_2023/20521388.mp4
+67,e872bbe4,2023-08-23 12:31:39,25916956,Kitchen,Other,Take,Take the spatula on top of the black pot and put it inside the pot,videos/e872bbe4/2023-08-23/Wed_Aug_23_12:31:39_2023/25916956.mp4
+68,20d7e5d4,2023-05-15 01:22:11,20103212,Industrial office,Mug,Move,Move the mug forward,videos/20d7e5d4/2023-05-15/Mon_May_15_01:22:11_2023/20103212.mp4
+69,bc15b34b,2023-04-12 16:36:10,20521388,Office,Marker,Take,Take the marker out of the pot and put it on the right side of the table,videos/bc15b34b/2023-04-12/Wed_Apr_12_16:36:10_2023/20521388.mp4
+70,beccf0c9,2023-04-20 13:58:38,29838012,Industrial office,Marker,Pick,Pick up the marker and put it in the measuring cup,videos/beccf0c9/2023-04-20/Thu_Apr_20_13:58:38_2023/29838012.mp4
+71,5ed85189,2023-10-15 19:31:15,24400334,Industrial office,Other,Pick,Pick up the black cable and put it in the tool box,videos/5ed85189/2023-10-15/Sun_Oct_15_19:31:15_2023/24400334.mp4
+72,20d7e5d4,2023-05-29 23:00:59,20103212,Industrial office,Other,Other,Push the button on the top of the coffee machine,videos/20d7e5d4/2023-05-29/Mon_May_29_23:00:59_2023/20103212.mp4
+73,e872bbe4,2023-09-22 18:20:41,27432424,Kitchen,Other,Move,Move the glass jar inside the dishwasher to the left,videos/e872bbe4/2023-09-22/Fri_Sep_22_18:20:41_2023/27432424.mp4
+74,20d7e5d4,2023-06-25 18:24:37,20655732,Industrial office,Cloth,Remove,Remove the white cloth from the glass panel,videos/20d7e5d4/2023-06-25/Sun_Jun_25_18:24:37_2023/20655732.mp4
+75,5030472d,2023-07-24 18:16:19,27904255,Kitchen,Other,Put,Put a coin in the jar,videos/5030472d/2023-07-24/Mon_Jul_24_18:16:19_2023/27904255.mp4
+76,20d7e5d4,2023-05-22 12:08:22,20655732,Industrial office,Marker,Pick,Pick up the pen from the table and slightly move it backwards.,videos/20d7e5d4/2023-05-22/Mon_May_22_12:08:22_2023/20655732.mp4
+77,5030472d,2023-05-07 16:29:15,27904255,Industrial office,Marker,Put,Put the marker in the cup,videos/5030472d/2023-05-07/Sun_May__7_16:29:15_2023/27904255.mp4
+78,764db432,2023-04-20 13:14:39,22246076,Industrial office,Marker,Put,Put the marker in the bowl,videos/764db432/2023-04-20/Thu_Apr_20_13:14:39_2023/22246076.mp4
+79,5ed85189,2023-09-04 19:43:55,24400334,Industrial office,Other,Put,Put the screwdriver in the open drawer then close the drawer,videos/5ed85189/2023-09-04/Mon_Sep__4_19:43:55_2023/24400334.mp4
+80,20d7e5d4,2023-05-29 23:04:18,20103212,Industrial office,Cloth,Put,Put the cloth on the table,videos/20d7e5d4/2023-05-29/Mon_May_29_23:04:18_2023/20103212.mp4
+81,5030472d,2023-07-29 21:09:15,27904255,Bathroom,Other,Other,Push the faucet handle upwards,videos/5030472d/2023-07-29/Sat_Jul_29_21:09:15_2023/27904255.mp4
+82,20d7e5d4,2023-06-19 23:25:52,20655732,Industrial office,Other,Open,Open the clear container,videos/20d7e5d4/2023-06-19/Mon_Jun_19_23:25:52_2023/20655732.mp4
+83,e872bbe4,2023-06-30 22:12:02,21582473,Kitchen,Other,Close,Close the top drawer of the bottom cabinet on the left,videos/e872bbe4/2023-06-30/Fri_Jun_30_22:12:02_2023/21582473.mp4
+84,764db432,2023-04-20 14:23:54,22246076,Kitchen,Object,Pick,Pick an object from the cup,videos/764db432/2023-04-20/Thu_Apr_20_14:23:54_2023/22246076.mp4
+85,20d7e5d4,2023-06-20 00:04:23,20103212,Industrial office,Other,Remove,Remove two bottles from the container and place them on the table,videos/20d7e5d4/2023-06-19/Tue_Jun_20_00:04:23_2023/20103212.mp4
+86,beccf0c9,2023-07-17 11:03:52,29838012,Laundry room,Other,Other,Push the detergent compartment of the machine,videos/beccf0c9/2023-07-17/Mon_Jul_17_11:03:52_2023/29838012.mp4
+87,5ed85189,2023-11-30 13:59:02,22008760,Industrial office,Other,Put,Put the papers on the counter into the recycle bin,videos/5ed85189/2023-11-30/Thu_Nov_30_13:59:02_2023/22008760.mp4
+88,bc15b34b,2023-11-08 10:43:30,24259877,Office,Other,Take,Take the brown plush toy out of the white and green pot on the left,videos/bc15b34b/2023-11-08/Wed_Nov__8_10:43:30_2023/24259877.mp4
+89,20d7e5d4,2023-05-16 14:11:32,20103212,Industrial office,Marker,Put,Put the blue marker inside the yellow mug,videos/20d7e5d4/2023-05-16/Tue_May_16_14:11:32_2023/20103212.mp4
+90,36906660,2023-10-01 18:11:47,27085680,Industrial office,Cloth,Other,Unfold the orange cloth,videos/36906660/2023-10-01/Sun_Oct__1_18:11:47_2023/27085680.mp4
+91,20d7e5d4,2023-05-18 17:08:08,20655732,Industrial office,Marker,Remove,Remove the marker from the cup.,videos/20d7e5d4/2023-05-18/Thu_May_18_17:08:08_2023/20655732.mp4
+92,e872bbe4,2023-05-05 17:45:09,21582473,Industrial office,Other,Other,Pull out the storage basket,videos/e872bbe4/2023-05-05/Fri_May__5_17:45:09_2023/21582473.mp4
+93,e872bbe4,2023-04-21 00:44:19,21582473,Industrial office,Marker,Pick,Pick the pen and put it in the cup,videos/e872bbe4/2023-04-21/Fri_Apr_21_00:44:19_2023/21582473.mp4
+94,20d7e5d4,2023-05-16 19:28:56,20103212,Office,Marker,Take,Take the marker from the cup and put it on the table,videos/20d7e5d4/2023-05-16/Tue_May_16_19:28:56_2023/20103212.mp4
+95,e872bbe4,2023-07-01 18:13:13,21582473,Kitchen,Lid,Take,Take the lid off the wok and place it on the counter,videos/e872bbe4/2023-07-01/Sat_Jul__1_18:13:13_2023/21582473.mp4
+96,beccf0c9,2023-07-05 16:03:11,23404442,Kitchen,Bottle,Place,"Place the blue bottle upright on the bottom right corner of the counter, hang the white object on the side of the fri...",videos/beccf0c9/2023-07-05/Wed_Jul__5_16:03:11_2023/23404442.mp4
+97,e872bbe4,2023-07-01 16:48:26,21582473,Kitchen,Other,Pick,"Pick up the spoon from the countertop, scoop some powder from the bowl and put the scooped  powder in the other bowl",videos/e872bbe4/2023-07-01/Sat_Jul__1_16:48:26_2023/21582473.mp4
+98,5ed85189,2023-08-17 17:48:29,22008760,Industrial office,Block,Put,Put the yellow block inside the light blue cup,videos/5ed85189/2023-08-17/Thu_Aug_17_17:48:29_2023/22008760.mp4
+99,5ed85189,2023-09-02 15:01:55,22008760,Industrial office,Other,Place,Place the fruits and vegetables in the two black bowls,videos/5ed85189/2023-09-02/Sat_Sep__2_15:01:55_2023/22008760.mp4
+100,20d7e5d4,2023-06-25 18:04:30,20103212,Industrial office,Cloth,Remove,Remove the cloth from the brown board and place it on the counter,videos/20d7e5d4/2023-06-25/Sun_Jun_25_18:04:30_2023/20103212.mp4
+101,36906660,2023-06-18 19:47:10,25455306,Industrial office,Other,Other,Slide the curtain to close,videos/36906660/2023-06-18/Sun_Jun_18_19:47:10_2023/25455306.mp4
+102,beccf0c9,2023-06-13 11:05:57,29838012,Industrial office,Other,Move,Move the third rod to the right,videos/beccf0c9/2023-06-13/Tue_Jun_13_11:05:57_2023/29838012.mp4
+103,beccf0c9,2023-07-10 16:14:04,23404442,Kitchen,Cloth,Other,Use the towel to wipe the plate,videos/beccf0c9/2023-07-10/Mon_Jul_10_16:14:04_2023/23404442.mp4
+104,5030472d,2023-07-18 22:11:57,27904255,Kitchen,Other,Close,Close the tap then open it,videos/5030472d/2023-07-18/Tue_Jul_18_22:11:57_2023/27904255.mp4
+105,5030472d,2023-08-15 23:23:15,23897859,Kitchen,Other,Other,Press the button on the white lid then put the lid on the table,videos/5030472d/2023-08-15/Tue_Aug_15_23:23:15_2023/23897859.mp4
+106,36906660,2023-07-07 21:26:02,25455306,Industrial office,Drawer,Close,Close the drawer,videos/36906660/2023-07-07/Fri_Jul__7_21:26:02_2023/25455306.mp4
+107,bc15b34b,2023-11-16 11:12:20,20521388,Industrial office,Other,Open,Open the left door of the cabinet on the right,videos/bc15b34b/2023-11-16/Thu_Nov_16_11:12:20_2023/20521388.mp4
+108,bc15b34b,2023-11-20 11:18:18,20521388,Industrial office,Other,Close,Close the left door of the cabinet,videos/bc15b34b/2023-11-20/Mon_Nov_20_11:18:18_2023/20521388.mp4
+109,beccf0c9,2023-12-02 10:45:06,23404442,Industrial office,Other,Pick,Pick up the scissors from the bowl and put it on the table,videos/beccf0c9/2023-12-02/Sat_Dec__2_10:45:06_2023/23404442.mp4
+110,5030472d,2023-06-02 17:23:21,23897859,Industrial office,Bottle,Take,Take the glass bottle on the board and put it on the desk,videos/5030472d/2023-06-02/Fri_Jun__2_17:23:21_2023/23897859.mp4
+111,5ed85189,2023-10-27 19:50:52,24400334,Industrial office,Other,Pick,Pick up the green cube and put it in the bowl,videos/5ed85189/2023-10-27/Fri_Oct_27_19:50:52_2023/24400334.mp4
+112,5ed85189,2023-11-06 15:54:43,22008760,Industrial office,Other,Put,Put the black tape on the pair of scissors,videos/5ed85189/2023-11-06/Mon_Nov__6_15:54:43_2023/22008760.mp4
+113,beccf0c9,2023-05-12 10:47:17,23404442,Industrial office,Marker,Move,Move the pen slightly to the left,videos/beccf0c9/2023-05-12/Fri_May_12_10:47:17_2023/23404442.mp4
+114,e872bbe4,2023-08-24 12:42:05,25916956,Kitchen,Object,Put,Put the pink object on the counter top,videos/e872bbe4/2023-08-24/Thu_Aug_24_12:42:05_2023/25916956.mp4
+115,20d7e5d4,2023-05-20 15:32:13,20655732,Industrial office,Marker,Put,Put the marker in the cup,videos/20d7e5d4/2023-05-20/Sat_May_20_15:32:13_2023/20655732.mp4
+116,e872bbe4,2023-09-22 19:07:03,27432424,Kitchen,Other,Other,Push the tap lever backwards,videos/e872bbe4/2023-09-22/Fri_Sep_22_19:07:03_2023/27432424.mp4
+117,5030472d,2023-05-17 15:46:44,27904255,Industrial office,Other,Other,Wipe the whiteboard with the duster,videos/5030472d/2023-05-17/Wed_May_17_15:46:44_2023/27904255.mp4
+118,36906660,2023-04-29 21:36:35,23748752,Kitchen,Marker,Pick,Pick up the black pen from the mug cup and place it on the table.,videos/36906660/2023-04-29/Sat_Apr_29_21:36:35_2023/23748752.mp4
+119,e872bbe4,2023-09-23 01:49:04,27432424,Kitchen,Other,Pick,Pick up a packet from the counter and put it in the black basket,videos/e872bbe4/2023-09-23/Sat_Sep_23_01:49:04_2023/27432424.mp4
+120,5ed85189,2023-08-12 16:01:49,24400334,Industrial office,Other,Remove,Remove the cable from the clear plastic,videos/5ed85189/2023-08-12/Sat_Aug_12_16:01:49_2023/24400334.mp4
+121,36906660,2023-06-16 18:42:12,27085680,Industrial office,Other,Put,Put the banana plush toy in the basket,videos/36906660/2023-06-16/Fri_Jun_16_18:42:12_2023/27085680.mp4
+122,f147f077,2023-04-18 15:27:56,23960472,Industrial office,Cup,Move,Move the cup slightly to the left,videos/f147f077/2023-04-18/Tue_Apr_18_15_27_56_2023/23960472.mp4
+123,beccf0c9,2023-11-02 16:02:43,23404442,Industrial office,Cup,Put,Put the cup in the lying position,videos/beccf0c9/2023-11-02/Thu_Nov__2_16:02:43_2023/23404442.mp4
+124,bc15b34b,2023-05-15 11:07:52,20521388,Industrial office,Other,Put,Put the carrot plushy on the pan,videos/bc15b34b/2023-05-15/Mon_May_15_11:07:52_2023/20521388.mp4
+125,beccf0c9,2023-03-08 17:54:03,29838012,Office,Marker,Take,Take the black pen out of the bowl,videos/beccf0c9/2023-03-08/Wed_Mar__8_17_54_03_2023/29838012.mp4
+126,4b1df5eb,2023-08-31 17:52:54,32907025,Industrial office,Bottle,Move,Move the bottle forward,videos/4b1df5eb/2023-08-31/Thu_Aug_31_17:52:54_2023/32907025.mp4
+127,20d7e5d4,2023-05-16 20:12:14,20103212,Industrial office,Marker,Remove,Remove the pen from the cup and put it on the table,videos/20d7e5d4/2023-05-16/Tue_May_16_20:12:14_2023/20103212.mp4
+128,beccf0c9,2023-07-17 10:55:19,29838012,Laundry room,Other,Close,Close the detergent dispenser of the washing machine to the left.,videos/beccf0c9/2023-07-17/Mon_Jul_17_10:55:19_2023/29838012.mp4
+129,bc15b34b,2023-04-17 15:12:14,20521388,Industrial office,Marker,Remove,Remove the marker from the pot,videos/bc15b34b/2023-04-17/Mon_Apr_17_15:12:14_2023/20521388.mp4
+130,beccf0c9,2023-04-26 09:55:37,29838012,Industrial office,Marker,Take,Take the yellow pen out of the white mug,videos/beccf0c9/2023-04-26/Wed_Apr_26_09:55:37_2023/29838012.mp4
+131,36906660,2023-07-19 16:45:44,27085680,Kitchen,Cloth,Other,Fold the towel on the table diagonally twice.,videos/36906660/2023-07-19/Wed_Jul_19_16:45:44_2023/27085680.mp4
+132,f147f077,2023-05-30 17:50:45,23960472,Kitchen,Cloth,Put,Put the dish cloth on the pan,videos/f147f077/2023-05-30/Tue_May_30_17:50:45_2023/23960472.mp4
+133,beccf0c9,2023-04-26 09:37:56,23404442,Industrial office,Marker,Put,Put the pen inside the blue cup,videos/beccf0c9/2023-04-26/Wed_Apr_26_09:37:56_2023/23404442.mp4
+134,5ed85189,2023-07-12 12:23:07,22008760,Industrial office,Other,Move,Move the mouse away from you,videos/5ed85189/2023-07-12/Wed_Jul_12_12:23:07_2023/22008760.mp4
+135,bc15b34b,2023-06-20 18:12:02,20521388,Industrial office,Block,Put,Put the longer rectangular block on top of the cube,videos/bc15b34b/2023-06-20/Tue_Jun_20_18:12:02_2023/20521388.mp4
+136,e872bbe4,2023-04-21 00:31:24,21582473,Industrial office,Cup,Move,Move the cup to the left,videos/e872bbe4/2023-04-21/Fri_Apr_21_00:31:24_2023/21582473.mp4
+137,e872bbe4,2023-08-24 12:45:31,27432424,Kitchen,Other,Take,Take the bag plastic bag from on top of the microwave and place it on the countertop,videos/e872bbe4/2023-08-24/Thu_Aug_24_12:45:31_2023/27432424.mp4
+138,4b1df5eb,2023-11-25 19:17:45,35215462,Industrial office,Other,Other,Pour the contents in the black mug on the right onto the white plate,videos/4b1df5eb/2023-11-25/Sat_Nov_25_19:17:45_2023/35215462.mp4
+139,beccf0c9,2023-05-04 13:41:33,29838012,Industrial office,Marker,Take,Take the pen out of the bowl and place it on the table,videos/beccf0c9/2023-05-04/Thu_May__4_13:41:33_2023/29838012.mp4
+140,5030472d,2023-07-17 11:45:52,23897859,Kitchen,Cup,Pick,Pick the cup and move it to the left on the counter,videos/5030472d/2023-07-17/Mon_Jul_17_11:45:52_2023/23897859.mp4
+141,36906660,2023-06-16 16:35:10,25455306,Industrial office,Cloth,Other,Pull the white cloth from the chair back to the sitting base of the chair.,videos/36906660/2023-06-16/Fri_Jun_16_16:35:10_2023/25455306.mp4
+142,5ed85189,2023-11-22 13:23:26,24400334,Industrial office,Other,Other,Unfold the rope on the table,videos/5ed85189/2023-11-22/Wed_Nov_22_13:23:26_2023/24400334.mp4
+143,764db432,2023-05-28 17:16:23,26638268,Industrial office,Other,Open,Open the bottom drawer of the file cabinet,videos/764db432/2023-05-28/Sun_May_28_17:16:23_2023/26638268.mp4
+144,20d7e5d4,2023-06-20 03:03:15,20655732,Industrial office,Bottle,Move,Move a bottle from the tray to the table,videos/20d7e5d4/2023-06-20/Tue_Jun_20_03:03:15_2023/20655732.mp4
+145,5030472d,2023-08-17 21:42:41,27904255,Kitchen,Cloth,Other,Unfold the grey towel,videos/5030472d/2023-08-17/Thu_Aug_17_21:42:41_2023/27904255.mp4
+146,20d7e5d4,2023-06-20 04:14:09,20655732,Industrial office,Other,Other,Switch off the second socket on the extension adapter,videos/20d7e5d4/2023-06-20/Tue_Jun_20_04:14:09_2023/20655732.mp4
+147,e872bbe4,2023-06-30 22:09:29,28221883,Kitchen,Drawer,Other,Push the open drawer closed,videos/e872bbe4/2023-06-30/Fri_Jun_30_22:09:29_2023/28221883.mp4
+148,5030472d,2023-07-27 23:18:17,23897859,Office,Other,Put,Put the mouse behind the keyboard,videos/5030472d/2023-07-27/Thu_Jul_27_23:18:17_2023/23897859.mp4
+149,5030472d,2023-08-19 10:45:31,23897859,Dining room,Other,Close,Close the chamber of the coffee machine,videos/5030472d/2023-08-19/Sat_Aug_19_10:45:31_2023/23897859.mp4
+150,beccf0c9,2023-05-04 15:57:08,29838012,Industrial office,Marker,Put,Put the marker in the grey bowl,videos/beccf0c9/2023-05-04/Thu_May__4_15:57:08_2023/29838012.mp4
+151,5030472d,2023-09-03 22:32:25,23897859,Kitchen,Other,Pick,Pick the fork from the cup and put it on the table,videos/5030472d/2023-09-03/Sun_Sep__3_22:32:25_2023/23897859.mp4
+152,e872bbe4,2023-10-17 21:47:48,28221883,Kitchen,Other,Pick,Pick up the cooking stick and stir in the pot,videos/e872bbe4/2023-10-17/Tue_Oct_17_21:47:48_2023/28221883.mp4
+153,36906660,2023-06-29 19:36:42,25455306,Industrial office,Other,Other,Slide the curtain to the right,videos/36906660/2023-06-29/Thu_Jun_29_19:36:42_2023/25455306.mp4
+154,36906660,2023-10-30 00:58:04,27085680,Kitchen,Drawer,Open,Open the drawer and put the plush toys into the drawer,videos/36906660/2023-10-30/Mon_Oct_30_00:58:04_2023/27085680.mp4
+155,beccf0c9,2023-07-20 14:07:28,23404442,Bathroom,Other,Open,Open the tap and then close it,videos/beccf0c9/2023-07-20/Thu_Jul_20_14:07:28_2023/23404442.mp4
+156,e872bbe4,2023-09-22 20:30:10,27432424,Kitchen,Other,Pick,Pick up an object on the countertop and put it in the white bin.,videos/e872bbe4/2023-09-22/Fri_Sep_22_20:30:10_2023/27432424.mp4
+157,bc15b34b,2023-04-12 14:10:40,24259877,Office,Marker,Pick,Pick up the black pen and place it in the silver cup.,videos/bc15b34b/2023-04-12/Wed_Apr_12_14:10:40_2023/24259877.mp4
+158,20d7e5d4,2023-05-16 17:37:30,20655732,Office,Other,Put,Put the spoon in the white mug,videos/20d7e5d4/2023-05-16/Tue_May_16_17:37:30_2023/20655732.mp4
+159,e872bbe4,2023-06-17 12:02:34,28221883,Kitchen,Other,Remove,Remove the chopstick from the dish rack and place it inside the open drawer,videos/e872bbe4/2023-06-17/Sat_Jun_17_12:02:34_2023/28221883.mp4
+160,beccf0c9,2023-05-08 16:13:44,29838012,Industrial office,Marker,Pick,Pick up the pen and place it in the cup,videos/beccf0c9/2023-05-08/Mon_May__8_16:13:44_2023/29838012.mp4
+161,20d7e5d4,2023-06-20 00:06:19,20103212,Industrial office,Other,Put,Put one of the things in the clear container on the table,videos/20d7e5d4/2023-06-19/Tue_Jun_20_00:06:19_2023/20103212.mp4
+162,e872bbe4,2023-04-21 21:20:07,28221883,Industrial office,Other,Other,No action,videos/e872bbe4/2023-04-21/Fri_Apr_21_21:20:07_2023/28221883.mp4
+163,bc15b34b,2023-07-21 19:06:01,24259877,Industrial office,Cloth,Move,Move the green cloth,videos/bc15b34b/2023-07-21/Fri_Jul_21_19:06:01_2023/24259877.mp4
+164,764db432,2023-06-18 18:37:39,26638268,Industrial office,Other,Close,Close the bottom drawer of the white file cabinet,videos/764db432/2023-06-18/Sun_Jun_18_18:37:39_2023/26638268.mp4
+165,5ed85189,2023-08-17 17:47:28,22008760,Industrial office,Block,Put,Put the yellow block in the blue cup,videos/5ed85189/2023-08-17/Thu_Aug_17_17:47:28_2023/22008760.mp4
+166,5ed85189,2023-07-12 11:34:57,22008760,Industrial office,Other,Other,Left click the mouse,videos/5ed85189/2023-07-12/Wed_Jul_12_11:34:57_2023/22008760.mp4
+167,beccf0c9,2023-06-30 21:39:20,23404442,Kitchen,Other,Open,Open the second top cupboard door from the left,videos/beccf0c9/2023-06-30/Fri_Jun_30_21:39:20_2023/23404442.mp4
+168,beccf0c9,2023-05-19 11:36:29,29838012,Industrial office,Other,Close,Close the lid of the black bin,videos/beccf0c9/2023-05-19/Fri_May_19_11:36:29_2023/29838012.mp4
+169,beccf0c9,2023-03-08 17:01:45,23404442,Office,Other,Move,Move the bowl to the left,videos/beccf0c9/2023-03-08/Wed_Mar__8_17_01_45_2023/23404442.mp4
+170,36906660,2023-04-29 22:18:25,23748752,Kitchen,Marker,Pick,Pick the marker from the cup and put it on the table,videos/36906660/2023-04-29/Sat_Apr_29_22:18:25_2023/23748752.mp4
+171,20d7e5d4,2023-05-18 15:14:56,20103212,Industrial office,Other,Put,Put the marker inside the mug cup,videos/20d7e5d4/2023-05-18/Thu_May_18_15:14:56_2023/20103212.mp4
+172,20d7e5d4,2023-05-31 13:18:31,20655732,Industrial office,Other,Pick,Pick up the charger and move it slightly to the left.,videos/20d7e5d4/2023-05-31/Wed_May_31_13:18:31_2023/20655732.mp4
+173,5030472d,2023-06-02 22:24:49,27904255,Industrial office,Other,Move,Move the silver bowl to the right side of the desk,videos/5030472d/2023-06-02/Fri_Jun__2_22:24:49_2023/27904255.mp4
+174,5ed85189,2023-10-13 19:53:43,24400334,Industrial office,Other,Put,Put the wrench inside the blue cup on the right,videos/5ed85189/2023-10-13/Fri_Oct_13_19:53:43_2023/24400334.mp4
+175,5030472d,2023-07-25 11:47:43,23897859,Kitchen,Other,Close,Close the left cabinet door,videos/5030472d/2023-07-25/Tue_Jul_25_11:47:43_2023/23897859.mp4
+176,e872bbe4,2023-08-21 22:35:45,27432424,Living room,Marker,Put,Put the marker in the bag,videos/e872bbe4/2023-08-21/Mon_Aug_21_22:35:45_2023/27432424.mp4
+177,e872bbe4,2023-09-22 14:34:02,28221883,Kitchen,Other,Other,Scoop a spoonful of things from the bowl and put them in the glass,videos/e872bbe4/2023-09-22/Fri_Sep_22_14:34:02_2023/28221883.mp4
+178,20d7e5d4,2023-06-04 00:03:38,20103212,Industrial office,Other,Other,Push the switch of the extension cord,videos/20d7e5d4/2023-06-03/Sun_Jun__4_00:03:38_2023/20103212.mp4
+179,e872bbe4,2023-08-21 21:11:27,25916956,Living room,Cup,Pick,Pick up the cup and pour some of its contents in the other cup,videos/e872bbe4/2023-08-21/Mon_Aug_21_21:11:27_2023/25916956.mp4
+180,20d7e5d4,2023-06-25 04:35:43,20655732,Industrial office,Other,Turn,Turn on the second switch from the right side of the adapter,videos/20d7e5d4/2023-06-25/Sun_Jun_25_04:35:43_2023/20655732.mp4
+181,5030472d,2023-06-03 19:27:11,23897859,Industrial office,Other,Other,Pour the contents in the dark green cup into the orange bowl,videos/5030472d/2023-06-03/Sat_Jun__3_19:27:11_2023/23897859.mp4
+182,5030472d,2023-06-11 15:36:07,27904255,Kitchen,Other,Take,Take the silver butter knife out of the black lunchbox and put it on the dishrack,videos/5030472d/2023-06-11/Sun_Jun_11_15:36:07_2023/27904255.mp4
+183,5030472d,2023-08-17 22:26:13,23897859,Kitchen,Cloth,Other,Fold the towel once,videos/5030472d/2023-08-17/Thu_Aug_17_22:26:13_2023/23897859.mp4
+184,20d7e5d4,2023-05-22 11:56:56,20655732,Industrial office,Object,Move,Move the object to the left side of the table,videos/20d7e5d4/2023-05-22/Mon_May_22_11:56:56_2023/20655732.mp4
+185,5030472d,2023-07-29 14:27:25,27904255,Office,Other,Turn,Turn off the desk lamp,videos/5030472d/2023-07-29/Sat_Jul_29_14:27:25_2023/27904255.mp4
+186,5030472d,2023-05-31 19:27:18,23897859,Industrial office,Bottle,Move,Move the bottle to the left,videos/5030472d/2023-05-31/Wed_May_31_19:27:18_2023/23897859.mp4
+187,5ed85189,2023-07-14 15:15:38,22008760,Industrial office,Other,Put,Put the pink bowl inside the black bowl,videos/5ed85189/2023-07-14/Fri_Jul_14_15:15:38_2023/22008760.mp4
+188,5030472d,2023-06-11 15:04:48,27904255,Kitchen,Other,Other,Use the sponge to wipe the counter,videos/5030472d/2023-06-11/Sun_Jun_11_15:04:48_2023/27904255.mp4
+189,beccf0c9,2023-06-07 10:00:06,29838012,Industrial office,Other,Other,Use the green eraser to wipe the whiteboard,videos/beccf0c9/2023-06-07/Wed_Jun__7_10:00:06_2023/29838012.mp4
+190,20d7e5d4,2023-05-17 17:30:19,20655732,Industrial office,Other,Remove,Remove the white spoon from the mug and place it on the table,videos/20d7e5d4/2023-05-17/Wed_May_17_17:30:19_2023/20655732.mp4
+191,f147f077,2023-06-07 11:48:09,23960472,Kitchen,Other,Put,Put the clear cover on the white thing,videos/f147f077/2023-06-07/Wed_Jun__7_11:48:09_2023/23960472.mp4
+192,beccf0c9,2023-05-04 15:48:07,23404442,Industrial office,Marker,Remove,Remove the marker from the green bowl and put it in the table,videos/beccf0c9/2023-05-04/Thu_May__4_15:48:07_2023/23404442.mp4
+193,20d7e5d4,2023-06-13 01:26:43,20655732,Industrial office,Other,Other,Slide the black part of the lid,videos/20d7e5d4/2023-06-13/Tue_Jun_13_01:26:43_2023/20655732.mp4
+194,e872bbe4,2023-04-21 21:06:48,21582473,Industrial office,Marker,Move,Move the marker out of the white cup and place it on the table,videos/e872bbe4/2023-04-21/Fri_Apr_21_21:06:48_2023/21582473.mp4
+195,36906660,2023-07-15 23:14:06,25455306,Industrial office,Cloth,Pick,Pick the cloth and move it to the right on the counter,videos/36906660/2023-07-15/Sat_Jul_15_23:14:06_2023/25455306.mp4
+196,e872bbe4,2023-08-22 21:48:49,25916956,Living room,Other,Remove,Remove the green hat from the basket and put it on the table,videos/e872bbe4/2023-08-22/Tue_Aug_22_21:48:49_2023/25916956.mp4
+197,e872bbe4,2023-04-23 11:13:52,21582473,Industrial office,Object,Put,Put the white object in the white mug cup,videos/e872bbe4/2023-04-23/Sun_Apr_23_11:13:52_2023/21582473.mp4
+198,beccf0c9,2023-07-18 23:49:54,29838012,Kitchen,Other,Open,Open the left door of the cabinet above the faucet,videos/beccf0c9/2023-07-18/Tue_Jul_18_23:49:54_2023/29838012.mp4
+199,20d7e5d4,2023-05-15 01:22:55,20655732,Industrial office,Mug,Move,Move the green mug to the left,videos/20d7e5d4/2023-05-15/Mon_May_15_01:22:55_2023/20655732.mp4
+200,beccf0c9,2023-07-18 22:21:56,29838012,Kitchen,Other,Place,Place the container on its side,videos/beccf0c9/2023-07-18/Tue_Jul_18_22:21:56_2023/29838012.mp4
+201,5ed85189,2023-12-02 18:04:27,22008760,Industrial office,Other,Put,Put the rubber band on the cup,videos/5ed85189/2023-12-02/Sat_Dec__2_18:04:27_2023/22008760.mp4
+202,bc15b34b,2023-07-14 14:56:01,20521388,Industrial office,Drawer,Open,Open the drawer,videos/bc15b34b/2023-07-14/Fri_Jul_14_14:56:01_2023/20521388.mp4
+203,5030472d,2023-07-18 11:25:42,23897859,Office,Other,Remove,Remove the blue t-shirt from the black chair and put it on the sofa,videos/5030472d/2023-07-18/Tue_Jul_18_11:25:42_2023/23897859.mp4
+204,5030472d,2023-04-27 15:30:42,23897859,Industrial office,Marker,Put,Put the marker in the cup,videos/5030472d/2023-04-27/Thu_Apr_27_15:30:42_2023/23897859.mp4
+205,beccf0c9,2023-05-11 13:32:43,23404442,Industrial office,Marker,Pick,Pick up the marker from the cup and put it on the table,videos/beccf0c9/2023-05-11/Thu_May_11_13:32:43_2023/23404442.mp4
+206,5ed85189,2023-11-04 17:38:04,22008760,Industrial office,Other,Pick,Pick up the seal tape and put it in the bowl,videos/5ed85189/2023-11-04/Sat_Nov__4_17:38:04_2023/22008760.mp4
+207,beccf0c9,2023-05-08 15:21:24,23404442,Industrial office,Marker,Remove,Remove the green marker from the blue bowl,videos/beccf0c9/2023-05-08/Mon_May__8_15:21:24_2023/23404442.mp4
+208,5ed85189,2023-12-02 17:32:45,22008760,Industrial office,Other,Put,Put the rubber band on the bottom of the brown coffee cup,videos/5ed85189/2023-12-02/Sat_Dec__2_17:32:45_2023/22008760.mp4
+209,beccf0c9,2023-05-18 14:30:40,29838012,Kitchen,Object,Remove,Remove the white object in the drawer and put it on the counter,videos/beccf0c9/2023-05-18/Thu_May_18_14:30:40_2023/29838012.mp4
+210,5030472d,2023-05-11 17:34:39,27904255,Industrial office,Marker,Put,Put the orange marker in the mug on the table,videos/5030472d/2023-05-11/Thu_May_11_17:34:39_2023/27904255.mp4
+211,36906660,2023-10-09 22:06:17,25455306,Industrial office,Object,Take,Take the purple object in the bowl and put it on the table,videos/36906660/2023-10-09/Mon_Oct__9_22:06:17_2023/25455306.mp4
+212,5030472d,2023-05-29 19:09:31,23897859,Industrial office,Other,Close,Close the glass jar with the glass lid on the table,videos/5030472d/2023-05-29/Mon_May_29_19:09:31_2023/23897859.mp4
+213,5ed85189,2023-11-24 16:19:53,24400334,Industrial office,Object,Move,"Move the orange object and the white hood to the right, and the white rope to the left of the table",videos/5ed85189/2023-11-24/Fri_Nov_24_16:19:53_2023/24400334.mp4
+214,5ed85189,2023-10-13 20:21:59,24400334,Industrial office,Other,Put,Put the rubik's cube on the top of the shelf,videos/5ed85189/2023-10-13/Fri_Oct_13_20:21:59_2023/24400334.mp4
+215,36906660,2023-07-07 19:24:21,25455306,Industrial office,Lid,Take,Take the black lid and put it on the blue pot,videos/36906660/2023-07-07/Fri_Jul__7_19:24:21_2023/25455306.mp4
+216,20d7e5d4,2023-05-18 20:37:08,20103212,Industrial office,Marker,Take,Take the marker from the green cup and put it on the table,videos/20d7e5d4/2023-05-18/Thu_May_18_20:37:08_2023/20103212.mp4
+217,bc15b34b,2023-07-14 14:53:38,24259877,Industrial office,Cloth,Move,Move the green towel backwards,videos/bc15b34b/2023-07-14/Fri_Jul_14_14:53:38_2023/24259877.mp4
+218,bc15b34b,2023-07-14 14:48:41,24259877,Industrial office,Cloth,Other,Fold the green towel from bottom to top,videos/bc15b34b/2023-07-14/Fri_Jul_14_14:48:41_2023/24259877.mp4
+219,e872bbe4,2023-09-23 02:24:27,27432424,Kitchen,Other,Other,Push the blue box to the right,videos/e872bbe4/2023-09-23/Sat_Sep_23_02:24:27_2023/27432424.mp4
+220,beccf0c9,2023-03-06 17:24:37,29838012,Office,Marker,Take,Take the orange marker out of the maroon mug,videos/beccf0c9/2023-03-06/Mon_Mar__6_17_24_37_2023/29838012.mp4
+221,beccf0c9,2023-12-02 10:11:40,29838012,Industrial office,Other,Move,Move the pliers to the right,videos/beccf0c9/2023-12-02/Sat_Dec__2_10:11:40_2023/29838012.mp4
+222,bc15b34b,2023-06-22 15:35:35,20521388,Industrial office,Other,Move,Move the green cube to the left,videos/bc15b34b/2023-06-22/Thu_Jun_22_15:35:35_2023/20521388.mp4
+223,f147f077,2023-06-07 12:00:21,20540549,Kitchen,Other,Put,Put the plastic cover on the tray.,videos/f147f077/2023-06-07/Wed_Jun__7_12:00:21_2023/20540549.mp4
+224,beccf0c9,2023-04-20 15:53:31,29838012,Industrial office,Marker,Put,Put the black marker in the grey mug,videos/beccf0c9/2023-04-20/Thu_Apr_20_15:53:31_2023/29838012.mp4
+225,20d7e5d4,2023-05-18 20:47:11,20103212,Industrial office,Marker,Put,Put the marker on the table,videos/20d7e5d4/2023-05-18/Thu_May_18_20:47:11_2023/20103212.mp4
+226,5030472d,2023-06-15 14:06:47,23897859,Kitchen,Lid,Pick,"Pick up the lid from the pot and put it on the table, then pick up the orange object from the pot and put it on the t...",videos/5030472d/2023-06-15/Thu_Jun_15_14:06:47_2023/23897859.mp4
+227,beccf0c9,2023-04-24 16:23:41,23404442,Industrial office,Marker,Put,Put the marker inside the mug.,videos/beccf0c9/2023-04-24/Mon_Apr_24_16:23:41_2023/23404442.mp4
+228,e872bbe4,2023-09-22 23:01:31,27432424,Kitchen,Bottle,Move,Move the clear bottle on the left to the right,videos/e872bbe4/2023-09-22/Fri_Sep_22_23:01:31_2023/27432424.mp4
+229,36906660,2023-10-31 13:54:28,27085680,Industrial office,Other,Pick,Pick up the spoon from the pot and put it on the plate,videos/36906660/2023-10-31/Tue_Oct_31_13:54:28_2023/27085680.mp4
+230,5030472d,2023-04-19 16:33:02,27904255,Industrial office,Marker,Remove,Remove the black marker from the black cup,videos/5030472d/2023-04-19/Wed_Apr_19_16:33:02_2023/27904255.mp4
+231,e872bbe4,2023-04-21 21:03:29,28221883,Industrial office,Other,Pick,Pick up the marker in the white mug and place it on the table.,videos/e872bbe4/2023-04-21/Fri_Apr_21_21:03:29_2023/28221883.mp4
+232,5030472d,2023-09-02 20:29:15,23897859,Dining room,Other,Other,Spread the bed completely,videos/5030472d/2023-09-02/Sat_Sep__2_20:29:15_2023/23897859.mp4
+233,5030472d,2023-07-18 21:45:07,27904255,Kitchen,Drawer,Close,Close the drawer,videos/5030472d/2023-07-18/Tue_Jul_18_21:45:07_2023/27904255.mp4
+234,20d7e5d4,2023-05-17 18:07:10,20655732,Industrial office,Marker,Put,Put the marker in the mug,videos/20d7e5d4/2023-05-17/Wed_May_17_18:07:10_2023/20655732.mp4
+235,bc15b34b,2023-06-15 14:09:38,24259877,Industrial office,Block,Move,Move the block on the far right to the left,videos/bc15b34b/2023-06-15/Thu_Jun_15_14:09:38_2023/24259877.mp4
+236,5ed85189,2023-12-02 14:20:38,24400334,Industrial office,Other,Put,Put the rubber band around the jar.,videos/5ed85189/2023-12-02/Sat_Dec__2_14:20:38_2023/24400334.mp4
+237,beccf0c9,2023-05-04 15:52:15,23404442,Industrial office,Marker,Put,Put the marker in the bowl,videos/beccf0c9/2023-05-04/Thu_May__4_15:52:15_2023/23404442.mp4
+238,beccf0c9,2023-07-01 01:43:19,23404442,Kitchen,Other,Close,Close the lid of the silver warmer,videos/beccf0c9/2023-07-01/Sat_Jul__1_01:43:19_2023/23404442.mp4
+239,20d7e5d4,2023-06-13 01:47:05,20655732,Industrial office,Other,Open,Open the flask stopper,videos/20d7e5d4/2023-06-13/Tue_Jun_13_01:47:05_2023/20655732.mp4
+240,5ed85189,2023-09-04 19:46:24,24400334,Industrial office,Other,Put,Put the screwdriver in the drawer and close it,videos/5ed85189/2023-09-04/Mon_Sep__4_19:46:24_2023/24400334.mp4
+241,5030472d,2023-08-17 19:30:57,23897859,Kitchen,Other,Open,Open the lid of the kettle by pressing the button on the handle,videos/5030472d/2023-08-17/Thu_Aug_17_19:30:57_2023/23897859.mp4
+242,bc15b34b,2023-04-12 14:30:56,20521388,Office,Marker,Put,Put the marker in the silver pot,videos/bc15b34b/2023-04-12/Wed_Apr_12_14:30:56_2023/20521388.mp4
+243,5ed85189,2023-10-15 17:57:50,22008760,Industrial office,Other,Pick,Pick up the yellow cable and put it in the cable box.,videos/5ed85189/2023-10-15/Sun_Oct_15_17:57:50_2023/22008760.mp4
+244,4b1df5eb,2023-09-09 09:14:03,35215462,Industrial office,Other,Move,Move the eraser to the left side of the rail,videos/4b1df5eb/2023-09-09/Sat_Sep__9_09:14:03_2023/35215462.mp4
+245,5ed85189,2023-11-29 23:48:10,24400334,Living room,Other,Put,"Put the cloths in the box, then put the marker and the yellow object in the cup",videos/5ed85189/2023-11-29/Wed_Nov_29_23:48:10_2023/24400334.mp4
+246,20d7e5d4,2023-05-16 15:27:42,20655732,Industrial office,Marker,Pick,Pick up the marker from the cup and put it on the table,videos/20d7e5d4/2023-05-16/Tue_May_16_15:27:42_2023/20655732.mp4
+247,beccf0c9,2023-03-08 17:40:54,29838012,Office,Marker,Remove,Remove the pen from the mug and put it on the table,videos/beccf0c9/2023-03-08/Wed_Mar__8_17_40_54_2023/29838012.mp4
+248,f147f077,2023-05-31 09:45:18,20540549,Kitchen,Cup,Move,Move the red cup from left to right.,videos/f147f077/2023-05-31/Wed_May_31_09:45:18_2023/20540549.mp4
+249,beccf0c9,2023-05-08 15:26:07,29838012,Industrial office,Marker,Put,Put the pen in the cup,videos/beccf0c9/2023-05-08/Mon_May__8_15:26:07_2023/29838012.mp4
+250,e872bbe4,2023-09-22 13:26:24,27432424,Kitchen,Other,Move,Move the basket forward towards the right,videos/e872bbe4/2023-09-22/Fri_Sep_22_13:26:24_2023/27432424.mp4
+251,beccf0c9,2023-05-04 14:26:50,23404442,Industrial office,Marker,Put,Put the marker on top of the book,videos/beccf0c9/2023-05-04/Thu_May__4_14:26:50_2023/23404442.mp4
+252,bc15b34b,2023-06-05 16:08:12,24259877,Industrial office,Block,Place,Place the green cylindrical block on the desk,videos/bc15b34b/2023-06-05/Mon_Jun__5_16:08:12_2023/24259877.mp4
+253,bc15b34b,2023-07-14 14:51:14,20521388,Industrial office,Cloth,Move,Move the green cloth,videos/bc15b34b/2023-07-14/Fri_Jul_14_14:51:14_2023/20521388.mp4
+254,f147f077,2023-07-20 14:35:58,20540549,Kitchen,Other,Other,Push down the toaster lever,videos/f147f077/2023-07-20/Thu_Jul_20_14:35:58_2023/20540549.mp4
+255,20d7e5d4,2023-06-25 04:41:44,20655732,Industrial office,Other,Turn,Turn on the fourth switch from the left on the extension cable,videos/20d7e5d4/2023-06-25/Sun_Jun_25_04:41:44_2023/20655732.mp4
+256,5030472d,2023-08-17 15:21:18,27904255,Kitchen,Other,Remove,Remove the pink object from the light blue bowl and put it on the table,videos/5030472d/2023-08-17/Thu_Aug_17_15:21:18_2023/27904255.mp4
+257,e872bbe4,2023-06-18 21:38:49,28221883,Kitchen,Other,Turn,Turn off the right light switch,videos/e872bbe4/2023-06-18/Sun_Jun_18_21:38:49_2023/28221883.mp4
+258,e872bbe4,2023-06-26 23:14:32,21582473,Hallway,Other,Other,Switch off the light,videos/e872bbe4/2023-06-26/Mon_Jun_26_23:14:32_2023/21582473.mp4
+259,5030472d,2023-05-29 18:50:09,27904255,Industrial office,Other,Other,Push the button on the handle to open the lid,videos/5030472d/2023-05-29/Mon_May_29_18:50:09_2023/27904255.mp4
+260,764db432,2023-06-18 21:31:25,22246076,Industrial office,Other,Close,Close the bottom drawer of the file cabinet to the right,videos/764db432/2023-06-18/Sun_Jun_18_21:31:25_2023/22246076.mp4
+261,5030472d,2023-08-17 15:15:17,27904255,Kitchen,Lid,Put,Put the pink lid on the blue bowl,videos/5030472d/2023-08-17/Thu_Aug_17_15:15:17_2023/27904255.mp4
+262,5030472d,2023-06-14 17:46:09,23897859,Kitchen,Other,Open,Open the left door of the second upper cabinet from the left,videos/5030472d/2023-06-14/Wed_Jun_14_17:46:09_2023/23897859.mp4
+263,e872bbe4,2023-07-01 09:48:03,21582473,Kitchen,Other,Place,"Place the bowl on the left on top of the bowl on the right, put the two forks inside the top bowl",videos/e872bbe4/2023-07-01/Sat_Jul__1_09:48:03_2023/21582473.mp4
+264,beccf0c9,2023-07-20 11:20:37,29838012,Bathroom,Other,Other,Lift the handle of the tap and then push it down,videos/beccf0c9/2023-07-20/Thu_Jul_20_11:20:37_2023/29838012.mp4
+265,beccf0c9,2023-05-09 12:20:31,23404442,Industrial office,Marker,Pick,Pick the marker in the cup and put it on the table,videos/beccf0c9/2023-05-09/Tue_May__9_12:20:31_2023/23404442.mp4
+266,e872bbe4,2023-08-24 12:34:31,25916956,Kitchen,Other,Move,Move the packet from the left side of the counter to the top of the microwave,videos/e872bbe4/2023-08-24/Thu_Aug_24_12:34:31_2023/25916956.mp4
+267,bc15b34b,2023-10-20 18:01:13,24259877,Industrial office,Other,Pick,Pick up the pink plush toy from the counter and put it on the pot,videos/bc15b34b/2023-10-20/Fri_Oct_20_18:01:13_2023/24259877.mp4
+268,5030472d,2023-05-23 19:36:46,27904255,Industrial office,Other,Move,Move the orange teapot to the right side of the table,videos/5030472d/2023-05-23/Tue_May_23_19:36:46_2023/27904255.mp4
+269,beccf0c9,2023-04-26 10:14:51,29838012,Industrial office,Marker,Put,Put the green pen inside the white mug,videos/beccf0c9/2023-04-26/Wed_Apr_26_10:14:51_2023/29838012.mp4
+270,5030472d,2023-07-20 10:47:41,27904255,Office,Other,Put,Put the screwdriver on the window sill,videos/5030472d/2023-07-20/Thu_Jul_20_10:47:41_2023/27904255.mp4
+271,bc15b34b,2023-10-10 11:44:46,24259877,Industrial office,Block,Move,Move the blue block to the left,videos/bc15b34b/2023-10-10/Tue_Oct_10_11:44:46_2023/24259877.mp4
+272,5030472d,2023-09-03 21:42:06,23897859,Kitchen,Other,Pick,Pick up the straw on the table and put it inside the can.,videos/5030472d/2023-09-03/Sun_Sep__3_21:42:06_2023/23897859.mp4
+273,5030472d,2023-06-30 17:22:18,23897859,Kitchen,Other,Turn,Turn on the toaster,videos/5030472d/2023-06-30/Fri_Jun_30_17:22:18_2023/23897859.mp4
+274,20d7e5d4,2023-05-17 21:13:40,20655732,Industrial office,Marker,Put,Put the pen in the mug,videos/20d7e5d4/2023-05-17/Wed_May_17_21:13:40_2023/20655732.mp4
+275,5ed85189,2023-12-02 16:28:24,24400334,Industrial office,Other,Put,Put the rubber band on the cup,videos/5ed85189/2023-12-02/Sat_Dec__2_16:28:24_2023/24400334.mp4
+276,36906660,2023-04-29 17:41:34,25455306,Industrial office,Marker,Take,Take the blue pen out of the red and black mug,videos/36906660/2023-04-29/Sat_Apr_29_17:41:34_2023/25455306.mp4
+277,e872bbe4,2023-06-30 18:58:34,28221883,Kitchen,Other,Close,Close the oven door.,videos/e872bbe4/2023-06-30/Fri_Jun_30_18:58:34_2023/28221883.mp4
+278,20d7e5d4,2023-05-18 20:19:16,20103212,Industrial office,Cup,Move,Move the cup slightly up on the table,videos/20d7e5d4/2023-05-18/Thu_May_18_20:19:16_2023/20103212.mp4
+279,e872bbe4,2023-06-18 21:57:25,28221883,Hallway,Other,Turn,Turn off the light,videos/e872bbe4/2023-06-18/Sun_Jun_18_21:57:25_2023/28221883.mp4
+280,5030472d,2023-07-19 12:19:30,23897859,Hallway,Other,Remove,Remove the towels from the black chair and put them on the floor,videos/5030472d/2023-07-19/Wed_Jul_19_12:19:30_2023/23897859.mp4
+281,5030472d,2023-07-20 11:52:26,27904255,Office,Other,Open,Open the drawer tray,videos/5030472d/2023-07-20/Thu_Jul_20_11:52:26_2023/27904255.mp4
+282,beccf0c9,2023-06-16 22:06:00,29838012,Kitchen,Other,Turn,Turn the lock on the door,videos/beccf0c9/2023-06-16/Fri_Jun_16_22:06:00_2023/29838012.mp4
+283,e872bbe4,2023-07-01 17:40:05,21582473,Office,Other,Remove,"Remove the three small pots from the big pot, then remove the other smaller pots from the small pot, and finally remo...",videos/e872bbe4/2023-07-01/Sat_Jul__1_17:40:05_2023/21582473.mp4
+284,e872bbe4,2023-11-02 17:52:17,28221883,Kitchen,Bottle,Pick,Pick up the bottle with the black label and put it on the counter,videos/e872bbe4/2023-11-02/Thu_Nov__2_17:52:17_2023/28221883.mp4
+285,beccf0c9,2023-03-09 19:36:25,29838012,Office,Other,Put,Put the yellow marker inside the red mug,videos/beccf0c9/2023-03-09/Thu_Mar__9_19_36_25_2023/29838012.mp4
+286,764db432,2023-07-10 09:59:48,22246076,Living room,Other,Put,Put the pillows upright against the armrest,videos/764db432/2023-07-08/Mon_Jul_10_09:59:48_2023/22246076.mp4
+287,20d7e5d4,2023-06-03 00:01:40,20103212,Industrial office,Other,Close,Close the lid of the flask,videos/20d7e5d4/2023-06-02/Sat_Jun__3_00:01:40_2023/20103212.mp4
+288,bc15b34b,2023-07-13 20:07:55,24259877,Industrial office,Cloth,Move,Move the towel to the right.,videos/bc15b34b/2023-07-13/Thu_Jul_13_20:07:55_2023/24259877.mp4
+289,764db432,2023-04-20 14:34:29,22246076,Kitchen,Marker,Put,Put the marker in the vase,videos/764db432/2023-04-20/Thu_Apr_20_14:34:29_2023/22246076.mp4
+290,20d7e5d4,2023-06-20 03:17:11,20103212,Industrial office,Marker,Move,Move the marker from the tray to the mat,videos/20d7e5d4/2023-06-20/Tue_Jun_20_03:17:11_2023/20103212.mp4
+291,20d7e5d4,2023-06-05 23:02:31,20103212,Industrial office,Other,Open,Open the plastic container on the table,videos/20d7e5d4/2023-06-05/Mon_Jun__5_23:02:31_2023/20103212.mp4
+292,5ed85189,2023-11-30 19:40:18,22008760,Industrial office,Other,Pick,Pick up the rope on the chair and put it in the box.,videos/5ed85189/2023-11-30/Thu_Nov_30_19:40:18_2023/22008760.mp4
+293,36906660,2023-06-15 17:46:02,25455306,Industrial office,Cloth,Other,Unfold the towel,videos/36906660/2023-06-15/Thu_Jun_15_17:46:02_2023/25455306.mp4
+294,f147f077,2023-06-23 15:46:58,20540549,Kitchen,Other,Remove,Remove the glass lid from the top of the black pot,videos/f147f077/2023-06-23/Fri_Jun_23_15:46:58_2023/20540549.mp4
+295,beccf0c9,2023-03-02 16:21:08,29838012,Office,Marker,Remove,Remove the pen from the cup and put it on the table,videos/beccf0c9/2023-03-02/Thu_Mar__2_16_21_08_2023/29838012.mp4
+296,764db432,2023-07-10 09:35:30,22246076,Living room,Other,Move,Move the pillow to the right,videos/764db432/2023-07-08/Mon_Jul_10_09:35:30_2023/22246076.mp4
+297,5030472d,2023-07-30 11:33:37,23897859,Bathroom,Object,Move,Move the blue object closer to the sink,videos/5030472d/2023-07-30/Sun_Jul_30_11:33:37_2023/23897859.mp4
+298,5030472d,2023-06-03 20:19:00,27904255,Industrial office,Other,Take,Take the cut cucumber on the green plate and put it in the green bowl,videos/5030472d/2023-06-03/Sat_Jun__3_20:19:00_2023/27904255.mp4
+299,e872bbe4,2023-10-11 21:26:41,28221883,Bathroom,Cloth,Put,Put the gray towel on the armrest of the chair,videos/e872bbe4/2023-10-11/Wed_Oct_11_21:26:41_2023/28221883.mp4
+300,36906660,2023-07-10 21:16:04,27085680,Kitchen,Other,Other,Pull the tray out of the oven,videos/36906660/2023-07-10/Mon_Jul_10_21:16:04_2023/27085680.mp4
+301,5030472d,2023-07-30 10:44:15,23897859,Bathroom,Other,Other,Push the tap lever down then pull it up,videos/5030472d/2023-07-30/Sun_Jul_30_10:44:15_2023/23897859.mp4
+302,e872bbe4,2023-09-23 02:38:42,28221883,Kitchen,Other,Put,Put the blue sachet in the box,videos/e872bbe4/2023-09-23/Sat_Sep_23_02:38:42_2023/28221883.mp4
+303,20d7e5d4,2023-06-19 16:54:18,20103212,Industrial office,Bottle,Pick,Pick up one bottle from the table and place it on the tray,videos/20d7e5d4/2023-06-19/Mon_Jun_19_16:54:18_2023/20103212.mp4
+304,beccf0c9,2023-04-28 10:57:57,29838012,Industrial office,Marker,Move,Move the pen to the right,videos/beccf0c9/2023-04-28/Fri_Apr_28_10:57:57_2023/29838012.mp4
+305,36906660,2023-07-15 17:16:53,25455306,Kitchen,Other,Other,Push the faucet to the right,videos/36906660/2023-07-15/Sat_Jul_15_17:16:53_2023/25455306.mp4
+306,5ed85189,2023-11-21 15:42:31,24400334,Industrial office,Other,Put,Put the string in the blue box,videos/5ed85189/2023-11-21/Tue_Nov_21_15:42:31_2023/24400334.mp4
+307,5030472d,2023-09-03 19:40:30,23897859,Kitchen,Other,Other,Pour the contents from the blue bowl into the clear bowl,videos/5030472d/2023-09-03/Sun_Sep__3_19:40:30_2023/23897859.mp4
+308,20d7e5d4,2023-05-15 00:57:49,20655732,Industrial office,Mug,Move,Move the yellow mug to the right,videos/20d7e5d4/2023-05-15/Mon_May_15_00:57:49_2023/20655732.mp4
+309,5ed85189,2023-11-18 18:07:41,22008760,Industrial office,Cup,Put,"Put the cup in the other cups, then pick up the marker and put it in the cup",videos/5ed85189/2023-11-18/Sat_Nov_18_18:07:41_2023/22008760.mp4
+310,f147f077,2023-06-10 13:38:25,23960472,Kitchen,Cup,Move,Move the cup to the left,videos/f147f077/2023-06-10/Sat_Jun_10_13:38:25_2023/23960472.mp4
+311,bc15b34b,2023-05-15 11:22:10,20521388,Industrial office,Other,Put,Put the carrot plushie into the pan,videos/bc15b34b/2023-05-15/Mon_May_15_11:22:10_2023/20521388.mp4
+312,beccf0c9,2023-05-16 11:37:08,23404442,Industrial office,Other,Other,Use the black duster to erase the board then put the duster back on the table,videos/beccf0c9/2023-05-16/Tue_May_16_11:37:08_2023/23404442.mp4
+313,e872bbe4,2023-05-13 09:51:39,21582473,Industrial office,Drawer,Open,Open the top drawer on the left,videos/e872bbe4/2023-05-13/Sat_May_13_09:51:39_2023/21582473.mp4
+314,f147f077,2023-06-08 14:47:39,23960472,Kitchen,Bottle,Move,Move the plastic bottle to the left side of the table.,videos/f147f077/2023-06-08/Thu_Jun__8_14:47:39_2023/23960472.mp4
+315,e872bbe4,2023-08-24 12:38:40,25916956,Kitchen,Other,Open,Open the top right cabinet door,videos/e872bbe4/2023-08-24/Thu_Aug_24_12:38:40_2023/25916956.mp4
+316,5030472d,2023-06-03 19:59:12,23897859,Industrial office,Cup,Pick,Pick up the green cup from the table and pour its contents in the silver  cup.,videos/5030472d/2023-06-03/Sat_Jun__3_19:59:12_2023/23897859.mp4
+317,e872bbe4,2023-09-22 18:29:49,28221883,Kitchen,Other,Remove,Remove the plate from the dishwasher and put it on the top of the white plate,videos/e872bbe4/2023-09-22/Fri_Sep_22_18:29:49_2023/28221883.mp4
+318,f147f077,2023-06-23 15:52:42,23960472,Kitchen,Other,Other,Uncover the pot and put the lid on the table,videos/f147f077/2023-06-23/Fri_Jun_23_15:52:42_2023/23960472.mp4
+319,36906660,2023-08-16 17:27:17,27085680,Industrial office,Other,Take,Take the blue peg from the hanger and place it on the table,videos/36906660/2023-08-16/Wed_Aug_16_17:27:17_2023/27085680.mp4
+320,36906660,2023-10-19 00:14:33,25455306,Kitchen,Other,Turn,Turn the tap nozzle all the way to the left,videos/36906660/2023-10-18/Thu_Oct_19_00:14:33_2023/25455306.mp4
+321,20d7e5d4,2023-05-16 20:02:43,20103212,Industrial office,Marker,Place,Place the pen in the mug,videos/20d7e5d4/2023-05-16/Tue_May_16_20:02:43_2023/20103212.mp4
+322,36906660,2023-04-29 21:19:14,23748752,Industrial office,Drawer,Close,Close the drawer fully,videos/36906660/2023-04-29/Sat_Apr_29_21:19:14_2023/23748752.mp4
+323,36906660,2023-07-19 16:48:50,25455306,Kitchen,Cloth,Other,Fold the white towel,videos/36906660/2023-07-19/Wed_Jul_19_16:48:50_2023/25455306.mp4
+324,bc15b34b,2023-06-05 17:22:55,20521388,Industrial office,Block,Pick,Pick up the green cylindrical block and place it on top of the stack of blocks on the left,videos/bc15b34b/2023-06-05/Mon_Jun__5_17:22:55_2023/20521388.mp4
+325,20d7e5d4,2023-05-30 00:26:59,20103212,Industrial office,Cloth,Put,Put the towel on the table,videos/20d7e5d4/2023-05-30/Tue_May_30_00:26:59_2023/20103212.mp4
+326,20d7e5d4,2023-06-20 00:09:04,20655732,Industrial office,Bottle,Remove,Remove the bottle from the top part of the tray and put it on the table,videos/20d7e5d4/2023-06-19/Tue_Jun_20_00:09:04_2023/20655732.mp4
+327,5ed85189,2023-07-21 12:20:53,24400334,Industrial office,Cup,Put,Put the orange cup inside the blue cup,videos/5ed85189/2023-07-21/Fri_Jul_21_12:20:53_2023/24400334.mp4
+328,bc15b34b,2023-04-07 19:53:29,20521388,Office,Marker,Remove,Remove the marker from the silver pot and put on the table,videos/bc15b34b/2023-04-07/Fri_Apr__7_19:53:29_2023/20521388.mp4
+329,20d7e5d4,2023-05-16 15:32:21,20103212,Industrial office,Marker,Pick,Pick up the marker from the cup and place it on the table,videos/20d7e5d4/2023-05-16/Tue_May_16_15:32:21_2023/20103212.mp4
+330,beccf0c9,2023-04-28 11:54:39,29838012,Living room,Mug,Move,Move the mug forward,videos/beccf0c9/2023-04-28/Fri_Apr_28_11:54:39_2023/29838012.mp4
+331,beccf0c9,2023-05-04 14:39:02,23404442,Industrial office,Marker,Move,Move the marker backwards,videos/beccf0c9/2023-05-04/Thu_May__4_14:39:02_2023/23404442.mp4
+332,20d7e5d4,2023-05-20 18:09:10,20655732,Industrial office,Other,Put,Put the glue stick in the green cup,videos/20d7e5d4/2023-05-20/Sat_May_20_18:09:10_2023/20655732.mp4
+333,5030472d,2023-04-19 17:10:49,27904255,Industrial office,Marker,Put,Put the marker in the mug,videos/5030472d/2023-04-19/Wed_Apr_19_17:10:49_2023/27904255.mp4
+334,5030472d,2023-07-18 13:21:54,27904255,Office,Other,Put,Put the clothes on the couch on the chair,videos/5030472d/2023-07-18/Tue_Jul_18_13:21:54_2023/27904255.mp4
+335,f147f077,2023-06-21 15:48:30,23960472,Industrial office,Cloth,Take,Take the cloth and hang it on the object,videos/f147f077/2023-06-21/Wed_Jun_21_15:48:30_2023/23960472.mp4
+336,5030472d,2023-08-20 11:06:26,27904255,Dining room,Lid,Place,Place the lid on the jar,videos/5030472d/2023-08-20/Sun_Aug_20_11:06:26_2023/27904255.mp4
+337,4b1df5eb,2023-08-31 17:51:46,35215462,Industrial office,Bottle,Move,Move the blue bottle to the right,videos/4b1df5eb/2023-08-31/Thu_Aug_31_17:51:46_2023/35215462.mp4
+338,36906660,2023-06-15 18:53:11,25455306,Industrial office,Other,Remove,Remove the pineapple plush from the box and put it on the toaster oven,videos/36906660/2023-06-15/Thu_Jun_15_18:53:11_2023/25455306.mp4
+339,20d7e5d4,2023-05-16 14:49:49,20103212,Industrial office,Marker,Put,Put the marker inside the cup,videos/20d7e5d4/2023-05-16/Tue_May_16_14:49:49_2023/20103212.mp4
+340,bc15b34b,2023-06-20 15:45:10,24259877,Industrial office,Other,Other,Unstack the yellow and blue blocks,videos/bc15b34b/2023-06-20/Tue_Jun_20_15:45:10_2023/24259877.mp4
+341,beccf0c9,2023-06-08 15:39:47,29838012,Industrial office,Other,Move,Move the knife to the right,videos/beccf0c9/2023-06-08/Thu_Jun__8_15:39:47_2023/29838012.mp4
+342,e872bbe4,2023-09-22 16:20:35,28221883,Kitchen,Other,Pick,Pick up the white plate from the dishwasher and put it on top of the white plate on the counter.,videos/e872bbe4/2023-09-22/Fri_Sep_22_16:20:35_2023/28221883.mp4
+343,beccf0c9,2023-07-05 15:44:47,23404442,Kitchen,Drawer,Open,Open the drawer,videos/beccf0c9/2023-07-05/Wed_Jul__5_15:44:47_2023/23404442.mp4
+344,e872bbe4,2023-05-05 17:36:57,21582473,Industrial office,Other,Other,Pull the black storage bin out from underneath the white and black cabinet,videos/e872bbe4/2023-05-05/Fri_May__5_17:36:57_2023/21582473.mp4
+345,5030472d,2023-05-25 19:35:12,27904255,Industrial office,Other,Pick,Pick up the bolt and put it on the table,videos/5030472d/2023-05-25/Thu_May_25_19:35:12_2023/27904255.mp4
+346,5030472d,2023-06-15 14:15:44,23897859,Kitchen,Other,Other,Twist the upper knob of the microwave to the left,videos/5030472d/2023-06-15/Thu_Jun_15_14:15:44_2023/23897859.mp4
+347,bc15b34b,2023-10-02 11:01:25,24259877,Industrial office,Other,Move,Move the orange pan to the left,videos/bc15b34b/2023-10-02/Mon_Oct__2_11:01:25_2023/24259877.mp4
+348,e872bbe4,2023-10-14 21:30:46,28221883,Kitchen,Cloth,Put,Put the gray towel on the countertop,videos/e872bbe4/2023-10-14/Sat_Oct_14_21:30:46_2023/28221883.mp4
+349,5030472d,2023-05-26 18:24:13,27904255,Industrial office,Other,Other,Push the button on the scale,videos/5030472d/2023-05-26/Fri_May_26_18:24:13_2023/27904255.mp4
+350,5ed85189,2023-11-18 19:18:14,22008760,Industrial office,Cloth,Other,Fold the towel diagonally twice,videos/5ed85189/2023-11-18/Sat_Nov_18_19:18:14_2023/22008760.mp4
+351,e872bbe4,2023-07-01 09:42:14,21582473,Kitchen,Other,Other,Separate the bowls from each other,videos/e872bbe4/2023-07-01/Sat_Jul__1_09:42:14_2023/21582473.mp4
+352,e872bbe4,2023-09-22 17:29:58,27432424,Kitchen,Other,Remove,Remove the plate from the plate dryer and put it on top of the two white plates,videos/e872bbe4/2023-09-22/Fri_Sep_22_17:29:58_2023/27432424.mp4
+353,bc15b34b,2023-08-03 20:31:55,20521388,Industrial office,Cloth,Other,Slide the green cloth to the left,videos/bc15b34b/2023-08-03/Thu_Aug__3_20:31:55_2023/20521388.mp4
+354,beccf0c9,2023-06-05 14:45:11,23404442,Industrial office,Other,Close,Close the calculator cover,videos/beccf0c9/2023-06-05/Mon_Jun__5_14:45:11_2023/23404442.mp4
+355,36906660,2023-06-29 19:14:06,25455306,Industrial office,Other,Other,Draw the curtain,videos/36906660/2023-06-29/Thu_Jun_29_19:14:06_2023/25455306.mp4
+356,5030472d,2023-07-19 12:56:03,23897859,Hallway,Other,Open,Open the right shower door,videos/5030472d/2023-07-19/Wed_Jul_19_12:56:03_2023/23897859.mp4
+357,764db432,2023-06-18 17:07:02,26638268,Industrial office,Other,Close,Close the top drawer of the cabinet to the left,videos/764db432/2023-06-18/Sun_Jun_18_17:07:02_2023/26638268.mp4
+358,5ed85189,2023-07-31 19:52:34,22008760,Industrial office,Block,Put,Put the green block in the black bowl,videos/5ed85189/2023-07-31/Mon_Jul_31_19:52:34_2023/22008760.mp4
+359,5030472d,2023-07-19 14:10:55,27904255,Bathroom,Other,Close,Close the tap,videos/5030472d/2023-07-19/Wed_Jul_19_14:10:55_2023/27904255.mp4
+360,5ed85189,2023-11-03 15:43:19,24400334,Industrial office,Object,Put,Put the orange object in the bowl,videos/5ed85189/2023-11-03/Fri_Nov__3_15:43:19_2023/24400334.mp4
+361,20d7e5d4,2023-06-19 23:12:56,20103212,Industrial office,Other,Pick,Pick up a bottle from the tray and put it on the table,videos/20d7e5d4/2023-06-19/Mon_Jun_19_23:12:56_2023/20103212.mp4
+362,20d7e5d4,2023-05-18 20:54:07,20103212,Industrial office,Marker,Remove,Remove the blue marker from the yellow mug,videos/20d7e5d4/2023-05-18/Thu_May_18_20:54:07_2023/20103212.mp4
+363,36906660,2023-08-16 18:22:41,27085680,Industrial office,Other,Move,Move the shirt away from you then unfold it,videos/36906660/2023-08-16/Wed_Aug_16_18:22:41_2023/27085680.mp4
+364,5ed85189,2023-09-05 09:12:46,24400334,Industrial office,Other,Remove,Remove a tissue from the box,videos/5ed85189/2023-09-05/Tue_Sep__5_09:12:46_2023/24400334.mp4
+365,e872bbe4,2023-10-30 16:59:29,28221883,Kitchen,Other,Open,Open the top right cabinet door,videos/e872bbe4/2023-10-30/Mon_Oct_30_16:59:29_2023/28221883.mp4
+366,5ed85189,2023-12-02 13:54:09,22008760,Industrial office,Other,Put,Put the elastic rubber on the object,videos/5ed85189/2023-12-02/Sat_Dec__2_13:54:09_2023/22008760.mp4
+367,bc15b34b,2023-10-24 10:11:19,20521388,Industrial office,Other,Turn,Turn the faucet to the left,videos/bc15b34b/2023-10-24/Tue_Oct_24_10:11:19_2023/20521388.mp4
+368,20d7e5d4,2023-05-17 22:09:00,20103212,Industrial office,Marker,Put,Put the marker on the table,videos/20d7e5d4/2023-05-17/Wed_May_17_22:09:00_2023/20103212.mp4
+369,bc15b34b,2023-10-04 10:16:28,20521388,Industrial office,Other,Move,Move the bowl to the right on the table,videos/bc15b34b/2023-10-04/Wed_Oct__4_10:16:28_2023/20521388.mp4
+370,5ed85189,2023-12-02 13:49:51,24400334,Industrial office,Other,Put,Put the elastic around the bottle on the table,videos/5ed85189/2023-12-02/Sat_Dec__2_13:49:51_2023/24400334.mp4
+371,5030472d,2023-06-04 20:56:47,27904255,Industrial office,Other,Move,Move the pot to the right,videos/5030472d/2023-06-04/Sun_Jun__4_20:56:47_2023/27904255.mp4
+372,bc15b34b,2023-09-29 19:50:11,24259877,Industrial office,Other,Pick,Pick up the yellow bell pepper and put it on the table,videos/bc15b34b/2023-09-29/Fri_Sep_29_19:50:11_2023/24259877.mp4
+373,5ed85189,2023-12-02 13:33:10,22008760,Industrial office,Other,Put,Put the rubber band around the brown cup,videos/5ed85189/2023-12-02/Sat_Dec__2_13:33:10_2023/22008760.mp4
+374,20d7e5d4,2023-05-18 20:18:31,20103212,Industrial office,Mug,Move,Move the mug to the right slightly,videos/20d7e5d4/2023-05-18/Thu_May_18_20:18:31_2023/20103212.mp4
+375,20d7e5d4,2023-06-05 23:14:09,20103212,Industrial office,Bottle,Take,Take the bottle from table and put it in the bowl,videos/20d7e5d4/2023-06-05/Mon_Jun__5_23:14:09_2023/20103212.mp4
+376,bc15b34b,2023-06-12 16:43:29,20521388,Kitchen,Other,Pick,Pick up the red object from the middle of the stove and put it on the back left plate,videos/bc15b34b/2023-06-12/Mon_Jun_12_16:43:29_2023/20521388.mp4
+377,36906660,2023-07-14 17:21:32,27085680,Kitchen,Other,Other,Push the faucet handle upwards,videos/36906660/2023-07-14/Fri_Jul_14_17:21:32_2023/27085680.mp4
+378,5ed85189,2023-10-27 20:14:50,22008760,Industrial office,Block,Put,Put the green block inside the black bowl,videos/5ed85189/2023-10-27/Fri_Oct_27_20:14:50_2023/22008760.mp4
+379,5030472d,2023-09-01 18:42:20,27904255,Dining room,Other,Put,Put the spoon on the plate,videos/5030472d/2023-09-01/Fri_Sep__1_18:42:20_2023/27904255.mp4
+380,beccf0c9,2023-07-12 12:09:24,23404442,Bedroom,Other,Other,Fold the green jersey,videos/beccf0c9/2023-07-12/Wed_Jul_12_12:09:24_2023/23404442.mp4
+381,20d7e5d4,2023-05-09 03:45:06,20655732,Industrial office,Cup,Move,Move the green cup forward,videos/20d7e5d4/2023-05-09/Tue_May__9_03:45:06_2023/20655732.mp4
+382,bc15b34b,2023-10-13 11:31:52,24259877,Industrial office,Other,Open,Open the cupboard,videos/bc15b34b/2023-10-13/Fri_Oct_13_11:31:52_2023/24259877.mp4
+383,beccf0c9,2023-03-02 18:30:44,29838012,Office,Marker,Put,Put the marker in the mug,videos/beccf0c9/2023-03-02/Thu_Mar__2_18_30_44_2023/29838012.mp4
+384,764db432,2023-05-28 17:06:11,26638268,Industrial office,Other,Open,Open the bottom drawer of the cabinet on the right,videos/764db432/2023-05-28/Sun_May_28_17:06:11_2023/26638268.mp4
+385,20d7e5d4,2023-06-04 15:04:02,20655732,Industrial office,Other,Remove,Remove a tissue from the box,videos/20d7e5d4/2023-06-04/Sun_Jun__4_15:04:02_2023/20655732.mp4
+386,20d7e5d4,2023-05-09 03:58:00,20103212,Industrial office,Cup,Move,Move the cup slightly to the left,videos/20d7e5d4/2023-05-09/Tue_May__9_03:58:00_2023/20103212.mp4
+387,5030472d,2023-05-28 21:43:34,23897859,Industrial office,Block,Put,Put the blue block in the pot and cover it with the lid on the table,videos/5030472d/2023-05-28/Sun_May_28_21:43:34_2023/23897859.mp4
+388,bc15b34b,2023-05-19 16:28:01,20521388,Industrial office,Other,Put,Put the plastic corn in the white basin,videos/bc15b34b/2023-05-19/Fri_May_19_16:28:01_2023/20521388.mp4
+389,5ed85189,2023-11-07 13:53:20,24400334,Industrial office,Other,Other,Draw the curtain to the left,videos/5ed85189/2023-11-07/Tue_Nov__7_13:53:20_2023/24400334.mp4
+390,f147f077,2023-06-07 12:16:36,23960472,Kitchen,Other,Put,Put the tomato in the red bowl,videos/f147f077/2023-06-07/Wed_Jun__7_12:16:36_2023/23960472.mp4
+391,5030472d,2023-09-03 22:28:38,23897859,Kitchen,Other,Put,Put the silver spoon on the white plate at the back of the table,videos/5030472d/2023-09-03/Sun_Sep__3_22:28:38_2023/23897859.mp4
+392,f147f077,2023-06-07 11:35:50,20540549,Kitchen,Lid,Put,Put the lid on the small pot on the table,videos/f147f077/2023-06-07/Wed_Jun__7_11:35:50_2023/20540549.mp4
+393,5ed85189,2023-11-17 22:51:30,24400334,Industrial office,Other,Remove,Remove all the objects from the plastic bag and put them on the table,videos/5ed85189/2023-11-17/Fri_Nov_17_22:51:30_2023/24400334.mp4
+394,beccf0c9,2023-06-13 10:56:59,29838012,Industrial office,Other,Other,Push the first wooden handle forward,videos/beccf0c9/2023-06-13/Tue_Jun_13_10:56:59_2023/29838012.mp4
+395,5ed85189,2023-08-17 17:08:59,22008760,Industrial office,Block,Put,Put the yellow block inside the blue cup,videos/5ed85189/2023-08-17/Thu_Aug_17_17:08:59_2023/22008760.mp4
+396,e872bbe4,2023-09-23 02:55:07,28221883,Kitchen,Other,Move,Move the basket away from the sink,videos/e872bbe4/2023-09-23/Sat_Sep_23_02:55:07_2023/28221883.mp4
+397,5030472d,2023-06-04 18:18:40,23897859,Industrial office,Bottle,Pick,Pick up the water bottle and move it to the right.,videos/5030472d/2023-06-04/Sun_Jun__4_18:18:40_2023/23897859.mp4
+398,36906660,2023-04-29 17:40:27,25455306,Industrial office,Marker,Remove,Remove the pen from the cup and put it on the table,videos/36906660/2023-04-29/Sat_Apr_29_17:40:27_2023/25455306.mp4
+399,20d7e5d4,2023-05-16 14:12:37,20655732,Industrial office,Marker,Put,Put the marker in the mug,videos/20d7e5d4/2023-05-16/Tue_May_16_14:12:37_2023/20655732.mp4
+400,bc15b34b,2023-04-17 15:21:46,20521388,Industrial office,Marker,Pick,Pick up the pen from the silver pot and put it on the table.,videos/bc15b34b/2023-04-17/Mon_Apr_17_15:21:46_2023/20521388.mp4
+401,e872bbe4,2023-07-01 18:23:48,28221883,Kitchen,Drawer,Close,Close the open drawer,videos/e872bbe4/2023-07-01/Sat_Jul__1_18:23:48_2023/28221883.mp4
+402,20d7e5d4,2023-05-16 20:06:04,20655732,Industrial office,Marker,Other,Get the pen from the table and put it inside the cup,videos/20d7e5d4/2023-05-16/Tue_May_16_20:06:04_2023/20655732.mp4
+403,5030472d,2023-09-01 22:57:07,27904255,Dining room,Other,Pick,Pick up the fork and place it on the plate,videos/5030472d/2023-09-01/Fri_Sep__1_22:57:07_2023/27904255.mp4
+404,36906660,2023-07-14 16:47:43,25455306,Kitchen,Other,Other,Pour the things in the green cup onto the plate,videos/36906660/2023-07-14/Fri_Jul_14_16:47:43_2023/25455306.mp4
+405,beccf0c9,2023-07-16 16:01:46,23404442,Industrial office,Other,Pick,"Pick up the transparent bowl, pour its contents in the pot, pick up the pot and put it in the rice cooker",videos/beccf0c9/2023-07-16/Sun_Jul_16_16:01:46_2023/23404442.mp4
+406,5ed85189,2023-11-13 16:42:51,24400334,Industrial office,Other,Other,Connect the black pads,videos/5ed85189/2023-11-13/Mon_Nov_13_16:42:51_2023/24400334.mp4
+407,764db432,2023-06-18 21:26:37,22246076,Industrial office,Other,Close,Close the top drawer of the cabinet at the right,videos/764db432/2023-06-18/Sun_Jun_18_21:26:37_2023/22246076.mp4
+408,beccf0c9,2023-07-11 22:40:21,23404442,Kitchen,Other,Place,Place the topmost purple lid on the left on top of the lunchbox on the right,videos/beccf0c9/2023-07-11/Tue_Jul_11_22:40:21_2023/23404442.mp4
+409,36906660,2023-04-29 18:29:19,23748752,Industrial office,Other,Put,Put the black tape on the white plate,videos/36906660/2023-04-29/Sat_Apr_29_18:29:19_2023/23748752.mp4
+410,5ed85189,2023-10-27 20:49:03,24400334,Industrial office,Other,Pick,Pick up the green object from the table and put it in the bowl,videos/5ed85189/2023-10-27/Fri_Oct_27_20:49:03_2023/24400334.mp4
+411,e872bbe4,2023-11-24 19:36:40,27432424,Kitchen,Other,Take,Take the umbrella and put it on the counter,videos/e872bbe4/2023-11-24/Fri_Nov_24_19:36:40_2023/27432424.mp4
+412,bc15b34b,2023-07-14 12:57:25,24259877,Industrial office,Cloth,Other,Slide the towel to the left on the desk,videos/bc15b34b/2023-07-14/Fri_Jul_14_12:57:25_2023/24259877.mp4
+413,20d7e5d4,2023-06-06 01:46:18,20103212,Industrial office,Other,Put,Put a bottle on the table,videos/20d7e5d4/2023-06-06/Tue_Jun__6_01:46:18_2023/20103212.mp4
+414,5030472d,2023-08-20 11:19:43,27904255,Dining room,Other,Move,Move the flowerpot to the front left of side of the table,videos/5030472d/2023-08-20/Sun_Aug_20_11:19:43_2023/27904255.mp4
+415,beccf0c9,2023-07-11 12:25:21,29838012,Kitchen,Cloth,Other,Use the cloth to wipe the right side of the counter,videos/beccf0c9/2023-07-11/Tue_Jul_11_12:25:21_2023/29838012.mp4
+416,4b1df5eb,2023-09-18 17:08:51,32907025,Industrial office,Other,Other,Push the blocks on the table. Put the orange block in the middle of the marked spot.,videos/4b1df5eb/2023-09-18/Mon_Sep_18_17:08:51_2023/32907025.mp4
+417,beccf0c9,2023-06-14 10:13:02,23404442,Industrial office,Other,Other,Uncover the jar and put the lid on the table,videos/beccf0c9/2023-06-14/Wed_Jun_14_10:13:02_2023/23404442.mp4
+418,e872bbe4,2023-10-09 21:37:01,28221883,Kitchen,Other,Other,Use the white napkin to wipe the stove,videos/e872bbe4/2023-10-09/Mon_Oct__9_21:37:01_2023/28221883.mp4
+419,bc15b34b,2023-04-19 13:41:04,24259877,Industrial office,Marker,Put,Put the marker in the pot,videos/bc15b34b/2023-04-19/Wed_Apr_19_13:41:04_2023/24259877.mp4
+420,5ed85189,2023-07-31 19:10:35,22008760,Industrial office,Block,Put,Put the green block in the bowl,videos/5ed85189/2023-07-31/Mon_Jul_31_19:10:35_2023/22008760.mp4
+421,beccf0c9,2023-05-11 13:53:39,29838012,Industrial office,Marker,Put,Put the green pen inside the clear cup,videos/beccf0c9/2023-05-11/Thu_May_11_13:53:39_2023/29838012.mp4
+422,5030472d,2023-09-03 22:10:16,23897859,Kitchen,Other,Move,Move the can to the right,videos/5030472d/2023-09-03/Sun_Sep__3_22:10:16_2023/23897859.mp4
+423,5ed85189,2023-07-14 15:05:21,24400334,Industrial office,Other,Put,Put the black bowl inside the pink bowl,videos/5ed85189/2023-07-14/Fri_Jul_14_15:05:21_2023/24400334.mp4
+424,764db432,2023-06-18 17:23:17,26638268,Industrial office,Other,Close,Close the top drawer of the left cabinet,videos/764db432/2023-06-18/Sun_Jun_18_17:23:17_2023/26638268.mp4
+425,36906660,2023-06-23 21:01:39,25455306,Dining room,Other,Put,Put the cups upright,videos/36906660/2023-06-23/Fri_Jun_23_21:01:39_2023/25455306.mp4
+426,f147f077,2023-06-11 14:16:22,20540549,Kitchen,Other,Other,Wipe the pan with the dish cloth,videos/f147f077/2023-06-11/Sun_Jun_11_14:16:22_2023/20540549.mp4
+427,beccf0c9,2023-07-04 21:54:15,23404442,Bedroom,Other,Put,Put the coins in the jar,videos/beccf0c9/2023-07-04/Tue_Jul__4_21:54:15_2023/23404442.mp4
+428,764db432,2023-06-18 18:27:37,26638268,Industrial office,Drawer,Close,Close the open bottom drawer,videos/764db432/2023-06-18/Sun_Jun_18_18:27:37_2023/26638268.mp4
+429,5ed85189,2023-12-02 15:15:23,24400334,Industrial office,Other,Put,Put the rubber band on the cup,videos/5ed85189/2023-12-02/Sat_Dec__2_15:15:23_2023/24400334.mp4
+430,5ed85189,2023-10-14 19:52:28,24400334,Industrial office,Other,Pick,Pick up the seal tape and plastic from the counter and put them in the open drawer and close it,videos/5ed85189/2023-10-14/Sat_Oct_14_19:52:28_2023/24400334.mp4
+431,5ed85189,2023-11-24 17:50:53,22008760,Industrial office,Other,Move,"Move the peach shirt and green towel to the left then move the green towel towards you, then move the pink shirt to t...",videos/5ed85189/2023-11-24/Fri_Nov_24_17:50:53_2023/22008760.mp4
+432,f147f077,2023-05-27 11:45:42,23960472,Kitchen,Other,Other,Pour some of the contents in the jug into the red bowl,videos/f147f077/2023-05-27/Sat_May_27_11:45:42_2023/23960472.mp4
+433,e872bbe4,2023-09-22 13:55:16,28221883,Kitchen,Other,Other,Pour the contents of the glass cup into the bowl,videos/e872bbe4/2023-09-22/Fri_Sep_22_13:55:16_2023/28221883.mp4
+434,36906660,2023-06-29 20:00:14,25455306,Industrial office,Other,Take,Take the coat from the seat of the chair and place it on the backrest,videos/36906660/2023-06-29/Thu_Jun_29_20:00:14_2023/25455306.mp4
+435,bc15b34b,2023-07-14 13:21:03,20521388,Industrial office,Cloth,Other,Slide the towel to the left then to the right.,videos/bc15b34b/2023-07-14/Fri_Jul_14_13:21:03_2023/20521388.mp4
+436,beccf0c9,2023-06-16 11:45:03,23404442,Kitchen,Other,Other,Not action,videos/beccf0c9/2023-06-16/Fri_Jun_16_11:45:03_2023/23404442.mp4
+437,5ed85189,2023-10-15 19:45:20,24400334,Industrial office,Other,Pick,Pick the cable and put it in the cable box.,videos/5ed85189/2023-10-15/Sun_Oct_15_19:45:20_2023/24400334.mp4
+438,bc15b34b,2023-05-28 14:54:20,24259877,Industrial office,Other,Pick,Pick up the green grapes from the stove and place them inside the silver pot in the sink,videos/bc15b34b/2023-05-28/Sun_May_28_14:54:20_2023/24259877.mp4
+439,e872bbe4,2023-06-30 18:59:43,21582473,Kitchen,Other,Close,Close the microwave door,videos/e872bbe4/2023-06-30/Fri_Jun_30_18:59:43_2023/21582473.mp4
+440,5ed85189,2023-12-02 12:55:51,22008760,Industrial office,Other,Put,Put the elastic band on the cup,videos/5ed85189/2023-12-02/Sat_Dec__2_12:55:51_2023/22008760.mp4
+441,e872bbe4,2023-10-21 15:33:40,27432424,Bedroom,Cloth,Remove,Remove the black cloth and bottle and put the on the sofa,videos/e872bbe4/2023-10-21/Sat_Oct_21_15:33:40_2023/27432424.mp4
+442,4b1df5eb,2023-11-25 18:16:43,35215462,Kitchen,Other,Pick,Pick up the spoon from the table and put it in the blue plate.,videos/4b1df5eb/2023-11-25/Sat_Nov_25_18:16:43_2023/35215462.mp4
+443,764db432,2023-05-19 11:11:36,26638268,Industrial office,Block,Put,Put the orange block on the green block,videos/764db432/2023-05-19/Fri_May_19_11:11:36_2023/26638268.mp4
+444,f147f077,2023-07-04 14:43:39,20540549,Office,Cloth,Other,Fold the tea towel on the table,videos/f147f077/2023-07-04/Tue_Jul__4_14:43:39_2023/20540549.mp4
+445,20d7e5d4,2023-06-20 00:25:59,20103212,Industrial office,Bottle,Take,Take a bottle from the bowl and put it in the left compartment of the box,videos/20d7e5d4/2023-06-19/Tue_Jun_20_00:25:59_2023/20103212.mp4
+446,beccf0c9,2023-06-05 16:06:31,29838012,Kitchen,Other,Turn,Turn off the coffee maker,videos/beccf0c9/2023-06-05/Mon_Jun__5_16:06:31_2023/29838012.mp4
+447,e872bbe4,2023-07-01 16:46:45,28221883,Kitchen,Other,Other,Use the spoon to get some contents from the bowl on the right and put them into the one on the left,videos/e872bbe4/2023-07-01/Sat_Jul__1_16:46:45_2023/28221883.mp4
+448,5ed85189,2023-11-26 15:53:17,22008760,Industrial office,Cloth,Other,Fold the towel in half once from bottom to top,videos/5ed85189/2023-11-26/Sun_Nov_26_15:53:17_2023/22008760.mp4
+449,beccf0c9,2023-05-01 14:47:56,23404442,Industrial office,Marker,Pick,Pick up the pen and put it in the cup,videos/beccf0c9/2023-05-01/Mon_May__1_14:47:56_2023/23404442.mp4
+450,beccf0c9,2023-06-08 15:08:48,29838012,Industrial office,Other,Put,Put the fork in the cutlery holder,videos/beccf0c9/2023-06-08/Thu_Jun__8_15:08:48_2023/29838012.mp4
+451,beccf0c9,2023-04-24 15:28:46,23404442,Industrial office,Marker,Take,Take the marker out of the cup and put it on the table,videos/beccf0c9/2023-04-24/Mon_Apr_24_15:28:46_2023/23404442.mp4
+452,20d7e5d4,2023-06-13 02:33:23,20103212,Industrial office,Other,Move,Move the black thing on top of the mug,videos/20d7e5d4/2023-06-13/Tue_Jun_13_02:33:23_2023/20103212.mp4
+453,beccf0c9,2023-07-18 22:54:29,23404442,Kitchen,Other,Put,Put the white bowl on the bottom shelf of the dish rack,videos/beccf0c9/2023-07-18/Tue_Jul_18_22:54:29_2023/23404442.mp4
+454,bc15b34b,2023-06-06 16:56:25,20521388,Industrial office,Bottle,Put,Put the sauce bottle in the sink,videos/bc15b34b/2023-06-06/Tue_Jun__6_16:56:25_2023/20521388.mp4
+455,5030472d,2023-08-19 11:20:00,27904255,Dining room,Other,Open,Open the coffee maker lid,videos/5030472d/2023-08-19/Sat_Aug_19_11:20:00_2023/27904255.mp4
+456,f147f077,2023-08-29 13:23:45,23960472,Industrial office,Other,Open,Open the left door of the middle shelf,videos/f147f077/2023-08-29/Tue_Aug_29_13:23:45_2023/23960472.mp4
+457,beccf0c9,2023-07-14 15:07:31,29838012,Kitchen,Other,Move,Move the silver flask backwards,videos/beccf0c9/2023-07-14/Fri_Jul_14_15:07:31_2023/29838012.mp4
+458,5ed85189,2023-07-13 11:14:32,22008760,Industrial office,Other,Put,Put the tiger toy in the black bowl,videos/5ed85189/2023-07-13/Thu_Jul_13_11:14:32_2023/22008760.mp4
+459,5030472d,2023-07-18 11:26:44,27904255,Office,Other,Remove,Remove the light blue shirt from the armrest of the sofa,videos/5030472d/2023-07-18/Tue_Jul_18_11:26:44_2023/27904255.mp4
+460,20d7e5d4,2023-05-17 21:55:07,20655732,Industrial office,Marker,Pick,Pick the marker from the cup and put it on the table,videos/20d7e5d4/2023-05-17/Wed_May_17_21:55:07_2023/20655732.mp4
+461,764db432,2023-06-18 16:41:24,26638268,Industrial office,Drawer,Close,Close the open drawer,videos/764db432/2023-06-18/Sun_Jun_18_16:41:24_2023/26638268.mp4
+462,20d7e5d4,2023-05-31 13:27:09,20103212,Industrial office,Other,Move,Move the cable to the right,videos/20d7e5d4/2023-05-31/Wed_May_31_13:27:09_2023/20103212.mp4
+463,bc15b34b,2023-04-26 16:36:47,24259877,Industrial office,Other,Remove,Remove the beetroot plushie from  the white bowl and put it on the table,videos/bc15b34b/2023-04-26/Wed_Apr_26_16:36:47_2023/24259877.mp4
+464,bc15b34b,2023-11-29 13:24:58,20521388,Industrial office,Object,Put,Put the orange object on the toy box,videos/bc15b34b/2023-11-29/Wed_Nov_29_13:24:58_2023/20521388.mp4
+465,5030472d,2023-05-28 21:03:35,23897859,Industrial office,Other,Other,Pour the water out of the blue cup into the white bowl,videos/5030472d/2023-05-28/Sun_May_28_21:03:35_2023/23897859.mp4
+466,5030472d,2023-08-15 23:16:34,27904255,Kitchen,Lid,Put,Put the white lid on the container,videos/5030472d/2023-08-15/Tue_Aug_15_23:16:34_2023/27904255.mp4
+467,20d7e5d4,2023-05-15 00:51:15,20103212,Industrial office,Mug,Move,Move the mug to the right,videos/20d7e5d4/2023-05-15/Mon_May_15_00:51:15_2023/20103212.mp4
+468,beccf0c9,2023-07-20 12:39:07,29838012,Kitchen,Other,Move,Move the lunchbox to the left,videos/beccf0c9/2023-07-20/Thu_Jul_20_12:39:07_2023/29838012.mp4
+469,5030472d,2023-07-30 10:45:27,27904255,Bathroom,Other,Open,"Open the tap, wet the toothbrush, put it back and close the tap",videos/5030472d/2023-07-30/Sun_Jul_30_10:45:27_2023/27904255.mp4
+470,beccf0c9,2023-03-08 19:52:34,23404442,Office,Object,Pick,Pick up the yellow object and put it in the cup,videos/beccf0c9/2023-03-08/Wed_Mar__8_19_52_34_2023/23404442.mp4
+471,e872bbe4,2023-10-16 22:01:42,27432424,Kitchen,Other,Open,Open the left door of the kitchen cabinet,videos/e872bbe4/2023-10-16/Mon_Oct_16_22:01:42_2023/27432424.mp4
+472,bc15b34b,2023-11-14 19:07:44,24259877,Industrial office,Other,Close,Close the drawer door,videos/bc15b34b/2023-11-14/Tue_Nov_14_19:07:44_2023/24259877.mp4
+473,5ed85189,2023-10-27 20:18:55,22008760,Industrial office,Block,Put,Put the green block inside the black bowl.,videos/5ed85189/2023-10-27/Fri_Oct_27_20:18:55_2023/22008760.mp4
+474,beccf0c9,2023-05-25 13:51:20,23404442,Kitchen,Marker,Take,Take the pen out of the open drawer and put it on the counter,videos/beccf0c9/2023-05-25/Thu_May_25_13:51:20_2023/23404442.mp4
+475,5ed85189,2023-08-17 17:13:57,22008760,Industrial office,Block,Put,Put the yellow block inside the blue cup,videos/5ed85189/2023-08-17/Thu_Aug_17_17:13:57_2023/22008760.mp4
+476,20d7e5d4,2023-05-15 23:52:33,20103212,Industrial office,Marker,Remove,Remove the marker from the cup and put it on the table,videos/20d7e5d4/2023-05-15/Mon_May_15_23:52:33_2023/20103212.mp4
+477,bc15b34b,2023-08-03 20:04:59,20521388,Industrial office,Other,Move,Move the faucet of the sink slightly to the left.,videos/bc15b34b/2023-08-03/Thu_Aug__3_20:04:59_2023/20521388.mp4
+478,5030472d,2023-08-30 10:17:37,23897859,Kitchen,Other,Other,Flip the right light switch up,videos/5030472d/2023-08-30/Wed_Aug_30_10:17:37_2023/23897859.mp4
+479,36906660,2023-07-19 16:49:27,25455306,Kitchen,Cloth,Other,Unfold the white towel,videos/36906660/2023-07-19/Wed_Jul_19_16:49:27_2023/25455306.mp4
+480,beccf0c9,2023-05-02 11:13:25,29838012,Industrial office,Cup,Move,Move the cup closer to the marker then put the marker inside the cup,videos/beccf0c9/2023-05-02/Tue_May__2_11:13:25_2023/29838012.mp4
+481,20d7e5d4,2023-06-25 17:58:29,20655732,Industrial office,Other,Other,Hang the piece of cloth on the wooden board,videos/20d7e5d4/2023-06-25/Sun_Jun_25_17:58:29_2023/20655732.mp4
+482,bc15b34b,2023-11-17 10:53:12,20521388,Industrial office,Other,Close,Close the left cabinet door,videos/bc15b34b/2023-11-17/Fri_Nov_17_10:53:12_2023/20521388.mp4
+483,beccf0c9,2023-02-28 21:09:04,23404442,Office,Marker,Move,Move the green marker to the left,videos/beccf0c9/2023-02-28/Tue_Feb_28_21_09_04_2023/23404442.mp4
+484,beccf0c9,2023-05-01 15:00:03,23404442,Industrial office,Cup,Move,Move the cup the left,videos/beccf0c9/2023-05-01/Mon_May__1_15:00:03_2023/23404442.mp4
+485,5030472d,2023-06-14 17:47:24,23897859,Kitchen,Other,Open,Open the left door of the second upper cabinet from the left,videos/5030472d/2023-06-14/Wed_Jun_14_17:47:24_2023/23897859.mp4
+486,e872bbe4,2023-09-22 19:16:00,28221883,Kitchen,Other,Open,Open the tap,videos/e872bbe4/2023-09-22/Fri_Sep_22_19:16:00_2023/28221883.mp4
+487,20d7e5d4,2023-05-18 20:21:37,20103212,Industrial office,Cup,Move,Move the cup slightly to the left,videos/20d7e5d4/2023-05-18/Thu_May_18_20:21:37_2023/20103212.mp4
+488,36906660,2023-04-29 21:46:02,25455306,Kitchen,Marker,Take,Take the pen out of the mug and put it on the counter,videos/36906660/2023-04-29/Sat_Apr_29_21:46:02_2023/25455306.mp4
+489,beccf0c9,2023-06-15 21:35:00,29838012,Industrial office,Cloth,Pick,Pick up the towel and wipe the screen of the computer monitor,videos/beccf0c9/2023-06-15/Thu_Jun_15_21:35:00_2023/29838012.mp4
+490,beccf0c9,2023-05-01 16:07:55,23404442,Industrial office,Marker,Take,Take the green marker out of the cup and set it on the table,videos/beccf0c9/2023-05-01/Mon_May__1_16:07:55_2023/23404442.mp4
+491,e872bbe4,2023-08-24 12:57:37,25916956,Kitchen,Other,Place,Place the packet on top of the microwave,videos/e872bbe4/2023-08-24/Thu_Aug_24_12:57:37_2023/25916956.mp4
+492,e872bbe4,2023-10-08 14:33:07,27432424,Office,Cloth,Put,Put the blue cloth on the edge of the bed,videos/e872bbe4/2023-10-08/Sun_Oct__8_14:33:07_2023/27432424.mp4
+493,764db432,2023-04-30 13:14:20,26638268,Kitchen,Marker,Pick,Pick up the marker from the table and put it in the bowl,videos/764db432/2023-04-30/Sun_Apr_30_13:14:20_2023/26638268.mp4
+494,beccf0c9,2023-04-24 16:14:05,29838012,Industrial office,Marker,Pick,"Pick the pen from the table, put it in the cup then place it back on the table",videos/beccf0c9/2023-04-24/Mon_Apr_24_16:14:05_2023/29838012.mp4
+495,beccf0c9,2023-04-28 10:44:39,29838012,Industrial office,Marker,Remove,Remove the marker from the clear cup,videos/beccf0c9/2023-04-28/Fri_Apr_28_10:44:39_2023/29838012.mp4
+496,beccf0c9,2023-05-02 12:08:07,29838012,Industrial office,Marker,Put,Put the pen in the white bowl,videos/beccf0c9/2023-05-02/Tue_May__2_12:08:07_2023/29838012.mp4
+497,e872bbe4,2023-10-21 17:47:27,28221883,Bedroom,Other,Take,Take the umbrella and put it in the box,videos/e872bbe4/2023-10-21/Sat_Oct_21_17:47:27_2023/28221883.mp4
+498,beccf0c9,2023-05-05 11:32:30,29838012,Industrial office,Marker,Remove,Remove the marker from the bowl and put it on the table,videos/beccf0c9/2023-05-05/Fri_May__5_11:32:30_2023/29838012.mp4
+499,bc15b34b,2023-06-12 16:19:15,20521388,Kitchen,Cup,Put,Put the blue cup in the orange cup,videos/bc15b34b/2023-06-12/Mon_Jun_12_16:19:15_2023/20521388.mp4
+500,beccf0c9,2023-06-01 13:48:16,23404442,Kitchen,Other,Close,Close the door of the cabinet on the right.,videos/beccf0c9/2023-06-01/Thu_Jun__1_13:48:16_2023/23404442.mp4
+501,beccf0c9,2023-04-18 11:35:56,23404442,Industrial office,Other,Put,Put the marker inside the mug cup,videos/beccf0c9/2023-04-18/Tue_Apr_18_11:35:56_2023/23404442.mp4
+502,20d7e5d4,2023-06-27 01:38:17,20655732,Industrial office,Other,Turn,Turn off the second switch from the left on the extension cable,videos/20d7e5d4/2023-06-27/Tue_Jun_27_01:38:17_2023/20655732.mp4
+503,20d7e5d4,2023-05-18 17:23:20,20103212,Industrial office,Marker,Remove,Remove the pen from the cup and put it on the table,videos/20d7e5d4/2023-05-18/Thu_May_18_17:23:20_2023/20103212.mp4
+504,f147f077,2023-05-21 14:24:34,23960472,Kitchen,Other,Pick,Pick up the bowl and put it on the plate,videos/f147f077/2023-05-21/Sun_May_21_14:24:34_2023/23960472.mp4
+505,beccf0c9,2023-03-09 19:50:14,23404442,Office,Other,Move,Move the white bowl away from you,videos/beccf0c9/2023-03-09/Thu_Mar__9_19_50_14_2023/23404442.mp4
+506,beccf0c9,2023-05-04 13:46:40,23404442,Industrial office,Marker,Remove,Remove the green marker from the grey bowl,videos/beccf0c9/2023-05-04/Thu_May__4_13:46:40_2023/23404442.mp4
+507,20d7e5d4,2023-06-20 03:37:06,20103212,Industrial office,Other,Turn,Turn on the third switch on the extension cord,videos/20d7e5d4/2023-06-20/Tue_Jun_20_03:37:06_2023/20103212.mp4
+508,f147f077,2023-07-13 14:09:44,23960472,Office,Other,Put,Put the spoon in the red bowl then take it out of the bowl and set it down on the table,videos/f147f077/2023-07-13/Thu_Jul_13_14:09:44_2023/23960472.mp4
+509,beccf0c9,2023-06-02 11:44:27,23404442,Industrial office,Marker,Other,Use the marker to scribble on the white board,videos/beccf0c9/2023-06-02/Fri_Jun__2_11:44:27_2023/23404442.mp4
+510,5030472d,2023-05-12 17:46:12,23897859,Industrial office,Other,Pick,Pick the box in the carton box and put it on the table,videos/5030472d/2023-05-12/Fri_May_12_17:46:12_2023/23897859.mp4
+511,f147f077,2023-05-31 10:21:09,20540549,Kitchen,Other,Other,"Uncover the pot, pour the things in the jug into the pot, then cover the pot",videos/f147f077/2023-05-31/Wed_May_31_10:21:09_2023/20540549.mp4
+512,20d7e5d4,2023-06-03 00:37:05,20655732,Industrial office,Other,Other,Use the brush to clean the silver bottle,videos/20d7e5d4/2023-06-03/Sat_Jun__3_00:37:05_2023/20655732.mp4
+513,20d7e5d4,2023-05-30 00:35:21,20655732,Industrial office,Object,Move,Move the object from right to left,videos/20d7e5d4/2023-05-30/Tue_May_30_00:35:21_2023/20655732.mp4
+514,5ed85189,2023-08-18 11:53:35,24400334,Industrial office,Block,Put,Put the yellow block in the blue cup,videos/5ed85189/2023-08-18/Fri_Aug_18_11:53:35_2023/24400334.mp4
+515,764db432,2023-04-30 17:46:43,22246076,Kitchen,Other,Other,Empty the cup into the bowl,videos/764db432/2023-04-30/Sun_Apr_30_17:46:43_2023/22246076.mp4
+516,e872bbe4,2023-04-21 21:44:42,21582473,Industrial office,Other,Put,Put the marker inside the mug cup,videos/e872bbe4/2023-04-21/Fri_Apr_21_21:44:42_2023/21582473.mp4
+517,5030472d,2023-07-20 11:54:12,23897859,Office,Other,Remove,Remove the key holder from the bowl and put it on the shelf,videos/5030472d/2023-07-20/Thu_Jul_20_11:54:12_2023/23897859.mp4
+518,36906660,2023-10-01 17:08:24,27085680,Industrial office,Other,Put,"Put the watermelon plush toy in the black pot, put the pineapple plush toy, pear plush toy and banana plush toy in th...",videos/36906660/2023-10-01/Sun_Oct__1_17:08:24_2023/27085680.mp4
+519,bc15b34b,2023-06-29 12:56:00,20521388,Industrial office,Lid,Put,Put the silver lid on the silver pot,videos/bc15b34b/2023-06-29/Thu_Jun_29_12:56:00_2023/20521388.mp4
+520,20d7e5d4,2023-06-03 23:58:17,20103212,Industrial office,Other,Other,Push the switch of the extension cord,videos/20d7e5d4/2023-06-03/Sat_Jun__3_23:58:17_2023/20103212.mp4
+521,5ed85189,2023-10-27 20:32:59,22008760,Industrial office,Other,Pick,Pick up the green object from the table and put it in the bowl,videos/5ed85189/2023-10-27/Fri_Oct_27_20:32:59_2023/22008760.mp4
+522,bc15b34b,2023-11-16 18:56:33,24259877,Industrial office,Other,Put,Put the knife in the dish and then remove the knife from the dish and put it back on the box,videos/bc15b34b/2023-11-16/Thu_Nov_16_18:56:33_2023/24259877.mp4
+523,20d7e5d4,2023-06-13 01:11:42,20655732,Industrial office,Other,Other,Slide the small black thing on top of the cup,videos/20d7e5d4/2023-06-13/Tue_Jun_13_01:11:42_2023/20655732.mp4
+524,5030472d,2023-06-02 21:54:25,27904255,Industrial office,Other,Move,Move the book rack slightly to the left,videos/5030472d/2023-06-02/Fri_Jun__2_21:54:25_2023/27904255.mp4
+525,5ed85189,2023-11-16 16:42:24,22008760,Industrial office,Other,Put,Put the orange shirt on the chair into the white bin,videos/5ed85189/2023-11-16/Thu_Nov_16_16:42:24_2023/22008760.mp4
+526,5ed85189,2023-12-02 16:44:46,24400334,Industrial office,Other,Put,Put the rubber band around the brown cup,videos/5ed85189/2023-12-02/Sat_Dec__2_16:44:46_2023/24400334.mp4
+527,5ed85189,2023-07-14 16:51:27,24400334,Industrial office,Object,Pick,Pick the orange object and put it in the pot,videos/5ed85189/2023-07-14/Fri_Jul_14_16:51:27_2023/24400334.mp4
+528,beccf0c9,2023-06-06 11:52:41,23404442,Industrial office,Other,Other,"Push the toaster press handle down, then flick it back up",videos/beccf0c9/2023-06-06/Tue_Jun__6_11:52:41_2023/23404442.mp4
+529,beccf0c9,2023-03-01 20:37:13,23404442,Office,Marker,Remove,Remove the marker from the white mug.,videos/beccf0c9/2023-03-01/Wed_Mar__1_20_37_13_2023/23404442.mp4
+530,5030472d,2023-05-29 20:55:37,27904255,Industrial office,Other,Other,Transfer the silver pot from the scale to the green plate,videos/5030472d/2023-05-29/Mon_May_29_20:55:37_2023/27904255.mp4
+531,20d7e5d4,2023-05-19 22:45:59,20655732,Industrial office,Other,Pick,"Pick up the vial, flip it the right way up then set it back down on the table",videos/20d7e5d4/2023-05-19/Fri_May_19_22:45:59_2023/20655732.mp4
+532,beccf0c9,2023-06-16 22:32:24,23404442,Kitchen,Other,Close,Close the book,videos/beccf0c9/2023-06-16/Fri_Jun_16_22:32:24_2023/23404442.mp4
+533,5ed85189,2023-11-11 16:56:07,24400334,Office,Other,Put,Put the three black objects in the open drawer then close the drawer,videos/5ed85189/2023-11-11/Sat_Nov_11_16:56:07_2023/24400334.mp4
+534,e872bbe4,2023-07-01 16:37:19,28221883,Kitchen,Other,Other,Use the silver spoon to scoop out some of the contents from the bowl on the right into the bowl on the left,videos/e872bbe4/2023-07-01/Sat_Jul__1_16:37:19_2023/28221883.mp4
+535,5030472d,2023-07-17 13:37:33,23897859,Living room,Other,Move,Move the grey cap to the left,videos/5030472d/2023-07-17/Mon_Jul_17_13:37:33_2023/23897859.mp4
+536,e872bbe4,2023-10-16 20:41:55,28221883,Kitchen,Other,Turn,Turn off the stove light,videos/e872bbe4/2023-10-16/Mon_Oct_16_20:41:55_2023/28221883.mp4
+537,5ed85189,2023-10-15 19:38:44,24400334,Industrial office,Other,Other,Pack away the black cable.,videos/5ed85189/2023-10-15/Sun_Oct_15_19:38:44_2023/24400334.mp4
+538,beccf0c9,2023-07-20 10:56:49,29838012,Bathroom,Other,Other,Press the nozzle of the soap bottle,videos/beccf0c9/2023-07-20/Thu_Jul_20_10:56:49_2023/29838012.mp4
+539,5030472d,2023-08-30 10:00:45,23897859,Kitchen,Other,Turn,Turn off the light switch on the right,videos/5030472d/2023-08-30/Wed_Aug_30_10:00:45_2023/23897859.mp4
+540,5ed85189,2023-11-17 22:37:43,24400334,Industrial office,Other,Remove,Remove all the contents from the white plastic bag one at at time and put them on the table,videos/5ed85189/2023-11-17/Fri_Nov_17_22:37:43_2023/24400334.mp4
+541,f147f077,2023-05-30 16:45:34,23960472,Kitchen,Object,Remove,Remove the gray object from the right silver pot and put it at the left side of the white cup,videos/f147f077/2023-05-30/Tue_May_30_16:45:34_2023/23960472.mp4
+542,5ed85189,2023-11-11 17:41:41,24400334,Office,Other,Put,Put the black objects in the drawer and close it,videos/5ed85189/2023-11-11/Sat_Nov_11_17:41:41_2023/24400334.mp4
+543,beccf0c9,2023-05-30 11:35:11,23404442,Industrial office,Other,Move,Move the burgundy jacket to the top of the right chair,videos/beccf0c9/2023-05-30/Tue_May_30_11:35:11_2023/23404442.mp4
+544,e872bbe4,2023-10-09 13:47:44,27432424,Bedroom,Other,Other,Fold the shirt on the bed,videos/e872bbe4/2023-10-09/Mon_Oct__9_13:47:44_2023/27432424.mp4
+545,e872bbe4,2023-10-14 21:06:04,27432424,Kitchen,Cloth,Other,Unfold the cloth on the counter,videos/e872bbe4/2023-10-14/Sat_Oct_14_21:06:04_2023/27432424.mp4
+546,20d7e5d4,2023-06-25 17:24:34,20655732,Industrial office,Marker,Put,Put the pen on the tray,videos/20d7e5d4/2023-06-25/Sun_Jun_25_17:24:34_2023/20655732.mp4
+547,beccf0c9,2023-05-04 15:53:50,23404442,Industrial office,Marker,Put,Put the marker in the bowl,videos/beccf0c9/2023-05-04/Thu_May__4_15:53:50_2023/23404442.mp4
+548,20d7e5d4,2023-06-25 04:36:03,20103212,Industrial office,Other,Turn,Turn on the fourth switch on the extension cable,videos/20d7e5d4/2023-06-25/Sun_Jun_25_04:36:03_2023/20103212.mp4
+549,20d7e5d4,2023-05-30 01:16:10,20655732,Industrial office,Other,Take,Take the top off the bottle,videos/20d7e5d4/2023-05-30/Tue_May_30_01:16:10_2023/20655732.mp4
+550,beccf0c9,2023-07-11 12:17:25,29838012,Kitchen,Other,Pick,Pick up the white and brown objects from the counter and place them in the drawer,videos/beccf0c9/2023-07-11/Tue_Jul_11_12:17:25_2023/29838012.mp4
+551,beccf0c9,2023-05-04 14:37:50,23404442,Industrial office,Marker,Take,Take the marker out of the bowl and put it on the table,videos/beccf0c9/2023-05-04/Thu_May__4_14:37:50_2023/23404442.mp4
+552,5030472d,2023-05-22 17:07:21,27904255,Industrial office,Other,Put,Put the pot on the coffee maker,videos/5030472d/2023-05-22/Mon_May_22_17:07:21_2023/27904255.mp4
+553,5ed85189,2023-11-11 09:37:43,24400334,Industrial office,Other,Other,Stack the rings on the wooden board on the right according to color,videos/5ed85189/2023-11-11/Sat_Nov_11_09:37:43_2023/24400334.mp4
+554,5ed85189,2023-08-18 11:45:41,22008760,Industrial office,Other,Open,Open the microwave and take out the bowl,videos/5ed85189/2023-08-18/Fri_Aug_18_11:45:41_2023/22008760.mp4
+555,5ed85189,2023-12-02 16:33:32,22008760,Industrial office,Other,Place,Place the elastic on the cup,videos/5ed85189/2023-12-02/Sat_Dec__2_16:33:32_2023/22008760.mp4
+556,bc15b34b,2023-04-12 13:54:28,24259877,Office,Marker,Put,Put the marker in the pot,videos/bc15b34b/2023-04-12/Wed_Apr_12_13:54:28_2023/24259877.mp4
+557,beccf0c9,2023-05-18 14:31:50,29838012,Kitchen,Other,Other,Pour the candies in the light blue cup into the green bowl,videos/beccf0c9/2023-05-18/Thu_May_18_14:31:50_2023/29838012.mp4
+558,36906660,2023-06-29 17:35:09,25455306,Industrial office,Other,Move,Move the orange disc to the right,videos/36906660/2023-06-29/Thu_Jun_29_17:35:09_2023/25455306.mp4
+559,e872bbe4,2023-08-23 12:22:37,27432424,Kitchen,Lid,Take,Take the lid off the pot on the right and put it on the stove,videos/e872bbe4/2023-08-23/Wed_Aug_23_12:22:37_2023/27432424.mp4
+560,5030472d,2023-06-04 20:03:19,27904255,Industrial office,Other,Move,Move the black box to the left,videos/5030472d/2023-06-04/Sun_Jun__4_20:03:19_2023/27904255.mp4
+561,5ed85189,2023-11-30 13:41:31,22008760,Industrial office,Other,Put,Put one white paper inside the right bin,videos/5ed85189/2023-11-30/Thu_Nov_30_13:41:31_2023/22008760.mp4
+562,e872bbe4,2023-04-20 23:22:49,28221883,Industrial office,Marker,Move,Move the marker to the right,videos/e872bbe4/2023-04-20/Thu_Apr_20_23:22:49_2023/28221883.mp4
+563,e872bbe4,2023-11-02 17:17:50,27432424,Kitchen,Lid,Put,Put the lid on the counter on the bottom shelf of the open cabinet,videos/e872bbe4/2023-11-02/Thu_Nov__2_17:17:50_2023/27432424.mp4
+564,5030472d,2023-06-04 17:17:22,27904255,Industrial office,Other,Move,Move the pumpkin to the left,videos/5030472d/2023-06-04/Sun_Jun__4_17:17:22_2023/27904255.mp4
+565,5030472d,2023-07-20 12:40:33,23897859,Office,Other,Move,Move the plate forward,videos/5030472d/2023-07-20/Thu_Jul_20_12:40:33_2023/23897859.mp4
+566,beccf0c9,2023-07-05 01:44:12,29838012,Hallway,Other,Open,Open the door.,videos/beccf0c9/2023-07-05/Wed_Jul__5_01:44:12_2023/29838012.mp4
+567,36906660,2023-04-27 23:10:06,25455306,Kitchen,Marker,Put,Put the marker in the cup on the counter,videos/36906660/2023-04-27/Thu_Apr_27_23:10:06_2023/25455306.mp4
+568,beccf0c9,2023-04-20 15:43:06,23404442,Industrial office,Other,Put,Put the sharpie in the mug,videos/beccf0c9/2023-04-20/Thu_Apr_20_15:43:06_2023/23404442.mp4
+569,bc15b34b,2023-10-03 10:11:13,20521388,Industrial office,Cup,Move,Move the blue cup closer to you,videos/bc15b34b/2023-10-03/Tue_Oct__3_10:11:13_2023/20521388.mp4
+570,5030472d,2023-06-14 16:26:36,27904255,Kitchen,Other,Other,Push down the toaster lever to the left.,videos/5030472d/2023-06-14/Wed_Jun_14_16:26:36_2023/27904255.mp4
+571,20d7e5d4,2023-06-02 23:34:59,20103212,Industrial office,Other,Other,Use the brush to scrub the flask,videos/20d7e5d4/2023-06-02/Fri_Jun__2_23:34:59_2023/20103212.mp4
+572,5ed85189,2023-10-15 17:51:19,24400334,Industrial office,Other,Pick,Pick up the cable and put it in the cable box.,videos/5ed85189/2023-10-15/Sun_Oct_15_17:51:19_2023/24400334.mp4
+573,5ed85189,2023-11-07 14:41:52,22008760,Industrial office,Object,Pick,Pick up the orange object and put it on the table,videos/5ed85189/2023-11-07/Tue_Nov__7_14:41:52_2023/22008760.mp4
+574,20d7e5d4,2023-06-19 17:04:35,20655732,Industrial office,Bottle,Remove,Remove the bottle from the bottom part of the tray,videos/20d7e5d4/2023-06-19/Mon_Jun_19_17:04:35_2023/20655732.mp4
+575,beccf0c9,2023-03-08 19:32:43,29838012,Office,Marker,Put,Put the marker in the cup,videos/beccf0c9/2023-03-08/Wed_Mar__8_19_32_43_2023/29838012.mp4
+576,5ed85189,2023-10-14 19:02:34,22008760,Industrial office,Object,Put,Put the white object in the drawer and close the drawer,videos/5ed85189/2023-10-14/Sat_Oct_14_19:02:34_2023/22008760.mp4
+577,5ed85189,2023-08-18 12:27:46,24400334,Industrial office,Block,Put,Put the yellow block in the cup,videos/5ed85189/2023-08-18/Fri_Aug_18_12:27:46_2023/24400334.mp4
+578,5ed85189,2023-10-15 19:51:35,22008760,Industrial office,Other,Put,Put the yellow cable in the storage box,videos/5ed85189/2023-10-15/Sun_Oct_15_19:51:35_2023/22008760.mp4
+579,f147f077,2023-06-07 11:57:23,23960472,Kitchen,Lid,Take,Take the lid off the silver pot on the right and put it on the table,videos/f147f077/2023-06-07/Wed_Jun__7_11:57:23_2023/23960472.mp4
+580,beccf0c9,2023-12-02 11:52:21,29838012,Industrial office,Other,Pick,Pick up some of the objects in the bowl and put it in the cup,videos/beccf0c9/2023-12-02/Sat_Dec__2_11:52:21_2023/29838012.mp4
+581,20d7e5d4,2023-05-20 15:26:18,20103212,Industrial office,Marker,Remove,Remove the marker from the cup and put it on the table,videos/20d7e5d4/2023-05-20/Sat_May_20_15:26:18_2023/20103212.mp4
+582,5030472d,2023-07-20 11:56:28,23897859,Office,Drawer,Open,"Open the first top drawer then put the white cup on the drawer, then put the lemon in the white cup",videos/5030472d/2023-07-20/Thu_Jul_20_11:56:28_2023/23897859.mp4
+583,beccf0c9,2023-05-15 15:29:31,29838012,Kitchen,Other,Close,Close the open cupboard,videos/beccf0c9/2023-05-15/Mon_May_15_15:29:31_2023/29838012.mp4
+584,5030472d,2023-07-17 13:41:08,23897859,Living room,Other,Place,Place the maroon on the windowsill,videos/5030472d/2023-07-17/Mon_Jul_17_13:41:08_2023/23897859.mp4
+585,e872bbe4,2023-04-21 00:11:27,21582473,Industrial office,Other,Put,Put the marker inside the mug cup,videos/e872bbe4/2023-04-21/Fri_Apr_21_00:11:27_2023/21582473.mp4
+586,5030472d,2023-05-30 17:22:43,27904255,Kitchen,Other,Place,Place one of the brown papers from the counter in the left trash chute,videos/5030472d/2023-05-30/Tue_May_30_17:22:43_2023/27904255.mp4
+587,20d7e5d4,2023-05-09 03:48:39,20655732,Industrial office,Cup,Move,Move the cup to the right,videos/20d7e5d4/2023-05-09/Tue_May__9_03:48:39_2023/20655732.mp4
+588,5030472d,2023-09-03 20:25:49,27904255,Kitchen,Cloth,Other,Use the blue towel to wipe the plate,videos/5030472d/2023-09-03/Sun_Sep__3_20:25:49_2023/27904255.mp4
+589,5030472d,2023-07-19 18:00:54,23897859,Bathroom,Bottle,Move,Move the green soap bottle to the right,videos/5030472d/2023-07-19/Wed_Jul_19_18:00:54_2023/23897859.mp4
+590,5030472d,2023-05-31 18:05:20,27904255,Industrial office,Other,Put,Put the yellow box and the brown stick object in the box,videos/5030472d/2023-05-31/Wed_May_31_18:05:20_2023/27904255.mp4
+591,20d7e5d4,2023-05-18 20:36:36,20655732,Industrial office,Other,Place,Place the black marker inside the yellow mug,videos/20d7e5d4/2023-05-18/Thu_May_18_20:36:36_2023/20655732.mp4
+592,bc15b34b,2023-10-19 10:21:55,24259877,Industrial office,Other,Move,Move the tap to the right,videos/bc15b34b/2023-10-19/Thu_Oct_19_10:21:55_2023/24259877.mp4
+593,5030472d,2023-07-25 12:14:38,23897859,Kitchen,Other,Turn,Turn off the air fryer,videos/5030472d/2023-07-25/Tue_Jul_25_12:14:38_2023/23897859.mp4
+594,bc15b34b,2023-07-05 18:37:58,20521388,Kitchen,Cloth,Move,Move the green cloth to the right,videos/bc15b34b/2023-07-05/Wed_Jul__5_18:37:58_2023/20521388.mp4
+595,20d7e5d4,2023-06-19 00:03:44,20103212,Industrial office,Bottle,Take,Take the bottle from the table and put it on the tray,videos/20d7e5d4/2023-06-18/Mon_Jun_19_00:03:44_2023/20103212.mp4
+596,36906660,2023-06-29 20:23:17,25455306,Industrial office,Other,Other,Hang the denim jacket over the backrest of the chair,videos/36906660/2023-06-29/Thu_Jun_29_20:23:17_2023/25455306.mp4
+597,beccf0c9,2023-06-01 13:53:03,29838012,Kitchen,Drawer,Open,Open the drawer,videos/beccf0c9/2023-06-01/Thu_Jun__1_13:53:03_2023/29838012.mp4
+598,36906660,2023-04-29 20:57:41,25455306,Industrial office,Drawer,Close,Fully close the open drawer,videos/36906660/2023-04-29/Sat_Apr_29_20:57:41_2023/25455306.mp4
+599,e872bbe4,2023-11-02 22:23:22,28221883,Kitchen,Other,Remove,Remove the chopsticks from the clear bowl and place them in the blue bowl on the left,videos/e872bbe4/2023-11-02/Thu_Nov__2_22:23:22_2023/28221883.mp4
+600,20d7e5d4,2023-06-25 18:38:43,20103212,Industrial office,Cloth,Put,Put the cloth on the table,videos/20d7e5d4/2023-06-25/Sun_Jun_25_18:38:43_2023/20103212.mp4
+601,beccf0c9,2023-05-01 14:42:57,23404442,Industrial office,Marker,Remove,Remove the pen from the mug.,videos/beccf0c9/2023-05-01/Mon_May__1_14:42:57_2023/23404442.mp4
+602,20d7e5d4,2023-06-06 01:59:04,20103212,Industrial office,Bottle,Pick,Pick up the bottle from the table and put it in the container,videos/20d7e5d4/2023-06-06/Tue_Jun__6_01:59:04_2023/20103212.mp4
+603,5ed85189,2023-11-18 17:17:54,22008760,Industrial office,Other,Pick,Pick up the clothes from the table and put them in the box.,videos/5ed85189/2023-11-18/Sat_Nov_18_17:17:54_2023/22008760.mp4
+604,bc15b34b,2023-08-07 15:28:23,24259877,Kitchen,Other,Move,Move the tap,videos/bc15b34b/2023-08-07/Mon_Aug__7_15:28:23_2023/24259877.mp4
+605,36906660,2023-04-29 20:52:22,25455306,Industrial office,Drawer,Close,Close the drawer,videos/36906660/2023-04-29/Sat_Apr_29_20:52:22_2023/25455306.mp4
+606,bc15b34b,2023-04-12 14:14:04,24259877,Office,Marker,Remove,Remove the marker from the mug cup and place it on the table,videos/bc15b34b/2023-04-12/Wed_Apr_12_14:14:04_2023/24259877.mp4
+607,764db432,2023-06-18 21:02:45,22246076,Industrial office,Other,Close,Close the top drawer of the cabinet at the right,videos/764db432/2023-06-18/Sun_Jun_18_21:02:45_2023/22246076.mp4
+608,e872bbe4,2023-06-18 23:13:37,21582473,Living room,Other,Close,Close the zip on the suitcase,videos/e872bbe4/2023-06-18/Sun_Jun_18_23:13:37_2023/21582473.mp4
+609,5030472d,2023-06-04 20:15:00,23897859,Industrial office,Lid,Put,Put the lid on the white pot,videos/5030472d/2023-06-04/Sun_Jun__4_20:15:00_2023/23897859.mp4
+610,764db432,2023-06-18 17:29:00,26638268,Industrial office,Other,Close,Close the top drawer of the cabinet to the left.,videos/764db432/2023-06-18/Sun_Jun_18_17:29:00_2023/26638268.mp4
+611,e872bbe4,2023-10-16 20:47:09,28221883,Kitchen,Other,Turn,Turn off the light above the stove,videos/e872bbe4/2023-10-16/Mon_Oct_16_20:47:09_2023/28221883.mp4
+612,5ed85189,2023-07-27 10:19:16,24400334,Industrial office,Cup,Pick,Pick up the orange cup from the table and put it in the black bowl.,videos/5ed85189/2023-07-27/Thu_Jul_27_10:19:16_2023/24400334.mp4
+613,5ed85189,2023-11-30 15:02:56,24400334,Industrial office,Other,Put,Put all the white pieces of paper in the right bin,videos/5ed85189/2023-11-30/Thu_Nov_30_15:02:56_2023/24400334.mp4
+614,bc15b34b,2023-04-26 16:26:41,24259877,Kitchen,Cloth,Other,Slide the towel to the left,videos/bc15b34b/2023-04-26/Wed_Apr_26_16:26:41_2023/24259877.mp4
+615,5030472d,2023-08-26 20:32:08,27904255,Living room,Lid,Place,Place the lid on the table,videos/5030472d/2023-08-26/Sat_Aug_26_20:32:08_2023/27904255.mp4
+616,e872bbe4,2023-04-20 23:33:44,21582473,Industrial office,Marker,Remove,Remove the pen from the brown coffee cup,videos/e872bbe4/2023-04-20/Thu_Apr_20_23:33:44_2023/21582473.mp4
+617,20d7e5d4,2023-05-15 02:29:59,20103212,Industrial office,Cup,Pick,Pick up the cup and put on the middle of the table,videos/20d7e5d4/2023-05-15/Mon_May_15_02:29:59_2023/20103212.mp4
+618,36906660,2023-08-23 21:09:46,25455306,Industrial office,Other,Pick,Pick the red ball and put it in the bowl,videos/36906660/2023-08-23/Wed_Aug_23_21:09:46_2023/25455306.mp4
+619,36906660,2023-04-29 21:34:25,25455306,Kitchen,Marker,Take,Take the pen from the mug cup and put it on the table,videos/36906660/2023-04-29/Sat_Apr_29_21:34:25_2023/25455306.mp4
+620,e872bbe4,2023-06-30 21:24:29,28221883,Kitchen,Other,Close,Close the toaster.,videos/e872bbe4/2023-06-30/Fri_Jun_30_21:24:29_2023/28221883.mp4
+621,5030472d,2023-07-19 20:52:41,27904255,Kitchen,Cup,Move,Move the silver cup to the left,videos/5030472d/2023-07-19/Wed_Jul_19_20:52:41_2023/27904255.mp4
+622,5ed85189,2023-11-21 08:54:10,22008760,Industrial office,Other,Move,Move the gray tape to the right,videos/5ed85189/2023-11-21/Tue_Nov_21_08:54:10_2023/22008760.mp4
+623,e872bbe4,2023-10-17 21:14:05,28221883,Kitchen,Other,Pick,Pick up the cooking stick and stir in the pot,videos/e872bbe4/2023-10-17/Tue_Oct_17_21:14:05_2023/28221883.mp4
+624,beccf0c9,2023-07-05 16:42:12,29838012,Kitchen,Other,Close,Close the top cabinet doors,videos/beccf0c9/2023-07-05/Wed_Jul__5_16:42:12_2023/29838012.mp4
+625,5ed85189,2023-11-20 09:15:29,24400334,Industrial office,Cloth,Pick,Pick up the white towel from the table and put in the black object.,videos/5ed85189/2023-11-20/Mon_Nov_20_09:15:29_2023/24400334.mp4
+626,5030472d,2023-09-03 19:58:20,27904255,Kitchen,Other,Other,Pour the contents in the blue bowl into the clear bowl,videos/5030472d/2023-09-03/Sun_Sep__3_19:58:20_2023/27904255.mp4
+627,beccf0c9,2023-04-28 11:53:59,23404442,Living room,Marker,Take,Take the marker out of the cup and put it on the table,videos/beccf0c9/2023-04-28/Fri_Apr_28_11:53:59_2023/23404442.mp4
+628,5ed85189,2023-07-21 12:26:07,24400334,Industrial office,Cup,Put,Put the blue cup inside the orange one,videos/5ed85189/2023-07-21/Fri_Jul_21_12:26:07_2023/24400334.mp4
+629,5030472d,2023-08-29 20:44:07,27904255,Living room,Mug,Other,Rotate the mug in the middle of the plate,videos/5030472d/2023-08-29/Tue_Aug_29_20:44:07_2023/27904255.mp4
+630,beccf0c9,2023-06-16 20:53:16,29838012,Dining room,Other,Other,Slide the wooden bowl forward then unfold the towel,videos/beccf0c9/2023-06-16/Fri_Jun_16_20:53:16_2023/29838012.mp4
+631,beccf0c9,2023-04-17 15:42:17,29838012,Industrial office,Marker,Put,Put the marker in the cup,videos/beccf0c9/2023-04-17/Mon_Apr_17_15:42:17_2023/29838012.mp4
+632,36906660,2023-07-19 16:56:16,25455306,Kitchen,Cloth,Other,Unfold the towel,videos/36906660/2023-07-19/Wed_Jul_19_16:56:16_2023/25455306.mp4
+633,beccf0c9,2023-05-11 15:04:35,29838012,Industrial office,Marker,Take,Take the marker from the white bowl and put it on the table,videos/beccf0c9/2023-05-11/Thu_May_11_15:04:35_2023/29838012.mp4
+634,5ed85189,2023-09-02 09:45:59,24400334,Industrial office,Other,Other,Stack the cups,videos/5ed85189/2023-09-02/Sat_Sep__2_09:45:59_2023/24400334.mp4
+635,beccf0c9,2023-03-02 16:02:41,23404442,Office,Other,Move,Move the bowl to the left,videos/beccf0c9/2023-03-02/Thu_Mar__2_16_02_41_2023/23404442.mp4
+636,bc15b34b,2023-10-05 09:44:31,24259877,Industrial office,Object,Pick,Pick the blue object and move it to the bottom on the desk,videos/bc15b34b/2023-10-05/Thu_Oct__5_09:44:31_2023/24259877.mp4
+637,beccf0c9,2023-07-11 22:25:22,23404442,Kitchen,Other,Other,Use the close to wipe the plate,videos/beccf0c9/2023-07-11/Tue_Jul_11_22:25:22_2023/23404442.mp4
+638,bc15b34b,2023-11-17 10:49:12,20521388,Industrial office,Other,Close,Close the left door of the cabinet,videos/bc15b34b/2023-11-17/Fri_Nov_17_10:49:12_2023/20521388.mp4
+639,beccf0c9,2023-03-09 18:18:52,23404442,Office,Marker,Take,Take the marker from the cup and put it on the table,videos/beccf0c9/2023-03-09/Thu_Mar__9_18_18_52_2023/23404442.mp4
+640,20d7e5d4,2023-05-29 23:37:36,20655732,Industrial office,Cup,Put,Put the cup in the bowl,videos/20d7e5d4/2023-05-29/Mon_May_29_23:37:36_2023/20655732.mp4
+641,e872bbe4,2023-10-09 15:06:59,28221883,Bedroom,Other,Put,Put the shirts on the bed into the basket,videos/e872bbe4/2023-10-09/Mon_Oct__9_15:06:59_2023/28221883.mp4
+642,beccf0c9,2023-04-25 11:59:29,29838012,Industrial office,Marker,Put,Put the marker in the mug cup,videos/beccf0c9/2023-04-25/Tue_Apr_25_11:59:29_2023/29838012.mp4
+643,beccf0c9,2023-05-01 16:13:17,23404442,Industrial office,Marker,Remove,Remove the marker from the mug cup and place it on the table,videos/beccf0c9/2023-05-01/Mon_May__1_16:13:17_2023/23404442.mp4
+644,beccf0c9,2023-07-11 23:19:44,23404442,Office,Other,Close,Close the rice cooker,videos/beccf0c9/2023-07-11/Tue_Jul_11_23:19:44_2023/23404442.mp4
+645,e872bbe4,2023-04-20 23:34:06,21582473,Industrial office,Marker,Put,Put the marker in the cup,videos/e872bbe4/2023-04-20/Thu_Apr_20_23:34:06_2023/21582473.mp4
+646,20d7e5d4,2023-05-29 23:01:35,20655732,Industrial office,Other,Other,Press the top of the coffee maker machine,videos/20d7e5d4/2023-05-29/Mon_May_29_23:01:35_2023/20655732.mp4
+647,5ed85189,2023-11-26 17:07:38,22008760,Industrial office,Cloth,Other,Fold the yellow towel from right to left,videos/5ed85189/2023-11-26/Sun_Nov_26_17:07:38_2023/22008760.mp4
+648,20d7e5d4,2023-05-15 02:20:52,20655732,Industrial office,Mug,Move,Move the white mug from right to left.,videos/20d7e5d4/2023-05-15/Mon_May_15_02:20:52_2023/20655732.mp4
+649,5030472d,2023-06-01 18:34:08,23897859,Industrial office,Bottle,Other,Get the sauce bottle that's furthest from the orange cup and put it on the right side of it,videos/5030472d/2023-06-01/Thu_Jun__1_18:34:08_2023/23897859.mp4
+650,f147f077,2023-06-07 11:53:05,20540549,Kitchen,Lid,Take,Take the silver lid from the table and put it on the silver pot,videos/f147f077/2023-06-07/Wed_Jun__7_11:53:05_2023/20540549.mp4
+651,beccf0c9,2023-03-08 13:26:38,23404442,Office,Other,Move,Move the bowl to the right,videos/beccf0c9/2023-03-08/Wed_Mar__8_13_26_38_2023/23404442.mp4
+652,20d7e5d4,2023-05-15 02:14:18,20655732,Industrial office,Cup,Move,Move the mug cup forward,videos/20d7e5d4/2023-05-15/Mon_May_15_02:14:18_2023/20655732.mp4
+653,beccf0c9,2023-05-01 14:56:34,29838012,Industrial office,Mug,Move,Move the white mug to the left side of the table,videos/beccf0c9/2023-05-01/Mon_May__1_14:56:34_2023/29838012.mp4
+654,e872bbe4,2023-08-22 21:19:15,25916956,Living room,Other,Move,Move the tote bag,videos/e872bbe4/2023-08-22/Tue_Aug_22_21:19:15_2023/25916956.mp4
+655,5ed85189,2023-10-15 18:29:33,22008760,Industrial office,Other,Put,Put the multi USB charging cable in the gray box,videos/5ed85189/2023-10-15/Sun_Oct_15_18:29:33_2023/22008760.mp4
+656,5ed85189,2023-08-18 11:49:51,24400334,Industrial office,Other,Put,Put the yellow cube inside the blue cup,videos/5ed85189/2023-08-18/Fri_Aug_18_11:49:51_2023/24400334.mp4
+657,5030472d,2023-05-22 17:21:31,23897859,Industrial office,Other,Other,Lift up the lid of the coffee machine,videos/5030472d/2023-05-22/Mon_May_22_17:21:31_2023/23897859.mp4
+658,beccf0c9,2023-05-25 13:49:00,23404442,Kitchen,Other,Open,"Open the right door of the upper cabinet on the far right, move the black box to the right side of the countertop",videos/beccf0c9/2023-05-25/Thu_May_25_13:49:00_2023/23404442.mp4
+659,5ed85189,2023-07-26 18:13:41,24400334,Industrial office,Other,Other,Straighten the white string on the black object,videos/5ed85189/2023-07-26/Wed_Jul_26_18:13:41_2023/24400334.mp4
+660,bc15b34b,2023-10-03 10:16:29,24259877,Industrial office,Other,Pick,Pick up the silver bowl and move it to the right.,videos/bc15b34b/2023-10-03/Tue_Oct__3_10:16:29_2023/24259877.mp4
+661,beccf0c9,2023-05-04 13:34:49,29838012,Industrial office,Object,Put,Put the green object into the grey bowl,videos/beccf0c9/2023-05-04/Thu_May__4_13:34:49_2023/29838012.mp4
+662,20d7e5d4,2023-06-20 00:04:40,20655732,Industrial office,Bottle,Put,Put one bottle in the storage box,videos/20d7e5d4/2023-06-19/Tue_Jun_20_00:04:40_2023/20655732.mp4
+663,5ed85189,2023-11-09 17:28:06,22008760,Industrial office,Other,Pick,Pick up the blue token from the table and put it on the holder.,videos/5ed85189/2023-11-09/Thu_Nov__9_17:28:06_2023/22008760.mp4
+664,20d7e5d4,2023-06-27 00:52:39,20655732,Industrial office,Other,Take,Take two bottles from the tray and place them on the left side of the table,videos/20d7e5d4/2023-06-27/Tue_Jun_27_00:52:39_2023/20655732.mp4
+665,5ed85189,2023-08-12 16:10:55,24400334,Industrial office,Other,Other,Pull the cable out of the plastic bag,videos/5ed85189/2023-08-12/Sat_Aug_12_16:10:55_2023/24400334.mp4
+666,f147f077,2023-08-15 13:09:51,23960472,Kitchen,Other,Turn,Turn on the toaster,videos/f147f077/2023-08-15/Tue_Aug_15_13:09:51_2023/23960472.mp4
+667,f147f077,2023-06-21 16:02:58,20540549,Industrial office,Cloth,Put,Put the white cloth on the table,videos/f147f077/2023-06-21/Wed_Jun_21_16:02:58_2023/20540549.mp4
+668,e872bbe4,2023-09-22 18:35:36,28221883,Kitchen,Other,Remove,Remove one white plate from the countertop and place it on the left side of the dishwasher rack,videos/e872bbe4/2023-09-22/Fri_Sep_22_18:35:36_2023/28221883.mp4
+669,5030472d,2023-07-28 10:29:58,23897859,Office,Other,Other,Press the escape key on the keyboard,videos/5030472d/2023-07-28/Fri_Jul_28_10:29:58_2023/23897859.mp4
+670,beccf0c9,2023-07-14 16:10:23,29838012,Office,Other,Close,Close the laptop,videos/beccf0c9/2023-07-14/Fri_Jul_14_16:10:23_2023/29838012.mp4
+671,bc15b34b,2023-07-14 14:27:31,20521388,Industrial office,Drawer,Close,Close the drawer,videos/bc15b34b/2023-07-14/Fri_Jul_14_14:27:31_2023/20521388.mp4
+672,5030472d,2023-08-19 11:35:55,23897859,Dining room,Other,Open,Open the coffee machine chamber,videos/5030472d/2023-08-19/Sat_Aug_19_11:35:55_2023/23897859.mp4
+673,20d7e5d4,2023-06-20 03:44:51,20103212,Industrial office,Other,Turn,Turn off the switch of the fourth position from the left,videos/20d7e5d4/2023-06-20/Tue_Jun_20_03:44:51_2023/20103212.mp4
+674,5ed85189,2023-12-02 13:40:31,24400334,Industrial office,Other,Put,Put the rubber band on the jar.,videos/5ed85189/2023-12-02/Sat_Dec__2_13:40:31_2023/24400334.mp4
+675,beccf0c9,2023-05-04 15:00:48,29838012,Industrial office,Marker,Put,Put the pen in the bowl,videos/beccf0c9/2023-05-04/Thu_May__4_15:00:48_2023/29838012.mp4
+676,e872bbe4,2023-09-22 19:38:43,28221883,Kitchen,Other,Open,Open the landfill bin,videos/e872bbe4/2023-09-22/Fri_Sep_22_19:38:43_2023/28221883.mp4
+677,20d7e5d4,2023-06-20 00:47:00,20655732,Industrial office,Bottle,Take,Take the bottle from the clear bowl and put it on the table,videos/20d7e5d4/2023-06-20/Tue_Jun_20_00:47:00_2023/20655732.mp4
+678,beccf0c9,2023-07-20 12:06:52,29838012,Bathroom,Other,Move,"Move the trousers to the left, remove the striped shirt from underneath the trousers and pull it to the right",videos/beccf0c9/2023-07-20/Thu_Jul_20_12:06:52_2023/29838012.mp4
+679,beccf0c9,2023-04-17 16:13:35,29838012,Industrial office,Marker,Put,Put the black marker on the table,videos/beccf0c9/2023-04-17/Mon_Apr_17_16:13:35_2023/29838012.mp4
+680,beccf0c9,2023-03-06 16:06:23,23404442,Office,Marker,Put,Put the marker in the mug,videos/beccf0c9/2023-03-06/Mon_Mar__6_16_06_23_2023/23404442.mp4
+681,5030472d,2023-07-17 21:53:37,23897859,Bedroom,Drawer,Open,Open the top most drawer on the right,videos/5030472d/2023-07-17/Mon_Jul_17_21:53:37_2023/23897859.mp4
+682,5030472d,2023-07-18 10:41:26,27904255,Office,Other,Move,Move the black chair to the left,videos/5030472d/2023-07-18/Tue_Jul_18_10:41:26_2023/27904255.mp4
+683,f147f077,2023-06-27 15:18:04,20540549,Kitchen,Other,Pick,Pick up the clear jug and move it to the left side of the table,videos/f147f077/2023-06-27/Tue_Jun_27_15:18:04_2023/20540549.mp4
+684,20d7e5d4,2023-05-09 04:31:58,20103212,Industrial office,Cup,Move,Move the cup to the right,videos/20d7e5d4/2023-05-09/Tue_May__9_04:31:58_2023/20103212.mp4
+685,5ed85189,2023-12-02 13:32:48,24400334,Industrial office,Other,Put,Put the rubber band around the cup,videos/5ed85189/2023-12-02/Sat_Dec__2_13:32:48_2023/24400334.mp4
+686,20d7e5d4,2023-05-15 23:28:28,20103212,Industrial office,Marker,Put,Put the marker in the mug,videos/20d7e5d4/2023-05-15/Mon_May_15_23:28:28_2023/20103212.mp4
+687,764db432,2023-05-28 17:53:45,22246076,Industrial office,Other,Open,Open the bottom drawer of the cabinet on the right,videos/764db432/2023-05-28/Sun_May_28_17:53:45_2023/22246076.mp4
+688,e872bbe4,2023-07-01 19:58:48,21582473,Office,Other,Other,"Pull out the topmost basket, pick up the black clothing from the top of the book shelf and put it inside the basket, ...",videos/e872bbe4/2023-07-01/Sat_Jul__1_19:58:48_2023/21582473.mp4
+689,5ed85189,2023-11-18 01:29:23,22008760,Industrial office,Other,Remove,Remove all the objects from the white plastic bag and put them on the table,videos/5ed85189/2023-11-18/Sat_Nov_18_01:29:23_2023/22008760.mp4
+690,beccf0c9,2023-11-01 11:41:32,29838012,Industrial office,Lid,Pick,Pick up the orange lid and close the bottle,videos/beccf0c9/2023-11-01/Wed_Nov__1_11:41:32_2023/29838012.mp4
+691,e872bbe4,2023-09-22 19:29:02,27432424,Kitchen,Other,Open,Open the tap,videos/e872bbe4/2023-09-22/Fri_Sep_22_19:29:02_2023/27432424.mp4
+692,e872bbe4,2023-08-24 22:19:11,25916956,Bedroom,Other,Other,Arrange the clothes together,videos/e872bbe4/2023-08-24/Thu_Aug_24_22:19:11_2023/25916956.mp4
+693,5ed85189,2023-07-21 15:21:17,22008760,Industrial office,Object,Put,Put the golden object in the blue cup,videos/5ed85189/2023-07-21/Fri_Jul_21_15:21:17_2023/22008760.mp4
+694,beccf0c9,2023-05-02 11:00:03,29838012,Industrial office,Marker,Put,Put the marker in the mug,videos/beccf0c9/2023-05-02/Tue_May__2_11:00:03_2023/29838012.mp4
+695,e872bbe4,2023-09-22 17:29:02,27432424,Kitchen,Other,Put,Put the plate in the dishwasher on the counter,videos/e872bbe4/2023-09-22/Fri_Sep_22_17:29:02_2023/27432424.mp4
+696,5ed85189,2023-07-14 16:55:45,24400334,Industrial office,Other,Put,Put the orange rubber duck into the pot,videos/5ed85189/2023-07-14/Fri_Jul_14_16:55:45_2023/24400334.mp4
+697,5ed85189,2023-11-17 22:46:01,24400334,Industrial office,Other,Remove,Remove the objects in the plastic and put them on the table,videos/5ed85189/2023-11-17/Fri_Nov_17_22:46:01_2023/24400334.mp4
+698,beccf0c9,2023-03-08 16:53:12,29838012,Office,Marker,Put,Put the marker in the glass cup,videos/beccf0c9/2023-03-08/Wed_Mar__8_16_53_12_2023/29838012.mp4
+699,20d7e5d4,2023-05-30 00:51:57,20655732,Industrial office,Other,Place,Place the black measuring tape on the center of the table,videos/20d7e5d4/2023-05-30/Tue_May_30_00:51:57_2023/20655732.mp4
+700,764db432,2023-05-28 17:57:35,22246076,Industrial office,Other,Open,Open the bottom drawer of the file cabinet  to the right,videos/764db432/2023-05-28/Sun_May_28_17:57:35_2023/22246076.mp4
+701,20d7e5d4,2023-05-20 15:25:34,20655732,Industrial office,Marker,Pick,Pick up the marker  from the cup and put it on the table,videos/20d7e5d4/2023-05-20/Sat_May_20_15:25:34_2023/20655732.mp4
+702,20d7e5d4,2023-06-03 22:56:37,20655732,Industrial office,Other,Put,Unhang the pink coat hanger and put it on the table,videos/20d7e5d4/2023-06-03/Sat_Jun__3_22:56:37_2023/20655732.mp4
+703,36906660,2023-04-29 18:47:08,25455306,Industrial office,Object,Pick,Pick the yellow object and place it in the blue cup,videos/36906660/2023-04-29/Sat_Apr_29_18:47:08_2023/25455306.mp4
+704,764db432,2023-04-20 14:23:24,26638268,Kitchen,Marker,Pick,Pick the marker and put it in the bowl,videos/764db432/2023-04-20/Thu_Apr_20_14:23:24_2023/26638268.mp4
+705,36906660,2023-04-29 17:44:28,23748752,Industrial office,Marker,Take,Take the pen out of the mug and put it on the table,videos/36906660/2023-04-29/Sat_Apr_29_17:44:28_2023/23748752.mp4
+706,e872bbe4,2023-10-22 10:49:28,28221883,Kitchen,Other,Remove,"Remove the brown box and three bottles out of the white box, one at a time",videos/e872bbe4/2023-10-22/Sun_Oct_22_10:49:28_2023/28221883.mp4
+707,bc15b34b,2023-07-28 18:02:42,24259877,Industrial office,Cloth,Other,Use the towel to wipe the table,videos/bc15b34b/2023-07-28/Fri_Jul_28_18:02:42_2023/24259877.mp4
+708,bc15b34b,2023-07-14 17:42:55,20521388,Industrial office,Cloth,Move,"Move the green cloth to the right, then pick the stuffed animal in the drawer and put it on the table, the move the g...",videos/bc15b34b/2023-07-14/Fri_Jul_14_17:42:55_2023/20521388.mp4
+709,20d7e5d4,2023-06-25 18:51:56,20103212,Industrial office,Cloth,Put,Put the cloth on the purple mat,videos/20d7e5d4/2023-06-25/Sun_Jun_25_18:51:56_2023/20103212.mp4
+710,beccf0c9,2023-04-25 11:39:57,23404442,Industrial office,Marker,Put,Put the pen in the cup[,videos/beccf0c9/2023-04-25/Tue_Apr_25_11:39:57_2023/23404442.mp4
+711,f147f077,2023-06-21 16:01:31,20540549,Industrial office,Cloth,Other,Hang the cloth on the black stand,videos/f147f077/2023-06-21/Wed_Jun_21_16:01:31_2023/20540549.mp4
+712,e872bbe4,2023-08-21 21:53:42,27432424,Living room,Lid,Pick,Pick up the lid from the table and close the pot,videos/e872bbe4/2023-08-21/Mon_Aug_21_21:53:42_2023/27432424.mp4
+713,beccf0c9,2023-04-21 10:51:44,23404442,Industrial office,Cup,Move,Move the mug cup from the left to the right,videos/beccf0c9/2023-04-21/Fri_Apr_21_10:51:44_2023/23404442.mp4
+714,f147f077,2023-05-17 16:17:42,23960472,Kitchen,Other,Place,Place the spoon inside the white mug,videos/f147f077/2023-05-17/Wed_May_17_16:17:42_2023/23960472.mp4
+715,36906660,2023-07-10 21:32:12,25455306,Kitchen,Cup,Pick,Pick up the green cup and pour the contents onto the plate,videos/36906660/2023-07-10/Mon_Jul_10_21:32:12_2023/25455306.mp4
+716,bc15b34b,2023-10-14 11:49:43,20521388,Industrial office,Other,Put,Put the purple plush toy in the sink,videos/bc15b34b/2023-10-14/Sat_Oct_14_11:49:43_2023/20521388.mp4
+717,f147f077,2023-06-01 19:15:55,20540549,Dining room,Cup,Move,Move the cup,videos/f147f077/2023-06-01/Thu_Jun__1_19:15:55_2023/20540549.mp4
+718,20d7e5d4,2023-06-04 17:37:03,20655732,Industrial office,Other,Other,Switch on the electric kettle then switch it off,videos/20d7e5d4/2023-06-04/Sun_Jun__4_17:37:03_2023/20655732.mp4
+719,5ed85189,2023-09-02 15:08:57,22008760,Industrial office,Other,Pick,Pick the fruits in the bowls and put them on the table,videos/5ed85189/2023-09-02/Sat_Sep__2_15:08:57_2023/22008760.mp4
+720,bc15b34b,2023-09-29 20:02:07,24259877,Industrial office,Other,Move,Move the can closer to you,videos/bc15b34b/2023-09-29/Fri_Sep_29_20:02:07_2023/24259877.mp4
+721,f147f077,2023-06-08 15:09:58,20540549,Kitchen,Marker,Take,Take the pen from the table and put in the white cup,videos/f147f077/2023-06-08/Thu_Jun__8_15:09:58_2023/20540549.mp4
+722,5030472d,2023-09-02 20:13:49,27904255,Dining room,Other,Other,Wrap up the charger neatly into a circle,videos/5030472d/2023-09-02/Sat_Sep__2_20:13:49_2023/27904255.mp4
+723,36906660,2023-06-29 18:33:19,25455306,Industrial office,Other,Other,Slide the curtain to the left,videos/36906660/2023-06-29/Thu_Jun_29_18:33:19_2023/25455306.mp4
+724,f147f077,2023-07-13 13:44:06,23960472,Office,Marker,Put,Put the pen inside the cup,videos/f147f077/2023-07-13/Thu_Jul_13_13:44:06_2023/23960472.mp4
+725,5030472d,2023-08-27 22:22:00,23897859,Living room,Other,Other,Press down on the white lid and remove the lid from the clear food container,videos/5030472d/2023-08-27/Sun_Aug_27_22:22:00_2023/23897859.mp4
+726,5030472d,2023-05-11 17:37:21,23897859,Industrial office,Marker,Pick,Pick up the marker and put it in the cup,videos/5030472d/2023-05-11/Thu_May_11_17:37:21_2023/23897859.mp4
+727,e872bbe4,2023-09-22 16:27:40,28221883,Kitchen,Other,Pick,Pick up the white plate from the dishwasher and put it on the countertop.,videos/e872bbe4/2023-09-22/Fri_Sep_22_16:27:40_2023/28221883.mp4
+728,f147f077,2023-07-15 14:13:39,23960472,Dining room,Other,Other,Cover the pot,videos/f147f077/2023-07-15/Sat_Jul_15_14:13:39_2023/23960472.mp4
+729,36906660,2023-06-29 19:27:47,27085680,Industrial office,Other,Other,Draw the curtain closed,videos/36906660/2023-06-29/Thu_Jun_29_19:27:47_2023/27085680.mp4
+730,beccf0c9,2023-04-17 15:55:32,29838012,Industrial office,Marker,Put,Put the blue marker in the glass cup on the table,videos/beccf0c9/2023-04-17/Mon_Apr_17_15:55:32_2023/29838012.mp4
+731,36906660,2023-08-23 21:21:22,27085680,Industrial office,Other,Other,Transfer the balls from the bowl to the plate,videos/36906660/2023-08-23/Wed_Aug_23_21:21:22_2023/27085680.mp4
+732,5030472d,2023-05-17 17:33:43,23897859,Kitchen,Other,Close,Close the top cupboard door,videos/5030472d/2023-05-17/Wed_May_17_17:33:43_2023/23897859.mp4
+733,e872bbe4,2023-04-30 18:33:04,21582473,Industrial office,Other,Open,Open the right cabinet door,videos/e872bbe4/2023-04-30/Sun_Apr_30_18:33:04_2023/21582473.mp4
+734,f147f077,2023-06-09 12:51:15,20540549,Kitchen,Lid,Remove,Remove the lid from the pot,videos/f147f077/2023-06-09/Fri_Jun__9_12:51:15_2023/20540549.mp4
+735,beccf0c9,2023-05-12 11:11:16,29838012,Industrial office,Other,Put,Put the small thing on the table in the bowl,videos/beccf0c9/2023-05-12/Fri_May_12_11:11:16_2023/29838012.mp4
+736,beccf0c9,2023-04-27 14:18:45,23404442,Industrial office,Marker,Put,Put the pen in the cup,videos/beccf0c9/2023-04-27/Thu_Apr_27_14:18:45_2023/23404442.mp4
+737,beccf0c9,2023-06-08 15:06:32,23404442,Industrial office,Other,Put,Put a fork in the utensil holder,videos/beccf0c9/2023-06-08/Thu_Jun__8_15:06:32_2023/23404442.mp4
+738,5ed85189,2023-08-12 16:34:54,24400334,Industrial office,Other,Remove,Remove the cables from the plastic bag and put them on the table,videos/5ed85189/2023-08-12/Sat_Aug_12_16:34:54_2023/24400334.mp4
+739,bc15b34b,2023-06-22 16:56:12,20521388,Industrial office,Block,Take,Take off one wooden block from the top,videos/bc15b34b/2023-06-22/Thu_Jun_22_16:56:12_2023/20521388.mp4
+740,5030472d,2023-06-16 11:27:17,23897859,Kitchen,Other,Close,Close the stove cabinet,videos/5030472d/2023-06-16/Fri_Jun_16_11:27:17_2023/23897859.mp4
+741,20d7e5d4,2023-05-20 16:45:00,20655732,Industrial office,Other,Pick,Pick up the glue-stick and put it in the yellow mug.,videos/20d7e5d4/2023-05-20/Sat_May_20_16:45:00_2023/20655732.mp4
+742,beccf0c9,2023-04-27 15:37:45,29838012,Industrial office,Marker,Take,Take the marker out of the cup and put it on the table,videos/beccf0c9/2023-04-27/Thu_Apr_27_15:37:45_2023/29838012.mp4
+743,36906660,2023-06-16 18:06:55,27085680,Industrial office,Other,Move,Move the jersey further back on the back of the chair,videos/36906660/2023-06-16/Fri_Jun_16_18:06:55_2023/27085680.mp4
+744,5030472d,2023-07-29 19:48:45,27904255,Bathroom,Other,Open,Open the tap,videos/5030472d/2023-07-29/Sat_Jul_29_19:48:45_2023/27904255.mp4
+745,5ed85189,2023-09-04 18:36:48,24400334,Industrial office,Other,Put,Put the screwdriver in the drawer then close the drawer,videos/5ed85189/2023-09-04/Mon_Sep__4_18:36:48_2023/24400334.mp4
+746,beccf0c9,2023-03-07 17:55:50,29838012,Office,Marker,Pick,Pick up the marker and put it in the cup,videos/beccf0c9/2023-03-07/Tue_Mar__7_17_55_50_2023/29838012.mp4
+747,5030472d,2023-08-31 23:43:55,27904255,Office,Other,Move,Move the bowl to the right then move the box forward towards the right,videos/5030472d/2023-08-31/Thu_Aug_31_23:43:55_2023/27904255.mp4
+748,e872bbe4,2023-11-24 19:41:22,27432424,Kitchen,Other,Move,Move the umbrella farther from you,videos/e872bbe4/2023-11-24/Fri_Nov_24_19:41:22_2023/27432424.mp4
+749,5030472d,2023-05-30 17:22:22,23897859,Kitchen,Other,Place,Place the brown paper on the left inside the left trash chute,videos/5030472d/2023-05-30/Tue_May_30_17:22:22_2023/23897859.mp4
+750,e872bbe4,2023-10-11 02:55:02,27432424,Kitchen,Other,Place,Place two empty water bottles inside the white storage box,videos/e872bbe4/2023-10-11/Wed_Oct_11_02:55:02_2023/27432424.mp4
+751,764db432,2023-05-19 10:39:59,26638268,Industrial office,Block,Put,Put the orange block on the green block,videos/764db432/2023-05-19/Fri_May_19_10:39:59_2023/26638268.mp4
+752,5030472d,2023-08-19 10:46:01,27904255,Dining room,Other,Open,Open the top compartment of the coffee maker.,videos/5030472d/2023-08-19/Sat_Aug_19_10:46:01_2023/27904255.mp4
+753,20d7e5d4,2023-05-18 20:59:54,20655732,Industrial office,Marker,Put,Put the marker in the mug cup,videos/20d7e5d4/2023-05-18/Thu_May_18_20:59:54_2023/20655732.mp4
+754,36906660,2023-04-29 21:43:33,23748752,Kitchen,Marker,Remove,Remove the pen from the mug cup and place it on the table,videos/36906660/2023-04-29/Sat_Apr_29_21:43:33_2023/23748752.mp4
+755,e872bbe4,2023-09-22 17:43:26,28221883,Kitchen,Other,Move,Move the jar to the left side of the dishwasher rack,videos/e872bbe4/2023-09-22/Fri_Sep_22_17:43:26_2023/28221883.mp4
+756,beccf0c9,2023-03-01 15:37:08,29838012,Office,Marker,Take,Take the marker from the bowl and put it on the table,videos/beccf0c9/2023-03-01/Wed_Mar__1_15_37_08_2023/29838012.mp4
+757,20d7e5d4,2023-06-04 15:24:22,20655732,Industrial office,Other,Remove,Remove the wipe and put it on the table,videos/20d7e5d4/2023-06-04/Sun_Jun__4_15:24:22_2023/20655732.mp4
+758,beccf0c9,2023-03-09 18:51:04,29838012,Office,Mug,Move,Move the white mug to the left,videos/beccf0c9/2023-03-09/Thu_Mar__9_18_51_04_2023/29838012.mp4
+759,beccf0c9,2023-04-18 12:20:32,23404442,Industrial office,Marker,Put,Put the marker in the mug on the table,videos/beccf0c9/2023-04-18/Tue_Apr_18_12:20:32_2023/23404442.mp4
+760,beccf0c9,2023-04-24 16:07:54,23404442,Industrial office,Marker,Put,Put the marker in the white cup,videos/beccf0c9/2023-04-24/Mon_Apr_24_16:07:54_2023/23404442.mp4
+761,f147f077,2023-07-20 13:26:23,20540549,Industrial office,Other,Other,Switch off the toaster,videos/f147f077/2023-07-20/Thu_Jul_20_13:26:23_2023/20540549.mp4
+762,e872bbe4,2023-08-21 21:06:16,25916956,Living room,Other,Other,Pour some contents out of the left cup into the right cup,videos/e872bbe4/2023-08-21/Mon_Aug_21_21:06:16_2023/25916956.mp4
+763,beccf0c9,2023-07-05 16:08:49,23404442,Kitchen,Other,Open,"Open the left and right cabinet doors, then close the right and left cabinet doors",videos/beccf0c9/2023-07-05/Wed_Jul__5_16:08:49_2023/23404442.mp4
+764,764db432,2023-05-28 18:37:09,22246076,Industrial office,Other,Close,Close the bottom drawer of the file cabinet on  the right side,videos/764db432/2023-05-28/Sun_May_28_18:37:09_2023/22246076.mp4
+765,e872bbe4,2023-06-30 19:19:56,28221883,Kitchen,Other,Close,Close the open upper cabinet door,videos/e872bbe4/2023-06-30/Fri_Jun_30_19:19:56_2023/28221883.mp4
+766,5030472d,2023-08-17 22:05:59,23897859,Kitchen,Cloth,Other,Fold the towel in half from left to right,videos/5030472d/2023-08-17/Thu_Aug_17_22:05:59_2023/23897859.mp4
+767,36906660,2023-07-10 20:40:14,27085680,Kitchen,Other,Other,Press the button on the top right side of the breakfast station to open the coffeemaker chamber,videos/36906660/2023-07-10/Mon_Jul_10_20:40:14_2023/27085680.mp4
+768,20d7e5d4,2023-05-19 21:33:30,20103212,Industrial office,Object,Remove,Remove the object from the book and place it on the table,videos/20d7e5d4/2023-05-19/Fri_May_19_21:33:30_2023/20103212.mp4
+769,20d7e5d4,2023-06-19 23:11:44,20655732,Industrial office,Bottle,Remove,Remove one bottle from the container and place it on the right side of the tray,videos/20d7e5d4/2023-06-19/Mon_Jun_19_23:11:44_2023/20655732.mp4
+770,20d7e5d4,2023-05-16 21:52:20,20655732,Industrial office,Marker,Put,Put the marker in the mug and then remove it and put it back on the table,videos/20d7e5d4/2023-05-16/Tue_May_16_21:52:20_2023/20655732.mp4
+771,5030472d,2023-07-20 14:49:51,23897859,Office,Other,Put,Put the yellow ball in the black tray,videos/5030472d/2023-07-20/Thu_Jul_20_14:49:51_2023/23897859.mp4
+772,bc15b34b,2023-10-20 18:07:17,20521388,Industrial office,Object,Pick,Pick up the orange object and put it in the pot,videos/bc15b34b/2023-10-20/Fri_Oct_20_18:07:17_2023/20521388.mp4
+773,20d7e5d4,2023-06-20 04:10:58,20103212,Industrial office,Other,Turn,Turn off the third switch from the left,videos/20d7e5d4/2023-06-20/Tue_Jun_20_04:10:58_2023/20103212.mp4
+774,bc15b34b,2023-05-28 15:05:15,24259877,Industrial office,Other,Put,Put the grape toy inside the pot in the sink,videos/bc15b34b/2023-05-28/Sun_May_28_15:05:15_2023/24259877.mp4
+775,e872bbe4,2023-09-22 20:00:26,27432424,Kitchen,Other,Close,Close the trash can.,videos/e872bbe4/2023-09-22/Fri_Sep_22_20:00:26_2023/27432424.mp4
+776,5030472d,2023-06-15 11:34:06,23897859,Kitchen,Other,Place,Place the wooden spatula on the plate,videos/5030472d/2023-06-15/Thu_Jun_15_11:34:06_2023/23897859.mp4
+777,bc15b34b,2023-10-12 12:05:57,24259877,Industrial office,Other,Move,"Move the eggplant to the left, move the milk carton backwards",videos/bc15b34b/2023-10-12/Thu_Oct_12_12:05:57_2023/24259877.mp4
+778,4b1df5eb,2023-08-31 14:00:49,35215462,Industrial office,Block,Remove,Remove the green block from the bowl and put it on the table,videos/4b1df5eb/2023-08-31/Thu_Aug_31_14:00:49_2023/35215462.mp4
+779,5ed85189,2023-12-02 17:47:23,24400334,Industrial office,Other,Put,Put the rubber band on the brown cup,videos/5ed85189/2023-12-02/Sat_Dec__2_17:47:23_2023/24400334.mp4
+780,beccf0c9,2023-05-15 15:46:15,29838012,Kitchen,Other,Open,Open the bottom left cabinet door,videos/beccf0c9/2023-05-15/Mon_May_15_15:46:15_2023/29838012.mp4
+781,5030472d,2023-05-07 16:13:00,27904255,Kitchen,Marker,Take,Take the pen out of the mug and put it on the table,videos/5030472d/2023-05-07/Sun_May__7_16:13:00_2023/27904255.mp4
+782,20d7e5d4,2023-06-03 01:13:26,20103212,Industrial office,Other,Open,Open and close the lid on the top of the flask,videos/20d7e5d4/2023-06-03/Sat_Jun__3_01:13:26_2023/20103212.mp4
+783,f147f077,2023-07-25 13:23:49,23960472,Kitchen,Cloth,Pick,"Pick up the white and blue towel, set the towel down and fold it three times over",videos/f147f077/2023-07-25/Tue_Jul_25_13:23:49_2023/23960472.mp4
+784,f147f077,2023-05-17 16:22:17,23960472,Kitchen,Mug,Move,Move the white mug closer to the spoon,videos/f147f077/2023-05-17/Wed_May_17_16:22:17_2023/23960472.mp4
+785,beccf0c9,2023-03-08 17:42:53,29838012,Office,Marker,Remove,Remove the pen from the mug and put it on the counter,videos/beccf0c9/2023-03-08/Wed_Mar__8_17_42_53_2023/29838012.mp4
+786,5030472d,2023-06-11 15:52:37,27904255,Kitchen,Other,Remove,Remove the black lunchbox from the dish rack and place it in the sink,videos/5030472d/2023-06-11/Sun_Jun_11_15:52:37_2023/27904255.mp4
+787,20d7e5d4,2023-06-03 23:01:40,20655732,Industrial office,Other,Remove,Remove the plastic hanger from the metallic object and put it on the table,videos/20d7e5d4/2023-06-03/Sat_Jun__3_23:01:40_2023/20655732.mp4
+788,20d7e5d4,2023-05-16 14:29:09,20103212,Industrial office,Object,Take,Take the object from the tray and place it in the clear bowl,videos/20d7e5d4/2023-05-16/Tue_May_16_14:29:09_2023/20103212.mp4
+789,e872bbe4,2023-08-21 20:32:22,25916956,Living room,Other,Open,Open the book,videos/e872bbe4/2023-08-21/Mon_Aug_21_20:32:22_2023/25916956.mp4
+790,beccf0c9,2023-05-02 11:21:18,23404442,Industrial office,Other,Move,"Move the white bowl to the right, then put the green marker in the bowl",videos/beccf0c9/2023-05-02/Tue_May__2_11:21:18_2023/23404442.mp4
+791,36906660,2023-04-29 20:39:09,23748752,Industrial office,Drawer,Close,Close the drawer,videos/36906660/2023-04-29/Sat_Apr_29_20:39:09_2023/23748752.mp4
+792,e872bbe4,2023-05-13 09:42:10,28221883,Industrial office,Drawer,Other,Slide the drawer to close,videos/e872bbe4/2023-05-13/Sat_May_13_09:42:10_2023/28221883.mp4
+793,20d7e5d4,2023-05-31 13:17:35,20103212,Industrial office,Other,Other,Unravel the charger,videos/20d7e5d4/2023-05-31/Wed_May_31_13:17:35_2023/20103212.mp4
+794,bc15b34b,2023-10-02 11:01:46,20521388,Industrial office,Other,Move,Move the pink plush toy,videos/bc15b34b/2023-10-02/Mon_Oct__2_11:01:46_2023/20521388.mp4
+795,bc15b34b,2023-06-08 12:58:06,20521388,Kitchen,Block,Remove,Remove the grey block from the sink and put it on the right side,videos/bc15b34b/2023-06-08/Thu_Jun__8_12:58:06_2023/20521388.mp4
+796,5030472d,2023-08-17 21:45:33,27904255,Kitchen,Cloth,Other,Fold the towel once from right to left,videos/5030472d/2023-08-17/Thu_Aug_17_21:45:33_2023/27904255.mp4
+797,bc15b34b,2023-06-15 12:01:49,20521388,Industrial office,Block,Remove,Remove the small green block from the rectangular block,videos/bc15b34b/2023-06-15/Thu_Jun_15_12:01:49_2023/20521388.mp4
+798,764db432,2023-05-28 15:58:22,22246076,Industrial office,Other,Open,Open the bottom drawer of the right cabinet,videos/764db432/2023-05-28/Sun_May_28_15:58:22_2023/22246076.mp4
+799,e872bbe4,2023-06-30 21:44:03,28221883,Kitchen,Other,Put,Put the wooden spoon in the metal rack,videos/e872bbe4/2023-06-30/Fri_Jun_30_21:44:03_2023/28221883.mp4
+800,f147f077,2023-07-25 14:20:13,23960472,Kitchen,Other,Remove,Remove the tomato from the red bowl and put it on the table,videos/f147f077/2023-07-25/Tue_Jul_25_14:20:13_2023/23960472.mp4
+801,beccf0c9,2023-05-24 10:22:37,23404442,Kitchen,Other,Other,Sweep the candy to the left using the white and black brush,videos/beccf0c9/2023-05-24/Wed_May_24_10:22:37_2023/23404442.mp4
+802,36906660,2023-06-23 19:43:48,27085680,Kitchen,Other,Take,Take the watermelon toy out of the drawer and put it in the basket,videos/36906660/2023-06-23/Fri_Jun_23_19:43:48_2023/27085680.mp4
+803,beccf0c9,2023-05-12 10:44:01,23404442,Industrial office,Marker,Put,Put the pen in the cup,videos/beccf0c9/2023-05-12/Fri_May_12_10:44:01_2023/23404442.mp4
+804,764db432,2023-05-19 10:38:49,26638268,Industrial office,Block,Put,Put the orange block on the green block,videos/764db432/2023-05-19/Fri_May_19_10:38:49_2023/26638268.mp4
+805,5ed85189,2023-11-24 15:47:58,22008760,Industrial office,Other,Other,Spread the clothes and the objects across on the table,videos/5ed85189/2023-11-24/Fri_Nov_24_15:47:58_2023/22008760.mp4
+806,20d7e5d4,2023-05-30 00:29:11,20103212,Industrial office,Cloth,Remove,Remove the white cloth from the black stand and put it on the table,videos/20d7e5d4/2023-05-30/Tue_May_30_00:29:11_2023/20103212.mp4
+807,beccf0c9,2023-07-17 10:57:17,23404442,Laundry room,Other,Other,Press the bottom right button on the washing machine on the left,videos/beccf0c9/2023-07-17/Mon_Jul_17_10:57:17_2023/23404442.mp4
+808,e872bbe4,2023-04-21 20:44:49,28221883,Industrial office,Other,Put,Put the black sharpie on the table,videos/e872bbe4/2023-04-21/Fri_Apr_21_20:44:49_2023/28221883.mp4
+809,beccf0c9,2023-05-17 09:45:56,29838012,Kitchen,Drawer,Open,Open the bottom drawer on the right,videos/beccf0c9/2023-05-17/Wed_May_17_09:45:56_2023/29838012.mp4
+810,beccf0c9,2023-06-30 20:49:12,23404442,Living room,Cup,Move,Move the cup to the left,videos/beccf0c9/2023-06-30/Fri_Jun_30_20:49:12_2023/23404442.mp4
+811,5030472d,2023-07-20 15:57:37,27904255,Office,Other,Close,Close the top drawer of the cabinet.,videos/5030472d/2023-07-20/Thu_Jul_20_15:57:37_2023/27904255.mp4
+812,5030472d,2023-07-19 18:35:25,27904255,Bathroom,Bottle,Move,Move the green and white pump bottle to the left side of the counter,videos/5030472d/2023-07-19/Wed_Jul_19_18:35:25_2023/27904255.mp4
+813,beccf0c9,2023-05-11 13:52:00,29838012,Industrial office,Marker,Take,Take the yellow pen out of the green bowl and place it on the table,videos/beccf0c9/2023-05-11/Thu_May_11_13:52:00_2023/29838012.mp4
+814,5ed85189,2023-11-26 17:04:59,22008760,Industrial office,Cloth,Other,Fold the cloth,videos/5ed85189/2023-11-26/Sun_Nov_26_17:04:59_2023/22008760.mp4
+815,20d7e5d4,2023-05-20 16:41:55,20103212,Industrial office,Other,Put,Put the glue stick inside the mug cup,videos/20d7e5d4/2023-05-20/Sat_May_20_16:41:55_2023/20103212.mp4
+816,5030472d,2023-06-04 19:55:24,23897859,Industrial office,Other,Pick,Pick up the black object from the table and put it in the bin,videos/5030472d/2023-06-04/Sun_Jun__4_19:55:24_2023/23897859.mp4
+817,5030472d,2023-07-18 13:16:07,27904255,Office,Other,Move,Move the white garment on the left side of the sofa to the right,videos/5030472d/2023-07-18/Tue_Jul_18_13:16:07_2023/27904255.mp4
+818,20d7e5d4,2023-05-22 11:49:13,20655732,Industrial office,Marker,Take,Take out the red marker from the yellow mug and place it on the table,videos/20d7e5d4/2023-05-22/Mon_May_22_11:49:13_2023/20655732.mp4
+819,e872bbe4,2023-10-16 20:40:53,27432424,Kitchen,Other,Turn,Turn off the stove hood light,videos/e872bbe4/2023-10-16/Mon_Oct_16_20:40:53_2023/27432424.mp4
+820,e872bbe4,2023-08-21 21:17:46,25916956,Living room,Cloth,Other,Unfold the towel,videos/e872bbe4/2023-08-21/Mon_Aug_21_21:17:46_2023/25916956.mp4
+821,5030472d,2023-07-25 12:12:11,27904255,Kitchen,Other,Move,Move the black plastic to the left then move it to the right,videos/5030472d/2023-07-25/Tue_Jul_25_12:12:11_2023/27904255.mp4
+822,20d7e5d4,2023-05-29 22:44:36,20103212,Industrial office,Other,Put,Unhang the cloth and put it on the table,videos/20d7e5d4/2023-05-29/Mon_May_29_22:44:36_2023/20103212.mp4
+823,e872bbe4,2023-04-23 11:08:32,21582473,Industrial office,Other,Pick,Pick up the teabag from the countertop and put it inside the white mug on top of the brown box,videos/e872bbe4/2023-04-23/Sun_Apr_23_11:08:32_2023/21582473.mp4
+824,5030472d,2023-07-19 17:51:37,23897859,Bathroom,Cloth,Move,Move the towel to the left side of the counter,videos/5030472d/2023-07-19/Wed_Jul_19_17:51:37_2023/23897859.mp4
+825,bc15b34b,2023-05-28 16:46:31,20521388,Kitchen,Object,Put,Put the orange object inside the pot in the sink,videos/bc15b34b/2023-05-28/Sun_May_28_16:46:31_2023/20521388.mp4
+826,beccf0c9,2023-07-12 13:29:47,23404442,Bedroom,Other,Put,Put the blue blanket on the chair in the laundry hamper,videos/beccf0c9/2023-07-12/Wed_Jul_12_13:29:47_2023/23404442.mp4
+827,beccf0c9,2023-04-19 10:18:20,29838012,Industrial office,Marker,Pick,Pick up the the pen from the table and move it to the right.,videos/beccf0c9/2023-04-19/Wed_Apr_19_10:18:20_2023/29838012.mp4
+828,beccf0c9,2023-04-24 14:44:33,23404442,Industrial office,Marker,Pick,Pick up the marker and put it in the cup,videos/beccf0c9/2023-04-24/Mon_Apr_24_14:44:33_2023/23404442.mp4
+829,f147f077,2023-06-07 12:20:06,20540549,Kitchen,Cloth,Put,Put the red and white towel in the silver bowl,videos/f147f077/2023-06-07/Wed_Jun__7_12:20:06_2023/20540549.mp4
+830,bc15b34b,2023-10-09 09:57:22,20521388,Industrial office,Cloth,Move,Move the orange cloth,videos/bc15b34b/2023-10-09/Mon_Oct__9_09:57:22_2023/20521388.mp4
+831,e872bbe4,2023-10-12 22:33:36,27432424,Office,Bottle,Put,Put one bottle upright,videos/e872bbe4/2023-10-12/Thu_Oct_12_22:33:36_2023/27432424.mp4
+832,beccf0c9,2023-07-11 23:27:49,29838012,Office,Bottle,Pick,Pick the bottle on the right side of the table and put it inside the bag,videos/beccf0c9/2023-07-11/Tue_Jul_11_23:27:49_2023/29838012.mp4
+833,5030472d,2023-07-18 10:03:43,23897859,Bedroom,Other,Close,Close the two top drawers,videos/5030472d/2023-07-18/Tue_Jul_18_10:03:43_2023/23897859.mp4
+834,beccf0c9,2023-05-15 15:25:30,29838012,Kitchen,Other,Other,Push the toaster lever down,videos/beccf0c9/2023-05-15/Mon_May_15_15:25:30_2023/29838012.mp4
+835,5ed85189,2023-11-21 11:27:59,22008760,Industrial office,Other,Move,Move the ball to the right,videos/5ed85189/2023-11-21/Tue_Nov_21_11:27:59_2023/22008760.mp4
+836,5ed85189,2023-12-02 14:13:49,22008760,Industrial office,Other,Put,Put the elastic around the bottle,videos/5ed85189/2023-12-02/Sat_Dec__2_14:13:49_2023/22008760.mp4
+837,764db432,2023-04-30 15:11:39,26638268,Kitchen,Other,Move,Move the nozzle from right to left.,videos/764db432/2023-04-30/Sun_Apr_30_15:11:39_2023/26638268.mp4
+838,36906660,2023-06-25 18:18:03,27085680,Industrial office,Other,Remove,Remove the orange carton from the bowl,videos/36906660/2023-06-25/Sun_Jun_25_18:18:03_2023/27085680.mp4
+839,bc15b34b,2023-06-20 17:03:37,24259877,Industrial office,Other,Pick,Pick up the rectangular object on the table and put it on the bridge like object,videos/bc15b34b/2023-06-20/Tue_Jun_20_17:03:37_2023/24259877.mp4
+840,5ed85189,2023-12-02 18:10:43,22008760,Industrial office,Other,Put,Put the elastic around the bottle,videos/5ed85189/2023-12-02/Sat_Dec__2_18:10:43_2023/22008760.mp4
+841,beccf0c9,2023-05-25 13:44:48,23404442,Kitchen,Marker,Remove,Remove the pen from the drawer and close it,videos/beccf0c9/2023-05-25/Thu_May_25_13:44:48_2023/23404442.mp4
+842,f147f077,2023-07-25 13:36:12,23960472,Kitchen,Other,Other,Pour the content from the silver bowl into the orange bowl,videos/f147f077/2023-07-25/Tue_Jul_25_13:36:12_2023/23960472.mp4
+843,5ed85189,2023-09-04 19:13:27,24400334,Industrial office,Other,Put,Put the screwdriver in the drawer then close it,videos/5ed85189/2023-09-04/Mon_Sep__4_19:13:27_2023/24400334.mp4
+844,e872bbe4,2023-09-22 12:30:22,28221883,Kitchen,Other,Other,Rotate the dustbin in a counterclockwise direction,videos/e872bbe4/2023-09-22/Fri_Sep_22_12:30:22_2023/28221883.mp4
+845,5030472d,2023-08-18 10:56:10,23897859,Kitchen,Lid,Pick,"Pick the lid from the table, place it on the bottle, put it back on the table then place it on the bottle again",videos/5030472d/2023-08-18/Fri_Aug_18_10:56:10_2023/23897859.mp4
+846,beccf0c9,2023-03-08 19:43:01,29838012,Office,Mug,Move,Move the mug slightly to the right,videos/beccf0c9/2023-03-08/Wed_Mar__8_19_43_01_2023/29838012.mp4
+847,5030472d,2023-06-01 17:32:17,23897859,Industrial office,Lid,Take,Take the lid from the silver pot and put it on the table,videos/5030472d/2023-06-01/Thu_Jun__1_17:32:17_2023/23897859.mp4
+848,764db432,2023-04-20 14:36:59,26638268,Kitchen,Marker,Pick,Pick the marker and put it in the cup,videos/764db432/2023-04-20/Thu_Apr_20_14:36:59_2023/26638268.mp4
+849,20d7e5d4,2023-05-20 18:05:36,20103212,Industrial office,Other,Remove,"Remove the glue stick from the cup,place it on the box then the table,back into the cup and lastly on the table",videos/20d7e5d4/2023-05-20/Sat_May_20_18:05:36_2023/20103212.mp4
+850,36906660,2023-04-29 21:40:49,25455306,Kitchen,Marker,Take,Take the pen out of the mug and put it on the counter,videos/36906660/2023-04-29/Sat_Apr_29_21:40:49_2023/25455306.mp4
+851,5ed85189,2023-12-02 16:51:35,24400334,Industrial office,Other,Put,Put the elastic around the bottle,videos/5ed85189/2023-12-02/Sat_Dec__2_16:51:35_2023/24400334.mp4
+852,beccf0c9,2023-06-07 09:45:35,23404442,Industrial office,Other,Place,Place the clear lid on the bowl,videos/beccf0c9/2023-06-07/Wed_Jun__7_09:45:35_2023/23404442.mp4
+853,4b1df5eb,2023-11-26 15:31:21,32907025,Industrial office,Other,Put,Put the black serving spoon on the table,videos/4b1df5eb/2023-11-26/Sun_Nov_26_15:31:21_2023/32907025.mp4
+854,e872bbe4,2023-04-19 18:03:15,21582473,Industrial office,Marker,Remove,Remove the marker from the cup and put it on the table,videos/e872bbe4/2023-04-19/Wed_Apr_19_18:03:15_2023/21582473.mp4
+855,beccf0c9,2023-04-20 15:24:23,29838012,Industrial office,Marker,Pick,Pick up the pen from the table and put it in the white cup.,videos/beccf0c9/2023-04-20/Thu_Apr_20_15:24:23_2023/29838012.mp4
+856,5030472d,2023-05-11 17:54:46,27904255,Industrial office,Marker,Pick,Pick up the pen and put it in the cup,videos/5030472d/2023-05-11/Thu_May_11_17:54:46_2023/27904255.mp4
+857,bc15b34b,2023-11-07 10:54:13,24259877,Industrial office,Other,Pick,Pick the brown object in the pot and put it on the rack,videos/bc15b34b/2023-11-07/Tue_Nov__7_10:54:13_2023/24259877.mp4
+858,beccf0c9,2023-02-28 21:13:04,23404442,Office,Cup,Move,Move the mug cup to the right,videos/beccf0c9/2023-02-28/Tue_Feb_28_21_13_04_2023/23404442.mp4
+859,5ed85189,2023-09-02 10:49:34,24400334,Industrial office,Other,Other,Stack the cups in a clockwise direction,videos/5ed85189/2023-09-02/Sat_Sep__2_10:49:34_2023/24400334.mp4
+860,beccf0c9,2023-05-10 09:29:30,29838012,Industrial office,Marker,Pick,Pick up the pen from the bowl and put it on the table.,videos/beccf0c9/2023-05-10/Wed_May_10_09:29:30_2023/29838012.mp4
+861,beccf0c9,2023-04-24 16:11:46,23404442,Industrial office,Marker,Remove,Remove the marker from the white mug then put it on the table,videos/beccf0c9/2023-04-24/Mon_Apr_24_16:11:46_2023/23404442.mp4
+862,5030472d,2023-06-16 11:30:36,27904255,Kitchen,Lid,Other,Use the lid in the sink to cover the silver pot,videos/5030472d/2023-06-16/Fri_Jun_16_11:30:36_2023/27904255.mp4
+863,bc15b34b,2023-04-07 19:34:49,20521388,Office,Marker,Put,Put the marker inside the silver pot,videos/bc15b34b/2023-04-07/Fri_Apr__7_19:34:49_2023/20521388.mp4
+864,20d7e5d4,2023-06-05 23:21:16,20655732,Industrial office,Other,Open,Open the clear container and put the thing on the table in it,videos/20d7e5d4/2023-06-05/Mon_Jun__5_23:21:16_2023/20655732.mp4
+865,e872bbe4,2023-06-19 23:26:07,21582473,Office,Object,Put,Put the yellow object into the bag.,videos/e872bbe4/2023-06-19/Mon_Jun_19_23:26:07_2023/21582473.mp4
+866,36906660,2023-06-15 18:48:52,25455306,Industrial office,Other,Put,Put the watermelon plush toy in the black pot,videos/36906660/2023-06-15/Thu_Jun_15_18:48:52_2023/25455306.mp4
+867,f147f077,2023-07-25 14:26:44,23960472,Kitchen,Other,Put,Put the egg in the silver bowl,videos/f147f077/2023-07-25/Tue_Jul_25_14:26:44_2023/23960472.mp4
+868,beccf0c9,2023-07-01 00:17:32,23404442,Kitchen,Other,Other,Slide the spout to the right then to the left,videos/beccf0c9/2023-06-30/Sat_Jul__1_00:17:32_2023/23404442.mp4
+869,beccf0c9,2023-05-04 14:08:32,29838012,Industrial office,Other,Place,Place the marker inside the grey bowl,videos/beccf0c9/2023-05-04/Thu_May__4_14:08:32_2023/29838012.mp4
+870,36906660,2023-04-29 23:38:01,23748752,Industrial office,Marker,Pick,Pick the marker from the cup and put it on the table,videos/36906660/2023-04-29/Sat_Apr_29_23:38:01_2023/23748752.mp4
+871,5030472d,2023-05-22 17:50:08,23897859,Industrial office,Other,Remove,Remove the coffee pod from the chamber,videos/5030472d/2023-05-22/Mon_May_22_17:50:08_2023/23897859.mp4
+872,20d7e5d4,2023-06-20 02:59:13,20103212,Industrial office,Bottle,Take,Take the bottle at the first from the left and place it in the bottom compartment of the box,videos/20d7e5d4/2023-06-20/Tue_Jun_20_02:59:13_2023/20103212.mp4
+873,bc15b34b,2023-11-01 10:32:43,20521388,Kitchen,Other,Move,Move the tap to the center of the sink,videos/bc15b34b/2023-11-01/Wed_Nov__1_10:32:43_2023/20521388.mp4
+874,764db432,2023-06-18 21:17:49,22246076,Industrial office,Other,Close,Close the upper drawer of the file cabinet,videos/764db432/2023-06-18/Sun_Jun_18_21:17:49_2023/22246076.mp4
+875,e872bbe4,2023-09-22 18:27:36,27432424,Kitchen,Other,Remove,Remove a plate from the dishwasher and put it on top of the plate on the counter,videos/e872bbe4/2023-09-22/Fri_Sep_22_18:27:36_2023/27432424.mp4
+876,5030472d,2023-08-29 21:45:02,27904255,Living room,Mug,Remove,Remove the mug from the plate.,videos/5030472d/2023-08-29/Tue_Aug_29_21:45:02_2023/27904255.mp4
+877,e872bbe4,2023-09-22 15:58:58,27432424,Kitchen,Other,Put,Put one white plate inside the dishwasher,videos/e872bbe4/2023-09-22/Fri_Sep_22_15:58:58_2023/27432424.mp4
+878,5ed85189,2023-12-02 15:21:41,22008760,Industrial office,Other,Put,Put a rubber band around the cup,videos/5ed85189/2023-12-02/Sat_Dec__2_15:21:41_2023/22008760.mp4
+879,5030472d,2023-07-18 11:06:14,27904255,Office,Other,Remove,Remove the sky blue sheet from the couch and put it on the chair,videos/5030472d/2023-07-18/Tue_Jul_18_11:06:14_2023/27904255.mp4
+880,36906660,2023-06-16 18:05:38,27085680,Industrial office,Other,Put,Put the hoodie on the seat of the chair,videos/36906660/2023-06-16/Fri_Jun_16_18:05:38_2023/27085680.mp4
+881,beccf0c9,2023-04-20 15:53:07,23404442,Industrial office,Marker,Remove,Remove the marker from the mug and put it on the table,videos/beccf0c9/2023-04-20/Thu_Apr_20_15:53:07_2023/23404442.mp4
+882,36906660,2023-04-29 22:26:44,23748752,Office,Marker,Take,Take the pen out of the mug and put it on the counter,videos/36906660/2023-04-29/Sat_Apr_29_22:26:44_2023/23748752.mp4
+883,bc15b34b,2023-12-02 16:13:25,24259877,Industrial office,Other,Move,Move the duster to the right,videos/bc15b34b/2023-12-02/Sat_Dec__2_16:13:25_2023/24259877.mp4
+884,beccf0c9,2023-05-10 09:49:34,29838012,Industrial office,Other,Remove,Remove the glue-stick from the mug and put it on the table.,videos/beccf0c9/2023-05-10/Wed_May_10_09:49:34_2023/29838012.mp4
+885,beccf0c9,2023-06-19 22:05:28,29838012,Hallway,Other,Other,Tie a knot using the black cable,videos/beccf0c9/2023-06-19/Mon_Jun_19_22:05:28_2023/29838012.mp4
+886,20d7e5d4,2023-05-30 00:45:13,20655732,Industrial office,Other,Move,Move the bunny toy to the right,videos/20d7e5d4/2023-05-30/Tue_May_30_00:45:13_2023/20655732.mp4
+887,beccf0c9,2023-03-01 16:04:12,23404442,Office,Marker,Remove,Remove the marker from the mug cup,videos/beccf0c9/2023-03-01/Wed_Mar__1_16_04_12_2023/23404442.mp4
+888,beccf0c9,2023-06-12 15:54:19,29838012,Kitchen,Other,Open,Open the left door below the sink.,videos/beccf0c9/2023-06-12/Mon_Jun_12_15:54:19_2023/29838012.mp4
+889,beccf0c9,2023-07-18 23:58:39,29838012,Kitchen,Mug,Remove,Remove the mug from the sink and place it on the left side of the counter,videos/beccf0c9/2023-07-18/Tue_Jul_18_23:58:39_2023/29838012.mp4
+890,20d7e5d4,2023-05-15 22:16:59,20655732,Industrial office,Marker,Pick,Pick the marker and put it in the cup,videos/20d7e5d4/2023-05-15/Mon_May_15_22:16:59_2023/20655732.mp4
+891,beccf0c9,2023-06-15 16:37:15,23404442,Office,Other,Other,Slide the bag to the right and put the charger head on it on the table,videos/beccf0c9/2023-06-15/Thu_Jun_15_16:37:15_2023/23404442.mp4
+892,e872bbe4,2023-09-22 13:13:42,28221883,Kitchen,Other,Move,Move a packet from the basket to the counter,videos/e872bbe4/2023-09-22/Fri_Sep_22_13:13:42_2023/28221883.mp4
+893,5ed85189,2023-10-27 19:51:23,24400334,Industrial office,Other,Pick,Pick up the green object from the table and put it in the bowl,videos/5ed85189/2023-10-27/Fri_Oct_27_19:51:23_2023/24400334.mp4
+894,beccf0c9,2023-04-26 10:22:38,23404442,Industrial office,Cup,Move,Move the cup closer to then pen,videos/beccf0c9/2023-04-26/Wed_Apr_26_10:22:38_2023/23404442.mp4
+895,36906660,2023-04-27 22:45:20,25455306,Kitchen,Marker,Place,Place the marker on the counter,videos/36906660/2023-04-27/Thu_Apr_27_22:45:20_2023/25455306.mp4
+896,5030472d,2023-09-03 22:13:43,27904255,Kitchen,Other,Move,Move the green bowl backwards,videos/5030472d/2023-09-03/Sun_Sep__3_22:13:43_2023/27904255.mp4
+897,f147f077,2023-06-21 16:01:10,20540549,Industrial office,Cloth,Remove,Remove the towel from the clamp stand and put it n the table,videos/f147f077/2023-06-21/Wed_Jun_21_16:01:10_2023/20540549.mp4
+898,5ed85189,2023-11-16 16:34:50,22008760,Industrial office,Cloth,Pick,Pick up the orange cloth from the chair's headrest and put it in the box,videos/5ed85189/2023-11-16/Thu_Nov_16_16:34:50_2023/22008760.mp4
+899,5ed85189,2023-08-12 16:37:48,22008760,Industrial office,Other,Remove,Remove the cable from the plastic,videos/5ed85189/2023-08-12/Sat_Aug_12_16:37:48_2023/22008760.mp4
+900,beccf0c9,2023-04-26 09:59:23,23404442,Industrial office,Marker,Remove,Remove the green marker from the table and put them in the bowl,videos/beccf0c9/2023-04-26/Wed_Apr_26_09:59:23_2023/23404442.mp4
+901,20d7e5d4,2023-05-29 23:01:20,20103212,Industrial office,Other,Turn,Turn on the coffee maker,videos/20d7e5d4/2023-05-29/Mon_May_29_23:01:20_2023/20103212.mp4
+902,4b1df5eb,2023-08-31 16:16:47,35215462,Industrial office,Block,Pick,Pick up the block,videos/4b1df5eb/2023-08-31/Thu_Aug_31_16:16:47_2023/35215462.mp4
+903,f147f077,2023-05-17 11:15:17,20540549,Kitchen,Other,Other,Use the spoon to stir the contents in the red bowl,videos/f147f077/2023-05-17/Wed_May_17_11:15:17_2023/20540549.mp4
+904,f147f077,2023-05-30 16:42:23,20540549,Kitchen,Other,Other,Uncover the pots on the table,videos/f147f077/2023-05-30/Tue_May_30_16:42:23_2023/20540549.mp4
+905,e872bbe4,2023-08-21 21:46:48,25916956,Living room,Other,Put,Put the spoon in the bowl,videos/e872bbe4/2023-08-21/Mon_Aug_21_21:46:48_2023/25916956.mp4
+906,e872bbe4,2023-07-01 15:28:41,21582473,Kitchen,Other,Other,Pour the contents in the bowl on the right into the bowl on the left,videos/e872bbe4/2023-07-01/Sat_Jul__1_15:28:41_2023/21582473.mp4
+907,beccf0c9,2023-12-04 15:44:50,23404442,Industrial office,Other,Pick,Pick up[ the lid from the table and put it on the pot,videos/beccf0c9/2023-12-04/Mon_Dec__4_15:44:50_2023/23404442.mp4
+908,bc15b34b,2023-10-02 11:08:51,20521388,Industrial office,Other,Move,Move the purple plushie to the left,videos/bc15b34b/2023-10-02/Mon_Oct__2_11:08:51_2023/20521388.mp4
+909,beccf0c9,2023-05-05 11:52:43,23404442,Industrial office,Marker,Put,Put the pen on the table,videos/beccf0c9/2023-05-05/Fri_May__5_11:52:43_2023/23404442.mp4
+910,e872bbe4,2023-10-09 14:49:48,28221883,Bedroom,Other,Put,Put the white and blue shirts in the laundry bag,videos/e872bbe4/2023-10-09/Mon_Oct__9_14:49:48_2023/28221883.mp4
+911,beccf0c9,2023-05-04 15:56:04,23404442,Industrial office,Marker,Put,Put the marker in the bowl,videos/beccf0c9/2023-05-04/Thu_May__4_15:56:04_2023/23404442.mp4
+912,5ed85189,2023-11-19 22:26:15,24400334,Industrial office,Cloth,Pick,Pick up the white towel and push it down into the black basket,videos/5ed85189/2023-11-19/Sun_Nov_19_22:26:15_2023/24400334.mp4
+913,e872bbe4,2023-09-22 12:17:37,27432424,Kitchen,Other,Place,Place one hamburger toy inside the black basket,videos/e872bbe4/2023-09-22/Fri_Sep_22_12:17:37_2023/27432424.mp4
+914,e872bbe4,2023-05-13 09:55:35,28221883,Industrial office,Drawer,Close,Close the drawer,videos/e872bbe4/2023-05-13/Sat_May_13_09:55:35_2023/28221883.mp4
+915,5ed85189,2023-07-27 09:47:17,24400334,Industrial office,Cup,Put,Put the cup in the bowl,videos/5ed85189/2023-07-27/Thu_Jul_27_09:47:17_2023/24400334.mp4
+916,beccf0c9,2023-03-08 17:53:34,29838012,Office,Other,Move,Move the bowl forward.,videos/beccf0c9/2023-03-08/Wed_Mar__8_17_53_34_2023/29838012.mp4
+917,5ed85189,2023-11-26 16:22:04,22008760,Industrial office,Cloth,Other,Fold the towel on the table,videos/5ed85189/2023-11-26/Sun_Nov_26_16:22:04_2023/22008760.mp4
+918,bc15b34b,2023-07-14 17:44:41,20521388,Industrial office,Other,Put,Put the doll in the drawer,videos/bc15b34b/2023-07-14/Fri_Jul_14_17:44:41_2023/20521388.mp4
+919,20d7e5d4,2023-06-20 04:01:59,20655732,Industrial office,Other,Turn,Turn off the third switch from the left side of the adapter,videos/20d7e5d4/2023-06-20/Tue_Jun_20_04:01:59_2023/20655732.mp4
+920,e872bbe4,2023-08-22 23:06:14,25916956,Living room,Other,Remove,Remove three things from the carrier bag and put them on the table,videos/e872bbe4/2023-08-22/Tue_Aug_22_23:06:14_2023/25916956.mp4
+921,5ed85189,2023-10-27 19:57:30,24400334,Industrial office,Block,Put,Put the green block in the black bowl,videos/5ed85189/2023-10-27/Fri_Oct_27_19:57:30_2023/24400334.mp4
+922,20d7e5d4,2023-06-03 17:31:01,20655732,Industrial office,Other,Turn,Turn on the last switch on the extension cord,videos/20d7e5d4/2023-06-03/Sat_Jun__3_17:31:01_2023/20655732.mp4
+923,5ed85189,2023-12-02 16:25:59,22008760,Industrial office,Other,Place,Place the rubber band over the brown cup,videos/5ed85189/2023-12-02/Sat_Dec__2_16:25:59_2023/22008760.mp4
+924,5030472d,2023-07-19 12:10:06,27904255,Hallway,Other,Open,Open the glass door,videos/5030472d/2023-07-19/Wed_Jul_19_12:10:06_2023/27904255.mp4
+925,764db432,2023-04-30 16:09:30,22246076,Kitchen,Other,Other,Pour the contents of the orange cup into the grey bowl,videos/764db432/2023-04-30/Sun_Apr_30_16:09:30_2023/22246076.mp4
+926,5ed85189,2023-07-08 10:27:34,22008760,Industrial office,Other,Other,"Get the yellow, green and orange blocks from the table and put them in the gray pot",videos/5ed85189/2023-07-08/Sat_Jul__8_10:27:34_2023/22008760.mp4
+927,bc15b34b,2023-07-05 21:56:19,24259877,Kitchen,Cloth,Other,Unfold the green towel,videos/bc15b34b/2023-07-05/Wed_Jul__5_21:56:19_2023/24259877.mp4
+928,beccf0c9,2023-05-25 15:04:27,29838012,Industrial office,Other,Pick,Pick up the white spoon from the table and use it to stir the contents in the green bowl,videos/beccf0c9/2023-05-25/Thu_May_25_15:04:27_2023/29838012.mp4
+929,5030472d,2023-08-18 10:45:36,27904255,Kitchen,Other,Put,Put the sharpie on the table,videos/5030472d/2023-08-18/Fri_Aug_18_10:45:36_2023/27904255.mp4
+930,36906660,2023-06-29 20:17:01,27085680,Industrial office,Other,Other,Hang the denim jacket over the back of the chair,videos/36906660/2023-06-29/Thu_Jun_29_20:17:01_2023/27085680.mp4
+931,beccf0c9,2023-05-03 09:38:31,29838012,Industrial office,Marker,Remove,Remove the marker from the bowl and put it on the table,videos/beccf0c9/2023-05-03/Wed_May__3_09:38:31_2023/29838012.mp4
+932,e872bbe4,2023-11-01 22:50:30,27432424,Kitchen,Other,Close,"Close the microwave door, then open it",videos/e872bbe4/2023-11-01/Wed_Nov__1_22:50:30_2023/27432424.mp4
+933,5ed85189,2023-10-21 19:57:53,24400334,Industrial office,Object,Put,Put the blue object in the drawer and close the drawer,videos/5ed85189/2023-10-21/Sat_Oct_21_19:57:53_2023/24400334.mp4
+934,36906660,2023-07-10 20:40:58,27085680,Kitchen,Other,Other,Press the button on the top of the toaster oven,videos/36906660/2023-07-10/Mon_Jul_10_20:40:58_2023/27085680.mp4
+935,beccf0c9,2023-06-08 15:41:27,29838012,Industrial office,Other,Move,Move the cutlery holder forwards,videos/beccf0c9/2023-06-08/Thu_Jun__8_15:41:27_2023/29838012.mp4
+936,36906660,2023-07-10 20:39:08,25455306,Kitchen,Other,Other,Push the button to open the chamber of the breakfast maker,videos/36906660/2023-07-10/Mon_Jul_10_20:39:08_2023/25455306.mp4
+937,e872bbe4,2023-06-17 21:56:52,28221883,Kitchen,Other,Put,Put the slices of bread from the glass bowl in the toaster,videos/e872bbe4/2023-06-17/Sat_Jun_17_21:56:52_2023/28221883.mp4
+938,beccf0c9,2023-06-15 21:58:30,23404442,Industrial office,Other,Take,Take the blue and the orange nail polish bottles out of the little bag,videos/beccf0c9/2023-06-15/Thu_Jun_15_21:58:30_2023/23404442.mp4
+939,5030472d,2023-11-03 15:30:25,27904255,Kitchen,Other,Move,Move the tap to the right,videos/5030472d/2023-11-03/Fri_Nov__3_15:30:25_2023/27904255.mp4
+940,5ed85189,2023-12-02 13:43:11,22008760,Industrial office,Other,Put,Put the rubber band around the jar.,videos/5ed85189/2023-12-02/Sat_Dec__2_13:43:11_2023/22008760.mp4
+941,bc15b34b,2023-12-02 16:32:21,24259877,Industrial office,Block,Move,Move the grey block backward,videos/bc15b34b/2023-12-02/Sat_Dec__2_16:32:21_2023/24259877.mp4
+942,5030472d,2023-06-15 13:50:50,27904255,Kitchen,Other,Move,Move the white container to the left,videos/5030472d/2023-06-15/Thu_Jun_15_13:50:50_2023/27904255.mp4
+943,beccf0c9,2023-05-12 10:43:42,29838012,Industrial office,Cup,Pick,Pick the cup and move it up on the table,videos/beccf0c9/2023-05-12/Fri_May_12_10:43:42_2023/29838012.mp4
+944,20d7e5d4,2023-05-16 15:29:07,20103212,Industrial office,Marker,Put,Put the marker in the cup,videos/20d7e5d4/2023-05-16/Tue_May_16_15:29:07_2023/20103212.mp4
+945,5ed85189,2023-10-13 19:50:36,22008760,Industrial office,Other,Pick,Pick up the orange object tool and put it in the cup,videos/5ed85189/2023-10-13/Fri_Oct_13_19:50:36_2023/22008760.mp4
+946,5030472d,2023-07-20 12:39:09,23897859,Office,Other,Pick,Pick up the container from the black bowl by the window and put it on next to the bowl.,videos/5030472d/2023-07-20/Thu_Jul_20_12:39:09_2023/23897859.mp4
+947,5ed85189,2023-11-07 17:25:29,24400334,Industrial office,Other,Remove,Remove the blue ring from the wooden stand,videos/5ed85189/2023-11-07/Tue_Nov__7_17:25:29_2023/24400334.mp4
+948,e872bbe4,2023-11-09 18:30:00,28221883,Office,Cloth,Other,Use the white towel to wipe the table,videos/e872bbe4/2023-11-09/Thu_Nov__9_18:30:00_2023/28221883.mp4
+949,5ed85189,2023-10-15 19:03:32,22008760,Industrial office,Other,Put,Put the grey cable inside the tool box,videos/5ed85189/2023-10-15/Sun_Oct_15_19:03:32_2023/22008760.mp4
+950,764db432,2023-07-10 10:53:48,26638268,Living room,Other,Other,Set the striped pillows against the armrest,videos/764db432/2023-07-08/Mon_Jul_10_10:53:48_2023/26638268.mp4
+951,beccf0c9,2023-05-04 14:04:05,29838012,Industrial office,Other,Put,Put the pens in the grey bowl,videos/beccf0c9/2023-05-04/Thu_May__4_14:04:05_2023/29838012.mp4
+952,e872bbe4,2023-11-14 14:06:06,28221883,Kitchen,Bottle,Pick,Pick up the bottle on the counter and put it on the stove,videos/e872bbe4/2023-11-14/Tue_Nov_14_14:06:06_2023/28221883.mp4
+953,5030472d,2023-07-21 22:03:16,23897859,Kitchen,Other,Put,Put the white spoon on top of the clear container with the blue lid,videos/5030472d/2023-07-21/Fri_Jul_21_22:03:16_2023/23897859.mp4
+954,5030472d,2023-09-03 19:57:32,23897859,Kitchen,Other,Other,Pour the things in the lunchbox into the bowl,videos/5030472d/2023-09-03/Sun_Sep__3_19:57:32_2023/23897859.mp4
+955,20d7e5d4,2023-05-17 22:01:17,20655732,Industrial office,Marker,Put,Put the red marker inside the yellow mug,videos/20d7e5d4/2023-05-17/Wed_May_17_22:01:17_2023/20655732.mp4
+956,f147f077,2023-05-28 15:20:34,20540549,Kitchen,Mug,Move,Move the red mug backwards,videos/f147f077/2023-05-28/Sun_May_28_15:20:34_2023/20540549.mp4
+957,5030472d,2023-07-18 13:00:57,27904255,Office,Other,Take,Take the garment on the sofa and put it on the chair,videos/5030472d/2023-07-18/Tue_Jul_18_13:00:57_2023/27904255.mp4
+958,beccf0c9,2023-07-16 17:33:35,23404442,Bathroom,Other,Remove,Remove the Vaseline from the sink and place it on the right side of the counter,videos/beccf0c9/2023-07-16/Sun_Jul_16_17:33:35_2023/23404442.mp4
+959,36906660,2023-10-09 22:10:18,27085680,Industrial office,Other,Open,"Open, close and open the toaster oven",videos/36906660/2023-10-09/Mon_Oct__9_22:10:18_2023/27085680.mp4
+960,36906660,2023-07-10 21:40:29,27085680,Kitchen,Other,Put,Put the objects on the grey plate in the green cup,videos/36906660/2023-07-10/Mon_Jul_10_21:40:29_2023/27085680.mp4
+961,beccf0c9,2023-04-24 14:24:42,29838012,Industrial office,Marker,Put,Put the pen inside the white cup,videos/beccf0c9/2023-04-24/Mon_Apr_24_14:24:42_2023/29838012.mp4
+962,bc15b34b,2023-06-15 13:36:57,24259877,Industrial office,Other,Take,Take the wooden ring and put it on the wooden goblet,videos/bc15b34b/2023-06-15/Thu_Jun_15_13:36:57_2023/24259877.mp4
+963,f147f077,2023-06-23 15:51:45,23960472,Kitchen,Other,Remove,Remove the glass lid from the black pot,videos/f147f077/2023-06-23/Fri_Jun_23_15:51:45_2023/23960472.mp4
+964,5030472d,2023-05-22 17:31:10,27904255,Industrial office,Lid,Put,Put the black lid on the gray bowl,videos/5030472d/2023-05-22/Mon_May_22_17:31:10_2023/27904255.mp4
+965,5030472d,2023-05-19 12:47:56,23897859,Industrial office,Other,Open,Open the topmost drawer of the storage dresser,videos/5030472d/2023-05-19/Fri_May_19_12:47:56_2023/23897859.mp4
+966,5030472d,2023-07-24 17:18:42,27904255,Kitchen,Other,Close,Close the air fryer,videos/5030472d/2023-07-24/Mon_Jul_24_17:18:42_2023/27904255.mp4
+967,f147f077,2023-04-18 15:29:56,20540549,Industrial office,Other,Other,Make the cup lie down,videos/f147f077/2023-04-18/Tue_Apr_18_15_29_56_2023/20540549.mp4
+968,5ed85189,2023-11-03 16:47:35,22008760,Industrial office,Object,Put,Put the red object in the bowl,videos/5ed85189/2023-11-03/Fri_Nov__3_16:47:35_2023/22008760.mp4
+969,5ed85189,2023-08-19 19:01:23,24400334,Industrial office,Other,Put,"Put the black pot on the stove then move the bowl away from you, then transfer the blocks into the pot and put the li...",videos/5ed85189/2023-08-19/Sat_Aug_19_19:01:23_2023/24400334.mp4
+970,beccf0c9,2023-05-11 15:14:54,23404442,Industrial office,Marker,Pick,Pick up the marker and put it in the bowl,videos/beccf0c9/2023-05-11/Thu_May_11_15:14:54_2023/23404442.mp4
+971,bc15b34b,2023-06-30 14:29:59,24259877,Kitchen,Other,Other,Center the faucet,videos/bc15b34b/2023-06-30/Fri_Jun_30_14:29:59_2023/24259877.mp4
+972,20d7e5d4,2023-05-15 01:42:35,20103212,Industrial office,Mug,Move,Move the yellow mug to the other end of the table,videos/20d7e5d4/2023-05-15/Mon_May_15_01:42:35_2023/20103212.mp4
+973,e872bbe4,2023-08-24 13:25:55,25916956,Kitchen,Bottle,Put,Put the coca-cola bottle in the bag,videos/e872bbe4/2023-08-24/Thu_Aug_24_13:25:55_2023/25916956.mp4
+974,5ed85189,2023-12-02 17:12:34,24400334,Industrial office,Other,Put,Put the rubber band around the jar.,videos/5ed85189/2023-12-02/Sat_Dec__2_17:12:34_2023/24400334.mp4
+975,bc15b34b,2023-06-06 14:03:37,24259877,Industrial office,Object,Remove,Remove the gray object from the orange object,videos/bc15b34b/2023-06-06/Tue_Jun__6_14:03:37_2023/24259877.mp4
+976,bc15b34b,2023-05-28 17:33:06,24259877,Kitchen,Other,Pick,Pick up the plush toy from the stove and put it inside the silver pot in the sink,videos/bc15b34b/2023-05-28/Sun_May_28_17:33:06_2023/24259877.mp4
+977,5030472d,2023-07-27 23:21:46,27904255,Office,Other,Other,Press a key on the keyboard,videos/5030472d/2023-07-27/Thu_Jul_27_23:21:46_2023/27904255.mp4
+978,20d7e5d4,2023-06-20 04:08:57,20655732,Industrial office,Other,Turn,Turn on the third last switch to the left,videos/20d7e5d4/2023-06-20/Tue_Jun_20_04:08:57_2023/20655732.mp4
+979,beccf0c9,2023-05-10 09:55:48,29838012,Industrial office,Other,Remove,"Remove the glue stick from the red mug, move the mug backwards, put the glue stick inside the mug",videos/beccf0c9/2023-05-10/Wed_May_10_09:55:48_2023/29838012.mp4
+980,bc15b34b,2023-11-08 10:50:25,20521388,Office,Object,Move,Move the white object,videos/bc15b34b/2023-11-08/Wed_Nov__8_10:50:25_2023/20521388.mp4
+981,20d7e5d4,2023-06-03 17:29:05,20103212,Industrial office,Other,Other,Press the power button on the extension cord.,videos/20d7e5d4/2023-06-03/Sat_Jun__3_17:29:05_2023/20103212.mp4
+982,beccf0c9,2023-04-20 15:42:41,23404442,Industrial office,Mug,Move,Move the mug backwards,videos/beccf0c9/2023-04-20/Thu_Apr_20_15:42:41_2023/23404442.mp4
+983,20d7e5d4,2023-06-06 02:06:00,20655732,Industrial office,Other,Pick,Pick up the small bottle from the table and put it in the plastic container.,videos/20d7e5d4/2023-06-06/Tue_Jun__6_02:06:00_2023/20655732.mp4
+984,20d7e5d4,2023-06-06 01:02:16,20655732,Industrial office,Other,Pick,Pick the white plate from the dishwasher and place it on top of the ones on the table,videos/20d7e5d4/2023-06-06/Tue_Jun__6_01:02:16_2023/20655732.mp4
+985,5030472d,2023-06-03 19:51:34,27904255,Industrial office,Cup,Move,Move the cup to the edge of the table,videos/5030472d/2023-06-03/Sat_Jun__3_19:51:34_2023/27904255.mp4
+986,beccf0c9,2023-06-06 11:36:19,23404442,Industrial office,Other,Other,Push the lever up on the toaster,videos/beccf0c9/2023-06-06/Tue_Jun__6_11:36:19_2023/23404442.mp4
+987,f147f077,2023-05-28 16:35:17,23960472,Industrial office,Other,Other,Wipe the pan with the white towel,videos/f147f077/2023-05-28/Sun_May_28_16:35:17_2023/23960472.mp4
+988,e872bbe4,2023-10-19 23:50:22,27432424,Kitchen,Other,Remove,Remove one sachet from the box and place it on the upper part of the countertop,videos/e872bbe4/2023-10-19/Thu_Oct_19_23:50:22_2023/27432424.mp4
+989,bc15b34b,2023-05-15 11:06:25,20521388,Industrial office,Other,Put,Put the carrot plushie on the pan,videos/bc15b34b/2023-05-15/Mon_May_15_11:06:25_2023/20521388.mp4
+990,5030472d,2023-08-31 22:57:36,23897859,Office,Cloth,Other,Use the towel to clean the whiteboard,videos/5030472d/2023-08-31/Thu_Aug_31_22:57:36_2023/23897859.mp4
+991,beccf0c9,2023-06-08 14:21:54,23404442,Industrial office,Other,Move,Move the black basket from the right to the left,videos/beccf0c9/2023-06-08/Thu_Jun__8_14:21:54_2023/23404442.mp4
+992,5ed85189,2023-11-13 16:12:47,22008760,Industrial office,Other,Other,Arrange the black objects on the table,videos/5ed85189/2023-11-13/Mon_Nov_13_16:12:47_2023/22008760.mp4
+993,e872bbe4,2023-08-21 20:57:38,27432424,Living room,Other,Move,Move the grey measuring spoon to the left,videos/e872bbe4/2023-08-21/Mon_Aug_21_20:57:38_2023/27432424.mp4
+994,f147f077,2023-06-23 16:29:43,23960472,Kitchen,Other,Other,Uncover the pot and put the lid on the counter,videos/f147f077/2023-06-23/Fri_Jun_23_16:29:43_2023/23960472.mp4
+995,beccf0c9,2023-05-08 14:48:00,29838012,Dining room,Marker,Remove,Remove the pen from the bowl and put it on the table,videos/beccf0c9/2023-05-08/Mon_May__8_14:48:00_2023/29838012.mp4
+996,20d7e5d4,2023-05-18 21:01:50,20103212,Industrial office,Marker,Put,Put the marker into the cup.,videos/20d7e5d4/2023-05-18/Thu_May_18_21:01:50_2023/20103212.mp4
+997,beccf0c9,2023-06-15 17:10:50,29838012,Office,Object,Put,Put the white object on the middle shelf,videos/beccf0c9/2023-06-15/Thu_Jun_15_17:10:50_2023/29838012.mp4
+998,f147f077,2023-07-11 13:23:47,23960472,Office,Cloth,Other,Unfold the tea towel,videos/f147f077/2023-07-11/Tue_Jul_11_13:23:47_2023/23960472.mp4
+999,bc15b34b,2023-10-19 10:24:35,24259877,Industrial office,Object,Put,Put the yellow object inside the sink,videos/bc15b34b/2023-10-19/Thu_Oct_19_10:24:35_2023/24259877.mp4
+1000,5ed85189,2023-10-27 19:52:50,24400334,Industrial office,Other,Place,Place the green block inside the black bowl,videos/5ed85189/2023-10-27/Fri_Oct_27_19:52:50_2023/24400334.mp4

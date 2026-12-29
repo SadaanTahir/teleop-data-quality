@@ -1,0 +1,37 @@
+/// Where the robot worked.
+table Scene
+	lineageTag: 19d7818e-f8e4-5d3b-a930-d0d64146e130
+
+	column 'Scene Key'
+		dataType: int64
+		isHidden
+		isKey
+		formatString: 0
+		lineageTag: daf73130-310f-5373-948e-20b01344d15d
+		summarizeBy: none
+		sourceColumn: Scene Key
+
+		annotation SummarizationSetBy = User
+
+	column Scene
+		dataType: string
+		lineageTag: 774a770b-7cb8-5016-a77a-a4359059620e
+		summarizeBy: none
+		sourceColumn: Scene
+
+		annotation SummarizationSetBy = User
+
+	partition Scene = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_scene.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"Scene Key", Int64.Type}, {"Scene", type text}}, "en-US")
+				in
+				    Types
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
